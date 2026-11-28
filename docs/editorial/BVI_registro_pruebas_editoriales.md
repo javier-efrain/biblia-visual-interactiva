@@ -119,3 +119,7 @@ Reutilizar la investigación y el contexto como antecedentes, verificando las fu
 ## 14. Mateo 4:4 — Comparación controlada de métodos
 
 V1 expositiva directa, aproximadamente 350 palabras, sin imágenes. Comprensión 5/5, interés 5/5, facilidad 5/5, información nueva 1/5; tiempo no registrado. El usuario eligió deliberadamente un texto estudiado muchas veces para evaluar la explicación desde otra perspectiva. La baja novedad no implica falta de profundidad. Comparar V2 socrática, V3 narrativa y V4 analógica con contenido equivalente y 300–400 palabras. Familiaridad y relectura limitan las conclusiones sobre aprendizaje. Fuentes académicas pendientes de cotejo. Sin cambios al manual ni a main.
+
+### V2 — Socrática
+
+Comprensión 5/5, información nueva 1/5, interés 5/5, facilidad 5/5; tiempo no registrado. Usuario: «Me pareció un poco más fácil de entender, lo sentí más natural». Igual puntuación cuantitativa que V1, ventaja cualitativa percibida en naturalidad y comprensión. Posible efecto de preguntas como transiciones, no aislado de relectura. Próxima V3 narrativa continua, contenido equivalente, sin imágenes. Sin cambios al manual ni main.
