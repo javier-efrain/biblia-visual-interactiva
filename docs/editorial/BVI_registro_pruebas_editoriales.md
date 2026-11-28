@@ -123,3 +123,7 @@ V1 expositiva directa, aproximadamente 350 palabras, sin imágenes. Comprensión
 ### V2 — Socrática
 
 Comprensión 5/5, información nueva 1/5, interés 5/5, facilidad 5/5; tiempo no registrado. Usuario: «Me pareció un poco más fácil de entender, lo sentí más natural». Igual puntuación cuantitativa que V1, ventaja cualitativa percibida en naturalidad y comprensión. Posible efecto de preguntas como transiciones, no aislado de relectura. Próxima V3 narrativa continua, contenido equivalente, sin imágenes. Sin cambios al manual ni main.
+
+### V3 — Narrativa
+
+Comprensión 5/5, información nueva 1/5, interés 5/5, facilidad 5/5; tiempo no registrado. Usuario: «Genial lo sentí igual jaja no encuentro diferencia». Sin diferencia percibida respecto de las anteriores. Posible efecto techo por familiaridad y brevedad; no permite establecer superioridad metodológica. Próxima V4 analógica con contenido equivalente. Sin cambios al manual ni main.
