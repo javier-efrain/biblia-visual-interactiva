@@ -115,3 +115,7 @@ Reutilizar la investigación y el contexto como antecedentes, verificando las fu
 - Exégesis híbrida, aproximadamente 1250 palabras, con matriz de doce contenidos esenciales y auditoría interna. Usuario: «Me perdí varias veces». Sin tiempo comunicado.
 - Resultado: la cobertura de contenidos no garantizó continuidad ni comprensión. Posibles causas (hipótesis): exceso de cambios de enfoque, diagramas y carga conceptual, especialmente vv. 10–17. No se ha aislado la causa.
 - Usuario propone probar tentaciones de Jesús o un solo versículo con menos palabras y distintos métodos. Propuesta pendiente de aprobación: Mateo 4:4, investigación común, versiones breves con contenido equivalente y métodos diferenciados; controlar extensión y recursos visuales. No modificar manual 2.3 ni main.
+
+## 14. Mateo 4:4 — Comparación controlada de métodos
+
+V1 expositiva directa, aproximadamente 350 palabras, sin imágenes. Comprensión 5/5, interés 5/5, facilidad 5/5, información nueva 1/5; tiempo no registrado. El usuario eligió deliberadamente un texto estudiado muchas veces para evaluar la explicación desde otra perspectiva. La baja novedad no implica falta de profundidad. Comparar V2 socrática, V3 narrativa y V4 analógica con contenido equivalente y 300–400 palabras. Familiaridad y relectura limitan las conclusiones sobre aprendizaje. Fuentes académicas pendientes de cotejo. Sin cambios al manual ni a main.
