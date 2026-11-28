@@ -108,3 +108,10 @@ Reutilizar la investigación y el contexto como antecedentes, verificando las fu
 - Usuario detectó insuficiente desarrollo de «nada me faltará» en ambas versiones, especialmente V2. Auditoría: V2 debilitó paralelismo y explicación de suficiencia del cuidado divino; ambas requieren mayor desarrollo de jésed y matices de dirección y santuario.
 - Hallazgo: fluidez y profundidad deben evaluarse por separado. La selección pedagógica no debe eliminar contenidos exegéticos esenciales. Propuesta experimental: método híbrido con secuencia experiencial y análisis literario integrado, matriz de contenidos esenciales previa y auditoría de equivalencia antes de entregar. Rango 800–1200 flexible si se justifica.
 - Limitaciones: recuentos aproximados, tiempo V2 interpretado de errata, relectura, un lector, preguntas sin resultados comunicados, fuentes pendientes de cotejo. No se modifica manual 2.3 ni main.
+
+## 13. Mateo 13:1–23 — Método híbrido
+
+- Contexto por descubrimiento, aproximadamente 650 palabras; sin tiempo ni evaluación específica comunicados.
+- Exégesis híbrida, aproximadamente 1250 palabras, con matriz de doce contenidos esenciales y auditoría interna. Usuario: «Me perdí varias veces». Sin tiempo comunicado.
+- Resultado: la cobertura de contenidos no garantizó continuidad ni comprensión. Posibles causas (hipótesis): exceso de cambios de enfoque, diagramas y carga conceptual, especialmente vv. 10–17. No se ha aislado la causa.
+- Usuario propone probar tentaciones de Jesús o un solo versículo con menos palabras y distintos métodos. Propuesta pendiente de aprobación: Mateo 4:4, investigación común, versiones breves con contenido equivalente y métodos diferenciados; controlar extensión y recursos visuales. No modificar manual 2.3 ni main.
