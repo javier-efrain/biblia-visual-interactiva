@@ -127,3 +127,11 @@ Comprensión 5/5, información nueva 1/5, interés 5/5, facilidad 5/5; tiempo no
 ### V3 — Narrativa
 
 Comprensión 5/5, información nueva 1/5, interés 5/5, facilidad 5/5; tiempo no registrado. Usuario: «Genial lo sentí igual jaja no encuentro diferencia». Sin diferencia percibida respecto de las anteriores. Posible efecto techo por familiaridad y brevedad; no permite establecer superioridad metodológica. Próxima V4 analógica con contenido equivalente. Sin cambios al manual ni main.
+
+### V4 — Analógica
+
+Comprensión 5/5, información nueva 3/5, interés 5/5, facilidad 5/5; tiempo no registrado. Usuario aclara que el 3 no corresponde a nuevos datos bíblicos, sino a las analogías de la canilla y la autoridad/poder, que facilitaron la comprensión y enseñaron mediante ejemplos sin omitir la enseñanza de las versiones anteriores.
+
+### Balance de la prueba 07
+
+V1–V3: comprensión, interés y facilidad 5/5; información nueva 1/5. V2 percibida más natural; V3 sin diferencia apreciable. V4: mismos máximos, aprendizaje percibido 3/5 por comprensión conceptual. Distinguir en futuras evaluaciones novedad informativa de comprensión conceptual y capacidad de explicar. La analogía parece prometedora, no superioridad universal demostrada. Conocimiento previo, orden fijo, relectura, efecto techo, ausencia de tiempos y recuentos aproximados limitan inferencias. Propuesta: probar transferencia a relato completo de tentaciones (Mateo 4:1–11, Lucas 4:1–13, Marcos 1:12–13), manteniendo matriz esencial y analogías selectivas, sin saturación visual; o un versículo menos familiar para controlar efecto techo. Fuentes académicas pendientes de cotejo. No modificar manual ni main.
