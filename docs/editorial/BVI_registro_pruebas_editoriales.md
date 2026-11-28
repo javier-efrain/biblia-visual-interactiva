@@ -100,3 +100,11 @@ Reutilizar la investigación y el contexto como antecedentes, verificando las fu
 - Resultado: primera evaluación favorable del enfoque de descubrimiento aplicado específicamente al Contexto. Comparación con Nicodemo (7 minutos) solo orientativa: pasajes y recursos diferentes, sin control experimental.
 - Limitaciones: recuento aproximado, imágenes provisionales, fuentes históricas y académicas pendientes de cotejo directo; retención no medida.
 - Siguiente paso acordado: exégesis V1 literaria y simbólica y V2 de descubrimiento experiencial, ambas 800–1200 palabras, con contenido académico comparable. Evaluar comprensión, interés, fluidez, tiempo y retención; considerar efecto de relectura. Manual 2.3 sin modificaciones.
+
+## 12. Salmo 23 — Comparación exegética V1/V2
+
+- V1 literaria y simbólica: aproximadamente 1100 palabras, 12 minutos reales. Usuario percibe mayor aprendizaje, pero lectura más rígida y difícil de seguir.
+- V2 descubrimiento experiencial: aproximadamente 1150 palabras, 10 minutos (interpretación de la errata «q0»). Mayor fluidez y continuidad por la secuencia de escenas, pero menor aprendizaje percibido.
+- Usuario detectó insuficiente desarrollo de «nada me faltará» en ambas versiones, especialmente V2. Auditoría: V2 debilitó paralelismo y explicación de suficiencia del cuidado divino; ambas requieren mayor desarrollo de jésed y matices de dirección y santuario.
+- Hallazgo: fluidez y profundidad deben evaluarse por separado. La selección pedagógica no debe eliminar contenidos exegéticos esenciales. Propuesta experimental: método híbrido con secuencia experiencial y análisis literario integrado, matriz de contenidos esenciales previa y auditoría de equivalencia antes de entregar. Rango 800–1200 flexible si se justifica.
+- Limitaciones: recuentos aproximados, tiempo V2 interpretado de errata, relectura, un lector, preguntas sin resultados comunicados, fuentes pendientes de cotejo. No se modifica manual 2.3 ni main.
