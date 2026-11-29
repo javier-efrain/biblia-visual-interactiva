@@ -147,3 +147,5 @@ Marcos 2:1–12 y paralelos. Objetivos 600, 1000 y 1500 palabras; método exposi
 ### V1 — Concisa
 
 Extensión objetivo 600 palabras; el recuento exacto previamente declarado no está verificado. Comprensión 4/5; usuario percibe compresión y necesidad de desarrollar conceptos. Sin información nueva por familiaridad previa, sin puntuación numérica explícita. Comprensión conceptual y comprensión general resultan difíciles de distinguir para el lector; se propone sustituir el primer indicador por calidad de explicación. Profundidad exegética incierta: lector no percibe suficiente peso exegético. Analogía breve de deuda considerada especialmente útil. Tiempo pendiente, no comunicado. Auditoría preliminar: desarrollar blasfemia, pecado/enfermedad, autoridad, Daniel 7 y función literaria; distinguir mencionar de explicar y fundamentar. Próxima V2 objetivo 1000 palabras, mantener método y conclusiones esenciales. Fuentes externas pendientes de cotejo. Sin cambios al manual ni main.
+
+**Actualización V1:** tiempo real comunicado por el lector: 4 minutos y 30 segundos. Se procede a V2, objetivo 1000 palabras, misma estructura y método.
