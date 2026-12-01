@@ -1,0 +1,39 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0-experimental",
+  "versionVisual": "3.0-experimental",
+  "recursos": [
+    {
+      "id": "tempestad-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "b3769f2f4a31268c3f2dfc62b701ffaa73ba8efeabe5a364f4db8a5f7116b8ba"
+    },
+    {
+      "id": "tempestad-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "b6ff7eb49770c851264c4310222f652c6c1b4ece5230aaf408e5b6f368870f01"
+    },
+    {
+      "id": "tempestad-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "f33828138efcb429d04f92c17f248a01aebf1e3585cd5ede9dc58c93427adc9d"
+    },
+    {
+      "id": "tempestad-devocional",
+      "archivo": "devocional.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "be0748d78067199ccb232bfad9a14e235eeefb2f001d6056bd705808af5437e6"
+    }
+  ]
+}
