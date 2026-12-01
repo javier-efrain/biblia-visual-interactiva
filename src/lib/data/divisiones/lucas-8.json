@@ -1,0 +1,14 @@
+{
+  "book": "LUK",
+  "chapter": 8,
+  "sections": [
+    {
+      "id": "luk-8-tempestad",
+      "startVerse": 22,
+      "endVerse": 25,
+      "title": "Jesús calma la tempestad",
+      "estudioId": "tempestad-calmada",
+      "afterVerse": 23
+    }
+  ]
+}

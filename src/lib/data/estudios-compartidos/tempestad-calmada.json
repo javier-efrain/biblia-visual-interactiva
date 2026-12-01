@@ -1,0 +1,89 @@
+{
+  "id": "tempestad-calmada",
+  "title": "Jesús calma la tempestad",
+  "bannerImage": "images/estudios/tempestad-calmada/banner.webp",
+  "contexto": [
+    {
+      "id": "tempestad-contexto",
+      "title": "El escenario de la tempestad",
+      "type": "contexto",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/contexto.webp"
+    }
+  ],
+  "central": [
+    {
+      "id": "tempestad-exegesis",
+      "title": "¿Quién es este?",
+      "type": "exegesis",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/exegesis.webp"
+    },
+    {
+      "id": "tempestad-rve-01",
+      "title": "El mar de Galilea",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-01.png",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-01.png",
+        "alt": "El mar de Galilea. Geografía, meteorología y embarcación ilustrativas; lugar de partida y condiciones exactas desconocidos.",
+        "description": "Geografía, meteorología y embarcación ilustrativas; lugar de partida y condiciones exactas desconocidos.",
+        "reference": "Marcos 4:35–41; Mateo 8:23–27; Lucas 8:22–25",
+        "infoHtml": "<p>Geografía, meteorología y embarcación ilustrativas; lugar de partida y condiciones exactas desconocidos.</p><p>Ilustración generada mediante IA. Cotejo externo pendiente.</p>"
+      }
+    },
+    {
+      "id": "tempestad-rve-02",
+      "title": "Una gran tempestad, una gran calma, un gran temor",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-02.png",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-02.png",
+        "alt": "Una gran tempestad, una gran calma, un gran temor. Progresión narrativa de Marcos 4:35–41.",
+        "description": "Progresión narrativa de Marcos 4:35–41.",
+        "reference": "Marcos 4:35–41; Mateo 8:23–27; Lucas 8:22–25",
+        "infoHtml": "<p>Progresión narrativa de Marcos 4:35–41.</p><p>Ilustración generada mediante IA. Cotejo externo pendiente.</p>"
+      }
+    },
+    {
+      "id": "tempestad-rve-03",
+      "title": "El Señor de las aguas",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-03.png",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-03.png",
+        "alt": "El Señor de las aguas. Génesis 1:9–10; Éxodo 14:21–22; Job 38:8–11; Salmo 107:28–30; Marcos 4:39–41; 6:48–51.",
+        "description": "Génesis 1:9–10; Éxodo 14:21–22; Job 38:8–11; Salmo 107:28–30; Marcos 4:39–41; 6:48–51.",
+        "reference": "Marcos 4:35–41; Mateo 8:23–27; Lucas 8:22–25",
+        "infoHtml": "<p>Génesis 1:9–10; Éxodo 14:21–22; Job 38:8–11; Salmo 107:28–30; Marcos 4:39–41; 6:48–51.</p><p>Ilustración generada mediante IA. Cotejo externo pendiente.</p>"
+      }
+    },
+    {
+      "id": "tempestad-rve-04",
+      "title": "Un acontecimiento, tres evangelios",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-04.png",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/rve-04.png",
+        "alt": "Un acontecimiento, tres evangelios. Comparación sinóptica; énfasis no exclusivos.",
+        "description": "Comparación sinóptica; énfasis no exclusivos.",
+        "reference": "Marcos 4:35–41; Mateo 8:23–27; Lucas 8:22–25",
+        "infoHtml": "<p>Comparación sinóptica; énfasis no exclusivos.</p><p>Ilustración generada mediante IA. Cotejo externo pendiente.</p>"
+      }
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "tempestad-ensenanza",
+      "title": "Confiar en Jesús cuando no comprendemos su silencio",
+      "type": "ensenanza",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/ensenanza.webp"
+    }
+  ],
+  "devocional": [
+    {
+      "id": "tempestad-devocional",
+      "title": "Aunque todavía no comprenda",
+      "type": "devocional",
+      "image": "/biblia-visual-interactiva/images/estudios/tempestad-calmada/devocional.webp"
+    }
+  ]
+}

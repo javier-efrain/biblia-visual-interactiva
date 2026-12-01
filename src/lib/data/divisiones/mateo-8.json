@@ -1,0 +1,14 @@
+{
+  "book": "MAT",
+  "chapter": 8,
+  "sections": [
+    {
+      "id": "mat-8-tempestad",
+      "startVerse": 23,
+      "endVerse": 27,
+      "title": "Jesús calma la tempestad",
+      "estudioId": "tempestad-calmada",
+      "afterVerse": 24
+    }
+  ]
+}
