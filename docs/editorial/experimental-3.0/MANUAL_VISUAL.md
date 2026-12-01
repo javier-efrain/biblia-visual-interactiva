@@ -43,3 +43,15 @@ Evaluar el catálogo completo para cada mapa. Incorporar todos los módulos que 
 Nazaret–Belén: valoración favorable del usuario; recorrido hipotético y experiencia de varios días. Pendientes de cotejo: suma de distancias parciales incompatible con total, desniveles acumulados, duración, temperaturas y distinción Sicar/Siquem; transporte de María no documentado.
 Betania–Jerusalén: prueba integrada de campo de visión y geografía–texto (Marcos 11:1–11), con etapas, perfil y condiciones. Diseño de referencia; no aprobado factual ni publicable. Corregir altitud del Cedrón (150 m incompatible con perfil), comprobar altitudes y ascenso, eliminar escala gráfica no validada y distinguir itinerario hipotético de lo narrado. Revisar citas, reconstrucción urbana y afirmaciones sobre clima y afluencia.
 Usuario solicita conservar el catálogo y evaluar módulos caso por caso. Estándar experimental preaprobado; no implica aprobación factual de las imágenes de prueba.
+
+## Consolidación 3.0 — candidata a publicación
+
+El manual visual 2.3 conserva vigencia en lo no modificado. Catálogo modular aplicable según objetivo, no plantilla obligatoria. El piloto tempestad confirmó la preferencia del lector por combinar geografía, meteorología y arqueología en un recurso cuando resulta legible. No imponer rutas, escenas de viaje ni perspectivas de personajes cuando no aportan. Eliminar módulos redundantes y dividir recursos cuando la densidad lo exija.
+
+### Producción integral
+Planificar RVE después de aprobar los textos; definir una pregunta educativa por recurso, seleccionar técnica (infografía combinada con escena, mapa, reconstrucción, diagrama o comparación), comprobar datos y distribuir información. Mantener coherencia visual entre recursos. En comparaciones sinópticas distinguir paráfrasis de citas literales y énfasis no exclusivos. Identificar reconstrucciones, estimaciones y ubicaciones inciertas. Auditar ortografía, etiquetas, flechas, unidades, referencias, legibilidad móvil y coherencia entre imágenes. No declarar una comprobación factual o binaria sin evidencia.
+
+Banner sin texto incrustado cuando el visor superpone el título: reservar espacio legible a la izquierda y situar personajes hacia centro y derecha. Miniaturas diferenciadas por función, sin texto innecesario. Conservar PNG aprobados; optimizar banner y miniaturas según infraestructura vigente (WebP calidad 95). Mantener aclaraciones y fuentes accesibles; excluir versiones descartadas. Registrar aprobación y pendientes por separado.
+
+### Cierre del piloto
+Cuatro RVE, banner y cuatro miniaturas aprobados por el lector e integrados en develop. Nueve PNG localizados; inspección binaria y derivados no certificados. Ver auditoría del estudio. Mantener las pruebas cartográficas previas como referencias de diseño, no como recursos factualmente certificados. No publicar en main sin autorización expresa.
