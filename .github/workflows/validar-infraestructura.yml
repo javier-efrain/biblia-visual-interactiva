@@ -1,0 +1,22 @@
+name: Validar infraestructura limpia
+on:
+  pull_request:
+    branches: [develop, main]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y webp zip unzip
+      - run: |
+          for f in scripts/{integrar-estudio,recibir-paquete,preparar-paquete,verificar-promocion}.mjs; do node --check "$f"; done
+      - run: bash scripts/optimizar-imagenes.sh
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
