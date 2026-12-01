@@ -6,3 +6,13 @@ Investigación inicial y matriz: guardadas en INVESTIGACION.md, commit c664852d1
 Fuentes pendientes: cotejo completo griego, AT, sinópticos y bibliografía adicional (ver investigación).
 Contexto, exégesis, enseñanza, devocional: pendientes. RVE, banner, miniaturas, paquete, integración, CI, auditoría: pendientes. Sin autorización main.
 Siguiente acción: completar cotejos y ampliar investigación, registrar tiempos reales; actualizar INVESTIGACION.md; preparar los cuatro candidatos y guardarlos antes de entrega conjunta. No pedir aprobación intermedia.
+
+## Segunda sesión — candidatos guardados, pendientes de aprobación
+Investigación actualizada y recuperada exactamente: dab105853070bca49fbde9dbe8ed8df6e59abeff. Cotejo SBLGNT completo; cotejo externo AT/sinópticos y DOI pendiente por acceso fallido. No cerrar auditoría académica definitiva.
+Candidatos verificados por igualdad exacta de texto recuperado:
+- CONTEXTO.md: 614 palabras de lectura (conteo por espacios, incluye títulos); blob 9ae595414f8e11fcf5f01b134748c74ebe0d6bd5; pendiente de aprobación.
+- EXEGESIS.md: 1274 palabras de lectura (conteo por espacios, incluye títulos); blob b58b4e5edbd9e439a6dfb89ccae64d45e41eb0b3; pendiente de aprobación.
+- ENSENANZA.md: 628 palabras de lectura (conteo por espacios, incluye títulos); blob b188676cb986bb52e17bdc86d0da0c5ed7c4c1fa; pendiente de aprobación.
+- DEVOCIONAL.md: 489 palabras de lectura (conteo por espacios, incluye títulos); blob 3d68f83b75acdfd850c8c833521905e7ffc4ec0c; pendiente de aprobación.
+Commits: contexto 62a2ee21c114c29f95f8375ce74ac72a10066295; exégesis 469b54ea0c1f947f75a4deff3d2142c32ed4e0d7; enseñanza f37f61f2769dbe649b646629bb0aaf1a9534774c; devocional 9fee7772604c77deddd7020c368a62c4a7b281ce.
+Tiempos observados UTC (ART = UTC-3): recuperación 23:45:32.739–23:45:33.604 (0.865 s); intervalo hasta actualización investigación 23:45:33.604–23:45:39.776 (6.172 s, incluye consulta y razonamiento); actualización y verificación 3.281 s; intervalo de preparación/redacción 23:45:43.057–23:46:28.571 (45.514 s, incluye otros pasos); guardado y recuperación de cuatro textos 9.775 s (2.370/2.630/2.279/2.495 s). No son mediciones aisladas de redacción individual. Total hasta recuperación de candidatos 65.607 s. SHA-256 definitivo tras aprobación, no confundir con blobs Git. Revisión preliminar: extensiones dentro de rangos, estructura diferenciada, incertidumbres explícitas; referencias externas pendientes impiden certificación académica plena. Siguiente: lectura conjunta, correcciones y aprobación; luego sellado y planificación visual. No modificar main.
