@@ -32,3 +32,6 @@ Consulta de extractos recuperados mediante búsqueda web, no lectura integral de
 
 ## Pendientes
 Cotejar texto griego completo en edición identificada, AT y sinópticos completos, arqueología/geografía si se utiliza, bibliografía académica adicional y páginas antes de atribuir detalles. Investigación inicial no equivale a certificación académica. No se reutilizaron contenidos anteriores.
+
+## Cotejo adicional — segunda sesión
+Texto completo de Juan 1 cotejado en SBLGNT (2010), https://biblehub.com/sbl/john/1.htm. Se confirma el contraste singular ὄψῃ (v.50) y plural ὄψεσθε (v.51), el doble amén y la ausencia de escalera explícita. En v.39 la hora es aproximada (ὡς). En v.46 la invitación de Felipe reproduce el patrón de v.39, ahora en singular. En v.42 SBLGNT lee hijo de Juan; existen variantes tradicionales. En v.43 no extrapolar ubicación exacta del encuentro. La consulta conjunta de AT y sinópticos en BibleGateway y el DOI no estuvieron accesibles en esta sesión; se mantienen como cotejos externos pendientes. Las referencias bíblicas se interpretan según el contenido conocido, sin afirmar inspección externa completa. No usar hipótesis de la higuera como hecho. Candidatos editoriales pueden elaborarse con estas reservas; aprobación académica definitiva pendiente.
