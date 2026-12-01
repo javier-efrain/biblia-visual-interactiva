@@ -14,10 +14,16 @@ if(!slug(id)||!str(p.title)||p.aprobado!==true||!Array.isArray(p.pasajes)||!p.pa
 const dir='contenido-editorial/compartidos/'+id, img='static/images/estudios/'+id, url='/biblia-visual-interactiva/images/estudios/'+id+'/';
 const changes=new Map(), put=(f,o)=>changes.set(f,json(o));
 const png=n=>{const a=fs.readFileSync(img+'/'+n+'.png');if(a.length<24||a.subarray(0,8).toString('hex')!=='89504e470d0a1a0a')fail('PNG inválido: '+n)};
-png('banner');
+const manifest=p.imagenes;
+const modern=p.formatoImagen==='webp95';
+if(p.formatoImagen!==undefined&&!modern)fail('Formato de imagen desconocido');
+const expected=['banner',...kinds,...p.rve.map((_,i)=>'rve-'+String(i+1).padStart(2,'0'))];
+if(modern&&(!Array.isArray(manifest)||manifest.length!==expected.length||new Set(manifest.map(x=>x.role)).size!==expected.length))fail('Manifiesto de imágenes incompleto');
+const image=n=>{if(!modern){png(n);return n.startsWith('rve-')?'png':'webp'}const a=fs.readFileSync(img+'/'+n+'.webp'),m=manifest.find(x=>x.role===n);if(a.length<30||a.toString('ascii',0,4)!=='RIFF'||a.toString('ascii',8,12)!=='WEBP'||a.readUInt32LE(4)!==a.length-8)fail('WebP inválido: '+n);if(!m||m.bytes!==a.length||m.sha256!==createHash('sha256').update(a).digest('hex'))fail('Integridad WebP incorrecta: '+n);return 'webp'};
+image('banner');
 const cards={}, recursos=[];
-for(const k of kinds){if(!str(p.titulos?.[k]))fail('Título faltante: '+k);png(k);const a=fs.readFileSync(dir+'/'+k+'.md');if(!a.toString().trim())fail('Texto vacío: '+k);const rid=id+'-'+k;recursos.push({id:rid,archivo:k+'.md',navegacion:['contexto','exegesis'].includes(k),tablas:'tabla',estado:'aprobado',sha256:createHash('sha256').update(a).digest('hex')});cards[k]={id:rid,title:p.titulos[k],type:k,image:url+k+'.webp'}}
-const rv=p.rve.map((v,i)=>{const n='rve-'+String(i+1).padStart(2,'0');png(n);if(!str(v.title)||!str(v.description)||!str(v.reference))fail('RVE incompleto: '+n);return {id:id+'-'+n,title:v.title,type:'rve',image:url+n+'.png',visual:{src:url+n+'.png',alt:v.title+'. '+v.description,description:v.description,reference:v.reference}}});
+for(const k of kinds){if(!str(p.titulos?.[k]))fail('Título faltante: '+k);image(k);const a=fs.readFileSync(dir+'/'+k+'.md');if(!a.toString().trim())fail('Texto vacío: '+k);const rid=id+'-'+k;recursos.push({id:rid,archivo:k+'.md',navegacion:['contexto','exegesis'].includes(k),tablas:'tabla',estado:'aprobado',sha256:createHash('sha256').update(a).digest('hex')});cards[k]={id:rid,title:p.titulos[k],type:k,image:url+k+'.webp'}}
+const rv=p.rve.map((v,i)=>{const n='rve-'+String(i+1).padStart(2,'0');const ext=image(n);if(!str(v.title)||!str(v.description)||!str(v.reference))fail('RVE incompleto: '+n);return {id:id+'-'+n,title:v.title,type:'rve',image:url+n+'.'+ext,visual:{src:url+n+'.'+ext,alt:v.title+'. '+v.description,description:v.description,reference:v.reference}}});
 put(dir+'/formato23.json',{version:'2.3',versionEditorial:'3.0',versionVisual:'3.0',recursos});
 put('src/lib/data/estudios-compartidos/'+id+'.json',{id,title:p.title,bannerImage:'images/estudios/'+id+'/banner.webp',contexto:[cards.contexto],central:[cards.exegesis,...rv],ensenanza:[cards.ensenanza],devocional:[cards.devocional]});
 const books={MAT:'mateo',MRK:'marcos',LUK:'lucas',JHN:'juan'};

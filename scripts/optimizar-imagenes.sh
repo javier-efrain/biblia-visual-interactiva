@@ -19,6 +19,17 @@ done
 
 for folder in static/images/estudios/*; do
   test -d "$folder" || continue
+  if test -s "$folder/banner.webp" && ! test -f "$folder/banner.png"; then
+    for name in banner contexto exegesis ensenanza devocional; do
+      test -s "$folder/$name.webp"
+      webpinfo -quiet "$folder/$name.webp"
+    done
+    for source in "$folder"/rve-*.webp; do
+      test -f "$source" || continue
+      webpinfo -quiet "$source"
+    done
+    continue
+  fi
   test -f "$folder/banner.png" || continue
   for name in banner contexto exegesis ensenanza devocional; do
     source="$folder/$name.png"
