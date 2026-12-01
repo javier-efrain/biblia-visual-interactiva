@@ -1,0 +1,14 @@
+{
+  "book": "MRK",
+  "chapter": 4,
+  "sections": [
+    {
+      "id": "mrk-4-tempestad",
+      "startVerse": 35,
+      "endVerse": 41,
+      "title": "Jesús calma la tempestad",
+      "estudioId": "tempestad-calmada",
+      "afterVerse": 36
+    }
+  ]
+}
