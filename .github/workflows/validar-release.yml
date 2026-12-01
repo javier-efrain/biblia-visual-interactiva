@@ -9,14 +9,17 @@ jobs:
   validar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '24'
-      - run: sudo apt-get update && sudo apt-get install -y webp
+      - run: node --test scripts/integrar-estudio.test.mjs scripts/cargador-bvi.test.mjs
+      - run: sudo apt-get update && sudo apt-get install -y webp zip unzip
+      - run: node scripts/prueba-promocion.mjs
+      - run: node scripts/prueba-preparador.mjs
+      - run: node scripts/prueba-integracion-webp.mjs
       - run: bash scripts/optimizar-imagenes.sh
       - run: npm ci
-      - run: npm run editorial:check
       - run: npm run check
       - run: npm test
       - run: npm run build

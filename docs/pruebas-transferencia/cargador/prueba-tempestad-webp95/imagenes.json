@@ -1,0 +1,59 @@
+{
+  "id": "prueba-tempestad-webp95",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 675664,
+      "sha256": "553d975e25e4e68af22458a09b5b2343e3ba27bb9443704fc7eee3f14118fb7c"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 535096,
+      "sha256": "cbf2c3d2bb2088340fb3b8540a043ec57af947cacf6e663b04df94626997719e"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 555230,
+      "sha256": "0cbd50c3a5adae6ec5a48dc44fada69ee0771105b294058a08b5f07f10db893a"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 494900,
+      "sha256": "21244dd9801d2bfbd0c842849b8948018d5ad30e37eecf97497662dfee2d0509"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/banner.webp",
+      "original": "banner.webp",
+      "bytes": 466932,
+      "sha256": "c9e7f057329e0780e9f34cc39f87234db5acf2d10041af5ca9bb53acc8cd0637"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/contexto.webp",
+      "original": "contexto.webp",
+      "bytes": 578254,
+      "sha256": "a59653279c4758d02791e6414d86e3f0389ca1de31c2bfd0d212b268ca7509f5"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/exegesis.webp",
+      "original": "exegesis.webp",
+      "bytes": 669862,
+      "sha256": "a368357ac902f394fcc308d37e3002051348628f5e3b71fa40305441e1372803"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/ensenanza.webp",
+      "original": "ensenanza.webp",
+      "bytes": 534136,
+      "sha256": "589bea128ec7dd9b90cd729944ab33151b37df8830460b9733f2f1710c290a2c"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-tempestad-webp95/devocional.webp",
+      "original": "devocional.webp",
+      "bytes": 448292,
+      "sha256": "bcbdeb95e1683e6c7707304217309474ebc29efa19849b926ae4fb830cc809f0"
+    }
+  ]
+}

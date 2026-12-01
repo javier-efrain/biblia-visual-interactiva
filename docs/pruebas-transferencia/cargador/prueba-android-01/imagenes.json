@@ -1,0 +1,59 @@
+{
+  "id": "prueba-android-01",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/banner.png",
+      "original": "banner.png",
+      "bytes": 3652,
+      "sha256": "5c9e594f23f4790f0738d398afffcbb14154203d41025252881c4ea3a079ff21"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/contexto.png",
+      "original": "contexto.png",
+      "bytes": 3797,
+      "sha256": "4c3bd21ba3b2f0c2a98a8f9f18ecaf5e2984261f6c41b785df430062a15587b4"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/exegesis.png",
+      "original": "exegesis.png",
+      "bytes": 3749,
+      "sha256": "87e127d607ef0ac5d538762b8c88108e067f9f276ffd24efa0c89d529304ca9d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/ensenanza.png",
+      "original": "ensenanza.png",
+      "bytes": 3740,
+      "sha256": "029319eb31dbf6990d92f0a038b27ebe21e6077ad807dcd6619fc6875e032675"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/devocional.png",
+      "original": "devocional.png",
+      "bytes": 3985,
+      "sha256": "76c7ca88cb5135506b991e183b4117d848532a123fb55a0b2741f1fe2cede805"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/rve-01.png",
+      "original": "rve-01.png",
+      "bytes": 3632,
+      "sha256": "9e48d8863dd3200c776cdf59096c3976141c17e13f357105314814bbff2e6266"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/rve-02.png",
+      "original": "rve-02.png",
+      "bytes": 3737,
+      "sha256": "95b4f4efe870b160e54dc640ce47ed314887d1df51e51efbbca39ede1c0a7899"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/rve-03.png",
+      "original": "rve-03.png",
+      "bytes": 3752,
+      "sha256": "76ade473a654376a0bdc3316122ec1072c2be802f29f388bff3946fa50002fc0"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/prueba-android-01/rve-04.png",
+      "original": "rve-04.png",
+      "bytes": 3697,
+      "sha256": "8886ba5d822d8d0ac8291fdcecfe5cf6564032fed4f91bb9ac37060355d0c96c"
+    }
+  ]
+}
