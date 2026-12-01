@@ -1,0 +1,9 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {execFileSync} from 'node:child_process';
+const [metadata,source,out]=process.argv.slice(2);if(!metadata||!source||!out||fs.existsSync(out))throw Error('Uso: estudio:preparar -- metadatos.json originales/ salida-nueva/');
+const p=JSON.parse(fs.readFileSync(metadata,'utf8')),hash=a=>createHash('sha256').update(a).digest('hex'),kinds=['contexto','exegesis','ensenanza','devocional'],slug=s=>typeof s==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s);
+if(!slug(p.id)||!slug(p.lote)||p.aprobado!==true||!Array.isArray(p.rve)||!p.rve.length||p.rve.length>40)throw Error('Metadatos inválidos');
+const roles=['banner',...kinds,...p.rve.map((_,i)=>'rve-'+String(i+1).padStart(2,'0'))];
+const sealed=(role,ext,list)=>{const a=fs.readFileSync(path.join(source,role+'.'+ext)),m=list?.find(x=>x.role===role);if(!m||m.sha256!==hash(a))throw Error('Original no coincide con aprobación: '+role);return a};
+const texts=kinds.map(role=>{const a=sealed(role,'md',p.textos);return {role,markdown:new TextDecoder('utf-8',{fatal:true}).decode(a),sha256:hash(a)}});
+for(const role of roles)sealed(role,'png',p.originales);
+fs.mkdirSync(out);try{const images=roles.map(role=>{const a=sealed(role,'png',p.originales),target=path.join(out,role+'.webp');execFileSync('cwebp',['-quiet','-q','95','-m','6','-o',target,'--',path.join(source,role+'.png')]);execFileSync('webpinfo',['-quiet',target]);const b=fs.readFileSync(target);return {role,bytes:b.length,sha256:hash(b),originalSha256:hash(a)}});const {originales,...meta}=p;fs.writeFileSync(path.join(out,'paquete.json'),JSON.stringify({...meta,versionPaquete:1,formatoImagen:'webp95',textos,imagenes:images},null,2)+'\n');execFileSync('zip',['-q','imagenes.zip',...roles.map(x=>x+'.webp')],{cwd:out});console.log('Paquete preparado: '+out)}catch(e){fs.rmSync(out,{recursive:true,force:true});throw e}
