@@ -1,7 +1,14 @@
 import {renderMarkdown} from './markdown.mjs';
 
 // Formato editorial 2.3; compatible con documentos aprobados de cualquier libro.
+// BVI 3.0: encabezados naturales, sin modificar los originales sellados.
+function apartadosNaturales(source){
+ if(/^## \d+\. /m.test(source)||/\n## Profundización (?:opcional|académica)/.test(source))return [];
+ const matches=Array.from(source.matchAll(/^## (.+)$/gm));
+ return matches.map((m,i)=>({id:'apartado-'+(i+1),label:m[1],start:m.index,end:matches[i+1]?.index??source.length}));
+}
 export function seccionesEditorial(source){
+ const naturales=apartadosNaturales(source);if(naturales.length)return naturales.map(({id,label})=>({id,label,reference:undefined,paragraphs:[],editorialId:undefined}));
  const main=source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/)[0];
  const sections=Array.from(main.matchAll(/^## (\d+)\. (.+)$/gm),m=>({id:'seccion-'+m[1],label:m[2],reference:undefined,paragraphs:[],editorialId:undefined}));
  if(/\n## Profundización (?:opcional|académica)/.test(source)) sections.push({id:'seccion-fuentes',label:'Fuentes',reference:undefined,paragraphs:[],editorialId:undefined});
@@ -9,6 +16,12 @@ export function seccionesEditorial(source){
  return sections;
 }
 export function renderEditorial(source, selected, tablas='tabla'){
+ const naturales=apartadosNaturales(source);
+ if(naturales.length&&selected?.startsWith('apartado-')){
+  const i=naturales.findIndex(x=>x.id===selected);if(i<0)return '';
+  const x=naturales[i];const intro=i===0?source.slice(0,x.start).replace(/^# .+\n/,''):'';
+  return renderMarkdown(intro+source.slice(x.start,x.end).replace(/^## .+\n/,''));
+ }
  const [main, optional] = source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/);
  const parts = (optional ?? main).split(/\n## (?:\d+\. )?Fuentes\n/);
  const bibliography = parts[1] ?? '';
