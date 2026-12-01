@@ -1,3 +1,3 @@
-# Promoción selectiva — piloto
+# Promoción selectiva — procedimiento vigente
 
 Crear un candidato desde el SHA exacto de la rama destino (develop para laboratorio, main para publicación autorizada). Integrar el mismo paquete sellado sobre ese candidato, nunca fusionar infra/produccion-bvi. Ejecutar node scripts/verificar-promocion.mjs BASE_SHA HEAD_SHA ID, regenerar y verificar índices, ejecutar check, test y build. Revisar el diff y abrir PR al destino. No fusionar si cambió el destino: reconstruir candidato y repetir pruebas. La publicación en main exige autorización explícita posterior a la revisión en laboratorio. El verificador limita archivos y protege divisiones ajenas; no sustituye la comprobación de sellos, índices generados ni revisión del PR. No promueve automáticamente. Los scripts deben estar disponibles en el entorno de validación sin incorporarlos al diff de contenido.
