@@ -22,3 +22,11 @@ ff3208956b6eb6abe1c22390ec58885e08b4a7f8ec1b528e69c818cb180181c5  contexto.md
 3a537f74ab25527bcd4f493ab1a669f354ed53de709f33807132b7555057fb01  ensenanza.md
 201fd082bb218422756ab2d63bc151cfee94de5e6105e7f798b2b54df19d300b  devocional.md
 ```
+
+## Cierre de integración — 2026-12-01
+- Integración develop: 67490a995b6d82143e901b3f5b3061caaf1b7624.
+- Corrección navegación encabezados naturales: 8285db7a3932427d80d7dec8327650a8fb227f71.
+- Seis WebP recibidos desde Android, tamaño y SHA-256 coincidentes; originales Markdown intactos.
+- Usuario informó «Ahora sí está ok» tras la corrección; prueba integral de lectura pendiente de confirmación explícita.
+- Procedimiento: guardar originales inmediatamente, sellar tras aprobación, ZIP maestro en Biblioteca, ZIP WebP plano con nombres canónicos, indicar cantidad exacta de RVE, token vigente, verificar recepción, reutilizar textos sellados y divisiones existentes, admitir encabezados naturales.
+- Pendientes: comprobación independiente de CI final, auditoría de vulnerabilidad npm, cotejos académicos registrados y autorización explícita de publicación. No publicar main.
