@@ -9,6 +9,14 @@
       "title": "La tentación de Jesús",
       "estudioId": "tentacion-de-jesus",
       "afterVerse": 2
+    },
+    {
+      "id": "mat-4-comienzo-predicacion-jesus-12",
+      "startVerse": 12,
+      "endVerse": 17,
+      "title": "El comienzo de la predicación de Jesús",
+      "estudioId": "comienzo-predicacion-jesus",
+      "afterVerse": 12
     }
   ]
 }

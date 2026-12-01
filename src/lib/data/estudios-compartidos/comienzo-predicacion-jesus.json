@@ -1,0 +1,49 @@
+{
+  "id": "comienzo-predicacion-jesus",
+  "title": "El comienzo de la predicación de Jesús",
+  "bannerImage": "images/estudios/comienzo-predicacion-jesus/banner.webp",
+  "contexto": [
+    {
+      "id": "comienzo-predicacion-jesus-contexto",
+      "title": "Cuando una voz fue silenciada y otra comenzó a anunciar esperanza",
+      "type": "contexto",
+      "image": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/contexto.webp"
+    }
+  ],
+  "central": [
+    {
+      "id": "comienzo-predicacion-jesus-exegesis",
+      "title": "El anuncio que resume la misión de Jesús",
+      "type": "exegesis",
+      "image": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/exegesis.webp"
+    },
+    {
+      "id": "comienzo-predicacion-jesus-rve-01",
+      "title": "El reino de Dios se ha acercado",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/rve-01.webp",
+        "alt": "El reino de Dios se ha acercado. La esperanza de Israel, el anuncio de Jesús y las manifestaciones del reino: una realidad presente y una esperanza futura.",
+        "description": "La esperanza de Israel, el anuncio de Jesús y las manifestaciones del reino: una realidad presente y una esperanza futura.",
+        "reference": "Marcos 1:14–15; Mateo 4:12–17"
+      }
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "comienzo-predicacion-jesus-ensenanza",
+      "title": "¿Quién gobierna realmente tu vida?",
+      "type": "ensenanza",
+      "image": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/ensenanza.webp"
+    }
+  ],
+  "devocional": [
+    {
+      "id": "comienzo-predicacion-jesus-devocional",
+      "title": "Volver a escuchar las buenas noticias",
+      "type": "devocional",
+      "image": "/biblia-visual-interactiva/images/estudios/comienzo-predicacion-jesus/devocional.webp"
+    }
+  ]
+}

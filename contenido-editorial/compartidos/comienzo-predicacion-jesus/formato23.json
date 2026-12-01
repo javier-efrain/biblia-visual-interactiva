@@ -1,0 +1,39 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "comienzo-predicacion-jesus-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ff3208956b6eb6abe1c22390ec58885e08b4a7f8ec1b528e69c818cb180181c5"
+    },
+    {
+      "id": "comienzo-predicacion-jesus-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "50433792531f947e53b7807f31e9d24d9087c4a132a1d6126171f700d4f5c5ec"
+    },
+    {
+      "id": "comienzo-predicacion-jesus-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "3a537f74ab25527bcd4f493ab1a669f354ed53de709f33807132b7555057fb01"
+    },
+    {
+      "id": "comienzo-predicacion-jesus-devocional",
+      "archivo": "devocional.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "201fd082bb218422756ab2d63bc151cfee94de5e6105e7f798b2b54df19d300b"
+    }
+  ]
+}
