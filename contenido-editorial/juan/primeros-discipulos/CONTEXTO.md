@@ -30,7 +30,7 @@ El evangelista también relaciona posteriormente a Natanael con Caná de Galilea
 
 Mateo 4:18–22 y Marcos 1:16–20 presentan a Jesús llamando a pescadores junto al lago. Lucas 5:1–11 relaciona el llamado con una pesca extraordinaria. Juan, en cambio, describe encuentros personales, testimonios y conversaciones.
 
-Es posible comprender estos acontecimientos como momentos diferentes de un proceso de discipulado. Sin embargo, ningún evangelista proporciona una cronología suficientemente detallada para reconstruir con absoluta seguridad todas sus relaciones temporales. Conviene reconocer la particularidad de cada narración.
+Mateo y Marcos sitúan el llamado junto al lago después del arresto del Bautista; en Juan, el Bautista todavía está activo. Es posible comprender estos acontecimientos como momentos diferentes de un proceso de discipulado. Sin embargo, ningún evangelista proporciona una cronología suficientemente detallada para reconstruir con absoluta seguridad todas sus relaciones temporales. Conviene reconocer la particularidad de cada narración.
 
 ## Una historia de descubrimiento
 
@@ -39,4 +39,4 @@ Juan ya ha presentado a Jesús como la Palabra que se hizo carne. El lector pose
 A medida que aparecen Andrés, Simón, Felipe y Natanael, surgen diferentes maneras de nombrar a Jesús. Cada encuentro contribuye a mostrar quién es aquel a quien siguen. La pregunta que sostiene la historia no es solamente cómo llegaron estos hombres a convertirse en discípulos, sino quién es Jesús para merecer que lo sigan.
 
 ## Fuentes
-Juan 1:1–51; 2:1–11; 21:2; Mateo 4:18–22; Marcos 1:16–20; Lucas 5:1–11; 2 Samuel 7:12–16. Texto griego cotejado: SBLGNT (2010), https://biblehub.com/sbl/john/1.htm. Las referencias sinópticas quedan pendientes de cotejo externo en esta sesión.
+Juan 1:1–51; 2:1–11; 21:2; Mateo 4:18–22; Marcos 1:16–20; Lucas 5:1–11; 2 Samuel 7:12–16. Texto griego cotejado: SBLGNT (2010), https://biblehub.com/sbl/john/1.htm. Cotejo sinóptico en BSB: https://biblehub.com/matthew/4.htm ; https://biblehub.com/mark/1.htm ; https://biblehub.com/luke/5.htm .
