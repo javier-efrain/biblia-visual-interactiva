@@ -1,0 +1,17 @@
+# BVI — Manual operativo 3.0
+Estado: estándar de producción autorizado por el usuario, 2026-12-01. Publicación web separada, pendiente de validación técnica.
+## Inicio y reanudación
+Leer manual editorial y visual 3.0 consolidados en docs/editorial/experimental-3.0 y sus bases 2.3; comprobar rama develop y registro del estudio. No depender de recuerdos del chat. Identificar pasaje, paralelos del mismo acontecimiento, alcance y estudio existente. No repetir etapas aprobadas.
+## Secuencia obligatoria
+1. Investigación: fuentes consultadas, contexto, texto original, alternativas y paralelos; distinguir certeza e inferencia.
+2. Diagnóstico y planificación: matriz esencial, distribución entre recursos, método pedagógico y objetivo de lectura 20–40 min.
+3. Contexto 500–800 palabras, exégesis 1000–1500 (excepciones justificadas), enseñanza 500–700, devocional 400–600. Entregar por recurso, revisar y obtener aprobación. Guardar Markdown exacto y verificar relectura desde GitHub; registrar SHA-256 real.
+4. Planificar RVE después de aprobar textos. Definir objetivo, técnica, fuentes, proporción y módulos; generar uno por vez salvo autorización de lote. Revisar y aprobar cada recurso. Banner sin texto, espacio izquierdo; cuatro miniaturas diferenciadas. No afirmar que se guardó un PNG si no se verificó el archivo. Si carga manual necesaria, crear carpeta, indicar nombres exactos y verificar cada blob.
+5. Integrar exclusivamente en develop. Inspeccionar esquema existente y ejemplos reales antes de editar. Para estudio compartido usar identificador único, divisiones de todos los pasajes, registro de recursos y formato23.json compatible. Contexto y exégesis con navegación, introducción y fuentes; enseñanza y devocional según estructura aprobada. No cambiar originales por presentación. PNG originales y WebP 95 para banner y miniaturas. Usar rutas compatibles con base oficial y laboratorio.
+6. Generar índices mediante npm run editorial:generar; npm run check; npm test; npm run build. Verificar logs CI, SHA-256, imágenes, navegación, citas, enlaces, móvil y regresión. Registrar lo no verificado. Solicitar prueba del usuario en laboratorio.
+7. Auditoría final académica, editorial, visual, técnica y pedagógica. Registrar pendientes y decisiones explícitas. No declarar verificación sin evidencia.
+8. Publicación solo con autorización expresa. Comparar main y develop en ambos sentidos, preservar cambios exclusivos de main, excluir demos y pruebas, verificar formato editorial en sitio oficial (no solo laboratorio), preparar integración selectiva y validar CI antes de promover. Verificar despliegue y accesos después. No forzar ramas.
+## Registro de progreso por estudio
+Mantener PROGRESO.md junto a originales: identificador, pasajes, versiones editorial/visual/técnica, rama, etapa actual, tabla de recursos con estado (pendiente/borrador/aprobado/integrado/verificado), rutas, commits, hashes comprobados, fuentes pendientes, ejecución CI, autorización y siguiente acción concreta. Actualizar tras cada aprobación o cambio. Al cerrar chat indicar siguiente paso; al abrir otro recuperar registro y archivos antes de actuar.
+## Reglas permanentes
+No publicar sin autorización; no inventar fuentes, hashes, archivos, pruebas ni resultados. No confundir aprobación del lector con certificación académica. Versiones de manuales independientes del esquema técnico. GitHub es fuente maestra; copias de proyecto deben indicar versión y actualizarse cuando cambien.
