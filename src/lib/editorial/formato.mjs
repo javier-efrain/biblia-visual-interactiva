@@ -5,6 +5,7 @@ export function seccionesEditorial(source){
  const main=source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/)[0];
  const sections=Array.from(main.matchAll(/^## (\d+)\. (.+)$/gm),m=>({id:'seccion-'+m[1],label:m[2],reference:undefined,paragraphs:[],editorialId:undefined}));
  if(/\n## Profundización (?:opcional|académica)/.test(source)) sections.push({id:'seccion-fuentes',label:'Fuentes',reference:undefined,paragraphs:[],editorialId:undefined});
+ if(!/\n## Profundización (?:opcional|académica)/.test(source) && /^## Fuentes de referencia$/m.test(source)) sections.push({id:'seccion-bibliografia',label:'Fuentes',reference:undefined,paragraphs:[],editorialId:undefined});
  return sections;
 }
 export function renderEditorial(source, selected, tablas='tabla'){
@@ -16,7 +17,9 @@ export function renderEditorial(source, selected, tablas='tabla'){
   const m=line.match(/^(\d+)\. (.+)$/);
   if(m){if(refs.has(m[1])) throw Error('Fuente duplicada: '+m[1]);refs.set(m[1],renderMarkdown(m[2]));}
  }
- const sections=main.split(/(?=^## \d+\. )/m);
+ const separateBibliography = !optional && /^## Fuentes de referencia$/m.test(main);
+ const readingMain = separateBibliography ? main.split(/^## Fuentes de referencia$/m)[0] : main;
+ const sections=readingMain.split(/(?=^## \d+\. )/m);
  const sectionId=section=>section.match(/^## (\d+)\. /)?.[1];
  const digits='⁰¹²³⁴⁵⁶⁷⁸⁹';
  const cite = html => html.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, token=>{
@@ -32,7 +35,7 @@ export function renderEditorial(source, selected, tablas='tabla'){
    if(selected && selected!=='seccion-'+sectionId(section)) return '';
    return cite(renderMarkdown(selected?section.replace(/^## .+\n/,''):section))+(note?'<aside class="profundizacion-editorial"><strong class="nota-titulo">Profundización académica</strong>'+cite(renderMarkdown(note.replace(/^- (?:\d+\. )?/,'')))+'</aside>':'');
   }).join('\n');
- }else if(selected){const n=Number(selected.replace('seccion-',''));body=cite(renderMarkdown((sections.find(section=>Number(sectionId(section))===n)??'').replace(/^## .+\n/,'')));}else body=cite(renderMarkdown(parts[0]));
+ }else if(selected){const n=Number(selected.replace('seccion-',''));const section=sections.find(section=>Number(sectionId(section))===n)??'';const intro=n===1?sections[0].replace(/^# .+\n/,''):'';body=selected==='seccion-bibliografia'?renderMarkdown(main.split(/^## Fuentes de referencia$/m)[1]??''):cite(renderMarkdown(intro+section.replace(/^## .+\n/,'')));}else body=cite(renderMarkdown(parts[0]));
  if(bibliography && (!selected || selected==='seccion-fuentes' || (optional===undefined && selected===seccionesEditorial(source).find(s=>s.label==='Fuentes')?.id))) body+='<h4>Fuentes</h4>'+renderMarkdown(bibliography);
  for(const [n,html] of refs) body+='<div class="fuente-editorial" id="bvi-fuente-'+n+'" popover><strong>Fuente '+n+'</strong>'+html+'<button type="button" popovertarget="bvi-fuente-'+n+'" popovertargetaction="hide">Cerrar</button></div>';
  if(tablas!=='tarjetas') return body;
