@@ -30,3 +30,6 @@ ff3208956b6eb6abe1c22390ec58885e08b4a7f8ec1b528e69c818cb180181c5  contexto.md
 - Usuario informó «Ahora sí está ok» tras la corrección; prueba integral de lectura pendiente de confirmación explícita.
 - Procedimiento: guardar originales inmediatamente, sellar tras aprobación, ZIP maestro en Biblioteca, ZIP WebP plano con nombres canónicos, indicar cantidad exacta de RVE, token vigente, verificar recepción, reutilizar textos sellados y divisiones existentes, admitir encabezados naturales.
 - Pendientes: comprobación independiente de CI final, auditoría de vulnerabilidad npm, cotejos académicos registrados y autorización explícita de publicación. No publicar main.
+
+## Autorización oficial — 2026-12-01
+Usuario confirmó lectura en laboratorio («quedó joya») y autorizó publicación oficial. Promoción selectiva exclusivamente del estudio y compatibilidad de navegación; no fusionar develop completo. CI y despliegue oficial pendientes de verificación.
