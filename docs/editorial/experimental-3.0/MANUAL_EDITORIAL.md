@@ -23,3 +23,9 @@ Priorizar en Contexto el escenario compartido. No presentar la progresión liter
 Tempestad calmada: Contexto aprobado con eliminación del apartado 5; 8 minutos antes de la corrección. Exégesis V1: 20 minutos, extensión percibida excesiva. V2: 12 minutos, experiencia mucho mejor según el lector; rango 1.000–1.500 ratificado. Familiaridad y mayor velocidad de lectura son factores de confusión. Conteos anteriores estimados. Cotejo académico pendiente. Futura prueba de pasaje breve dentro del rango habitual.
 
 No publicar en main sin autorización explícita.
+
+## Adaptabilidad pastoral — aprobada para pruebas
+
+La enseñanza transforma la comprensión y la vida; el devocional favorece la respuesta personal a Dios. Adaptar el enfoque al pasaje: pastoral, confrontativo, formativo, doctrinal, identidad, ético, restaurador, contemplativo o motivacional. Son opciones combinables, no categorías obligatorias. Determinar la respuesta que surge del texto (consuelo, arrepentimiento, esperanza, corrección, madurez, adoración o compromiso). Los seis elementos de enseñanza del manual vigente son criterios de calidad, no una plantilla rígida; variar aperturas, orden, preguntas y aplicaciones. Evitar uniformidad emocional y repeticiones entre enseñanza y devocional. No imponer porcentajes de énfasis.
+
+Piloto tempestad: enseñanza aprobada por el lector, 5 minutos, cumplió muy bien su función. Subtotal medido: 25 minutos (contexto antes de recorte 8, exégesis V2 12, enseñanza 5). Conservar enseñanza sin cambios.
