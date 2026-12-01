@@ -1,0 +1,41 @@
+{
+  "id": "comienzo-predicacion-jesus",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/banner.webp",
+      "original": "banner.webp",
+      "bytes": 444912,
+      "sha256": "7880b97e2169fdfcff638d840a10e8ab85c7a42df1e5e82e1dbcb758fe9af764"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/contexto.webp",
+      "original": "contexto.webp",
+      "bytes": 214010,
+      "sha256": "357742ab93fb60e0aec5f666292838e90ff0dea76bbc31212ff705b65d81f574"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/devocional.webp",
+      "original": "devocional.webp",
+      "bytes": 115192,
+      "sha256": "984ab3bca1070806b322c77930eec27898bb44069a52116c275877300b7142cb"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/ensenanza.webp",
+      "original": "ensenanza.webp",
+      "bytes": 138668,
+      "sha256": "fa78d0f719279d607b2870dc86b83136e89023c0bdc297175bdd2f4ac47c790e"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/exegesis.webp",
+      "original": "exegesis.webp",
+      "bytes": 115542,
+      "sha256": "4ed360572d8f4f57e87728b667f81adb445bf3b69bd43422313592528b00e735"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/comienzo-predicacion-jesus/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 627434,
+      "sha256": "e5b082394d143a1aa7c3666e70c11c7ae50641918c6d5a31072ae5914760ebd7"
+    }
+  ]
+}
