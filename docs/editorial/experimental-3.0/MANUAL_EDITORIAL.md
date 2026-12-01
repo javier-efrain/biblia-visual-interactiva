@@ -31,3 +31,7 @@ La enseñanza transforma la comprensión y la vida; el devocional favorece la re
 Piloto tempestad: enseñanza aprobada por el lector, 5 minutos, cumplió muy bien su función. Subtotal medido: 25 minutos (contexto antes de recorte 8, exégesis V2 12, enseñanza 5). Conservar enseñanza sin cambios.
 
 Devocional de la tempestad aprobado: valoración muy buena, sin repetición percibida respecto de la enseñanza. Tiempo no registrado. Resultado favorable de la diferenciación pastoral en este piloto, no generalizable todavía. Ambos textos conservados en la carpeta experimental del estudio.
+
+## Independencia de versiones editoriales, visuales y técnicas
+
+El número de versión del manual editorial y del manual visual identifica criterios de producción, no el esquema de almacenamiento ni el motor de presentación. Ambos manuales pueden evolucionar independientemente del formato técnico. Los estudios producidos bajo criterios 3.0 pueden utilizar el formato técnico 2.3 existente cuando sean compatibles. No modificar el generador ni los visores únicamente por un cambio de versión de los manuales. Registrar la procedencia editorial y visual por separado del esquema técnico; cualquier cambio técnico requiere una necesidad funcional concreta y pruebas de regresión. Los sellos SHA-256 verifican la integridad exacta de los originales aprobados, no su calidad académica ni autoría. Las revisiones deliberadas requieren nueva aprobación y nuevo sello. Mantener los experimentos fuera de la publicación oficial hasta autorización explícita.
