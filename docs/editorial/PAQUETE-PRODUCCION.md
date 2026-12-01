@@ -1,0 +1,7 @@
+# Paquete de producción BVI — piloto 1
+
+El paquete JSON contiene versionPaquete: 1, id, lote (identificador de recepción del cargador), aprobado: true, title, titulos, pasajes, rve, imagenes (role, bytes, sha256) y textos (role, markdown, sha256). Los sellos deben proceder de los archivos aprobados, no de una aprobación inferida. El receptor coteja el lote WebP con el manifiesto remoto y el paquete, verifica webpinfo y los cuatro Markdown. No sobrescribe destinos existentes. Ejecutar `npm run estudio:recibir -- paquete.json` para simulación o añadir `--aplicar` para integrar en un checkout aislado. No publica ni modifica ramas por sí mismo. La aprobación editorial y la autorización de publicación son independientes. El piloto conserva los PNG maestros fuera del paquete de distribución. La conversión previa y la promoción a laboratorio siguen pendientes.
+
+## Preparación previa
+
+`npm run estudio:preparar -- metadatos.json originales/ salida-nueva/` requiere Node, cwebp, webpinfo y zip. Los metadatos incluyen los sellos SHA-256 aprobados en `originales` (role, sha256) y `textos` (role, sha256). La carpeta original contiene PNG y Markdown con nombres canónicos. Produce imágenes WebP 95, `imagenes.zip` para el cargador y `paquete.json` para el receptor. No altera originales. Ejecutar en un entorno con acceso real a los archivos; no presupone acceso desde ChatGPT. No publica. La aprobación visual de los derivados y la promoción siguen siendo explícitas.

@@ -17,10 +17,23 @@ for block in marcos-01-01 marcos-01-02 marcos-01-03; do
   test -s "static/banners/$block-banner.webp"
 done
 
-for name in banner contexto exegesis ensenanza devocional; do
-  source="static/images/estudios/tempestad-calmada/$name.png"
-  cwebp -quiet -q 95 -m 6 "$source" -o "${source%.png}.webp"
-done
-for name in rve-01 rve-02 rve-03 rve-04; do
-  test -s "static/images/estudios/tempestad-calmada/$name.png"
+for folder in static/images/estudios/*; do
+  test -d "$folder" || continue
+  if test -s "$folder/banner.webp" && ! test -f "$folder/banner.png"; then
+    for name in banner contexto exegesis ensenanza devocional; do
+      test -s "$folder/$name.webp"
+      webpinfo -quiet "$folder/$name.webp"
+    done
+    for source in "$folder"/rve-*.webp; do
+      test -f "$source" || continue
+      webpinfo -quiet "$source"
+    done
+    continue
+  fi
+  test -f "$folder/banner.png" || continue
+  for name in banner contexto exegesis ensenanza devocional; do
+    source="$folder/$name.png"
+    test -s "$source"
+    cwebp -quiet -q 95 -m 6 "$source" -o "${source%.png}.webp"
+  done
 done
