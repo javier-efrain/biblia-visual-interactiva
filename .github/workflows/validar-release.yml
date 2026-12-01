@@ -15,6 +15,7 @@ jobs:
           node-version: '24'
       - run: node --test scripts/integrar-estudio.test.mjs scripts/cargador-bvi.test.mjs
       - run: sudo apt-get update && sudo apt-get install -y webp
+      - run: node scripts/prueba-integracion-webp.mjs
       - run: bash scripts/optimizar-imagenes.sh
       - run: npm ci
       - run: npm run check
