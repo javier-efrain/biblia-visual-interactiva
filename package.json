@@ -19,7 +19,8 @@
     "test:unit": "vitest",
     "test": "npm run editorial:check && npm run test:unit -- --run",
     "editorial:generar": "node scripts/editorial.mjs",
-    "editorial:check": "node scripts/editorial.mjs --check && node --test scripts/editorial.test.mjs"
+    "editorial:check": "node scripts/editorial.mjs --check && node --test scripts/editorial.test.mjs",
+    "estudio:integrar": "node scripts/integrar-estudio.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

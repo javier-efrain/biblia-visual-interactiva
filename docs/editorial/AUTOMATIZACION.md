@@ -1,0 +1,4 @@
+# Integración automatizada — piloto evangelios
+Preparar cuatro Markdown aprobados en contenido-editorial/compartidos/ID y PNG en static/images/estudios/ID (banner, contexto, exegesis, ensenanza, devocional, rve-01...).
+Paquete JSON: {"id":"ejemplo","title":"Título","aprobado":true,"titulos":{"contexto":"...","exegesis":"...","ensenanza":"...","devocional":"..."},"pasajes":[{"book":"MRK","chapter":4,"startVerse":1,"endVerse":9}],"rve":[{"title":"...","description":"...","reference":"..."}]}
+Ejecutar npm run estudio:integrar -- paquete.json para simular; agregar --aplicar para generar descriptor, divisiones, sellos e índices. No sobrescribe estudios aprobados ni divisiones incompatibles. Ejecutar optimización, check, test y build antes de publicar. La aprobación debe ser real; el campo aprobado no reemplaza revisión humana. Piloto limitado a los cuatro evangelios. No automatiza todavía carga de imágenes ni promoción entre ramas.
