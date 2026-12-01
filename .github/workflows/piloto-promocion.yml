@@ -1,0 +1,34 @@
+name: Piloto aislado de promoción
+on:
+  push:
+    branches: [prueba/promocion-laboratorio]
+permissions:
+  contents: read
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 7b9bb509cb80b7a878aa4d76939344a0eb351203
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y webp
+      - name: Integrar contenido real sin publicar
+        run: |
+          git fetch origin 498d681fd04f2e7a7e8468692ebcc5c662596b6b
+          git config user.name CI
+          git config user.email ci@example.invalid
+          git restore --source=498d681fd04f2e7a7e8468692ebcc5c662596b6b -- scripts/integrar-estudio.mjs scripts/recibir-paquete.mjs scripts/prueba-integracion-webp.mjs scripts/verificar-promocion.mjs docs/pruebas-transferencia/cargador/prueba-tempestad-webp95
+          node scripts/prueba-integracion-webp.mjs
+          git add contenido-editorial/compartidos/tempestad-piloto-webp static/images/estudios/tempestad-piloto-webp src/lib/data/estudios-compartidos/tempestad-piloto-webp.json src/lib/data/divisiones/marcos-16.json src/lib/data/editorial-generado
+          git commit -m 'Candidato temporal no publicable'
+          node scripts/verificar-promocion.mjs 7b9bb509cb80b7a878aa4d76939344a0eb351203 "$(git rev-parse HEAD)" tempestad-piloto-webp
+          git restore --source=498d681fd04f2e7a7e8468692ebcc5c662596b6b -- scripts/optimizar-imagenes.sh
+          bash scripts/optimizar-imagenes.sh
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
