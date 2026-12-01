@@ -16,7 +16,7 @@ El verbo μένω, permanecer, aparece varias veces en esta escena. En ese momen
 
 Pensá en la diferencia entre recibir la dirección de una casa y ser invitado a entrar. Los discípulos no reciben únicamente información sobre Jesús: pasan tiempo con él.
 
-La décima hora indica probablemente un momento avanzado de la tarde según el cómputo diurno habitual. El texto dice que era aproximadamente esa hora. No explica por qué la recuerda ni identifica al segundo discípulo. Aunque se ha propuesto que fuera el autor del Evangelio, esa identificación no puede establecerse a partir de estos versículos.
+La décima hora indica probablemente aproximadamente las cuatro de la tarde según el cómputo diurno habitual. El texto dice que era aproximadamente esa hora. No explica por qué la recuerda ni identifica al segundo discípulo. Aunque se ha propuesto que fuera el autor del Evangelio, esa identificación no puede establecerse a partir de estos versículos.
 
 ## 2. Hemos encontrado al Mesías (40–42)
 
@@ -56,7 +56,7 @@ Jesús no declara que Natanael sea moralmente perfecto. Describe una caracterís
 
 Natanael pregunta cómo lo conoce. Jesús responde que lo había visto debajo de la higuera antes de que Felipe lo llamara.
 
-¿Qué estaba haciendo allí? El evangelista no lo dice. La higuera posee asociaciones bíblicas con la seguridad y la paz, como en Miqueas 4:4. También se han propuesto asociaciones con el estudio religioso. Sin embargo, ninguna demuestra que Natanael estuviera orando, leyendo las Escrituras o meditando precisamente en Jacob.
+¿Qué estaba haciendo allí? El evangelista no lo dice. La higuera posee asociaciones bíblicas con la seguridad y la paz, como en Miqueas 4:4. Sin embargo, esa asociación no demuestra que Natanael estuviera orando, leyendo las Escrituras o meditando precisamente en Jacob.
 
 El significado narrativo seguro está en el conocimiento previo de Jesús, que sorprende a Natanael y provoca su confesión: lo reconoce como Hijo de Dios y Rey de Israel.
 
@@ -68,7 +68,7 @@ Jesús anuncia entonces que Natanael verá cosas mayores. Su confesión es un co
 
 La última declaración transforma el alcance de la historia. Jesús pasa de dirigirse a Natanael en singular a emplear el plural ὄψεσθε, verán. La promesa incluye a otros además de él.
 
-La imagen de los ángeles que suben y bajan remite claramente a Génesis 28. Jacob había soñado con una estructura que comunicaba tierra y cielo. Al despertar, reconoció aquel lugar como casa de Dios y puerta del cielo.
+La imagen de los ángeles que suben y bajan remite claramente a Génesis 28. Jacob había soñado con una estructura que comunicaba tierra y cielo mientras viajaba hacia Harán. Dios le reafirmó las promesas hechas a Abraham y le aseguró su compañía (Génesis 28:13–15). Al despertar, reconoció aquel lugar como casa de Dios y puerta del cielo.
 
 En Juan, sin embargo, no aparece una escalera explícita. Los ángeles ascienden y descienden sobre el Hijo del Hombre. La atención ya no se concentra en una ubicación sagrada, sino en Jesús.
 
@@ -79,4 +79,4 @@ Juan no narra posteriormente una visión literal de esta escena. La promesa pued
 El relato comenzó con hombres que deseaban saber dónde permanecía un maestro. Termina revelando que aquel maestro es el lugar personal del encuentro entre Dios y la humanidad. Los discípulos han iniciado un camino cuya grandeza todavía desconocen.
 
 ## Fuentes
-SBLGNT (2010), Juan 1, https://biblehub.com/sbl/john/1.htm; Génesis 27; 28:10–22; 32:22–32; Salmos 2 y 32; Isaías 53; Miqueas 4:4; Daniel 7:13–14; Juan 1:14–18; 15:1–10. Las alusiones secundarias son posibilidades interpretativas; cotejo externo de referencias veterotestamentarias pendiente.
+SBLGNT (2010), Juan 1, https://biblehub.com/sbl/john/1.htm; Génesis 27; 28:10–22; 32:22–32; Salmos 2 y 32; Isaías 53; Miqueas 4:4; Daniel 7:13–14; Juan 1:14–18; 15:1–10. Cotejo directo de Génesis 27–28, Salmo 2 y Miqueas 4 en BSB: https://biblehub.com/genesis/27.htm ; https://biblehub.com/genesis/28.htm ; https://biblehub.com/psalms/2.htm ; https://biblehub.com/micah/4.htm . Las alusiones secundarias son posibilidades interpretativas.
