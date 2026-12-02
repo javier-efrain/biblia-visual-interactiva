@@ -29,3 +29,6 @@ Sellado SHA-256 de bytes base64 recuperados dos veces, implementación probada c
 37350b48f5ea0ea865b040d06d9f3c6d317c1adeb99f82c8bdda85d650e4a05f  EXEGESIS.md
 083e0421ab14afdfcb946dd666738d876bac615df5e47ec12f6806758f8ba556  ENSENANZA.md
 9524ab8bb4a1dfce8d75c3a9311578d9f4a0a3d5d01fe33f5da072a609c288d3  DEVOCIONAL.md
+
+## RVE 01 aprobado
+Usuario aprobó versión corregida. PNG maestro RVE-01-primeros-discipulos.png conservado en entorno de conversación, 2665651 bytes, SHA-256 d1ccb46581d38a2f67ef1b97728c1c30ba3e5848395a55addd98df0bba9472c6. Transferencia a GitHub pendiente del paquete. RVE 02 autorizado: mapa 3D regional, comparación cronológica Juan/sinópticos; sin rutas exactas ni distancias no verificadas. RVE 03–04 pendientes. Main intacta.
