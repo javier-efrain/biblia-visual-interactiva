@@ -35,3 +35,6 @@ Usuario aprobó versión corregida. PNG maestro RVE-01-primeros-discipulos.png c
 
 ## RVE 02 aprobado
 Usuario aprobó versión corregida. PNG maestro RVE-02-jordan-galilea.png conservado, 3093194 bytes, SHA-256 95367cee4e522c55cfa3defb31338c7dc407fc8a977d29e816e7451a5a553fb2. Transferencia binaria a GitHub pendiente del paquete. RVE 03 autorizado: títulos cristológicos, escenas y significado bíblico. RVE 04 pendiente. Solo develop.
+
+## RVE 03 aprobado
+Usuario aprobó versión definitiva. PNG maestro RVE-03-titulos-cristologicos.png conservado, 2561481 bytes, SHA-256 e23c9424343fb3fc47412f8086d67d858a00b35d2c6b605c327c2be7ba7e7b95. Transferencia binaria pendiente del paquete. RVE 04 autorizado: comparación Jacob y Natanael, Génesis 27, 28, 32 y Juan 1:47–51; distinguir eco posible de alusión explícita. Solo develop.
