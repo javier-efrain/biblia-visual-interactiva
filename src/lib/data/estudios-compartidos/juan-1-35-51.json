@@ -1,0 +1,85 @@
+{
+  "id": "juan-1-35-51",
+  "title": "Los primeros discípulos de Jesús",
+  "bannerImage": "images/estudios/juan-1-35-51/banner.webp",
+  "contexto": [
+    {
+      "id": "juan-1-35-51-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/contexto.webp"
+    }
+  ],
+  "central": [
+    {
+      "id": "juan-1-35-51-exegesis",
+      "title": "Exégesis de Juan 1:35–51",
+      "type": "exegesis",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/exegesis.webp"
+    },
+    {
+      "id": "juan-1-35-51-rve-01",
+      "title": "Los primeros discípulos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
+        "alt": "Los primeros discípulos. Red de encuentros",
+        "description": "Red de encuentros",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-02",
+      "title": "Del Jordán a Galilea",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
+        "alt": "Del Jordán a Galilea. Geografía y cronología",
+        "description": "Geografía y cronología",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-03",
+      "title": "¿Quién es Jesús?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
+        "alt": "¿Quién es Jesús?. Títulos cristológicos",
+        "description": "Títulos cristológicos",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-04",
+      "title": "De Jacob a Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
+        "alt": "De Jacob a Jesús. La conexión con Génesis",
+        "description": "La conexión con Génesis",
+        "reference": "Génesis 28; Juan 1:47–51"
+      }
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "juan-1-35-51-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/ensenanza.webp"
+    }
+  ],
+  "devocional": [
+    {
+      "id": "juan-1-35-51-devocional",
+      "title": "Devocional",
+      "type": "devocional",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/devocional.webp"
+    }
+  ]
+}
