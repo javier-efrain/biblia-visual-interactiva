@@ -38,3 +38,6 @@ Usuario aprobó versión corregida. PNG maestro RVE-02-jordan-galilea.png conser
 
 ## RVE 03 aprobado
 Usuario aprobó versión definitiva. PNG maestro RVE-03-titulos-cristologicos.png conservado, 2561481 bytes, SHA-256 e23c9424343fb3fc47412f8086d67d858a00b35d2c6b605c327c2be7ba7e7b95. Transferencia binaria pendiente del paquete. RVE 04 autorizado: comparación Jacob y Natanael, Génesis 27, 28, 32 y Juan 1:47–51; distinguir eco posible de alusión explícita. Solo develop.
+
+## RVE 04 aprobado
+Usuario aprobó versión definitiva. PNG maestro RVE-04-jacob-jesus.png conservado, 2657852 bytes, SHA-256 26c7515456d613684366d5260d1ac71e310a74c89cd1be9c09d8ea8926e02de1. Transferencia binaria pendiente del paquete. Banner autorizado sin texto, izquierda despejada, personajes centro/derecha. Miniaturas pendientes. Solo develop.
