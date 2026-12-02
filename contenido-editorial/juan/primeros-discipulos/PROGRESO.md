@@ -32,3 +32,6 @@ Sellado SHA-256 de bytes base64 recuperados dos veces, implementación probada c
 
 ## RVE 01 aprobado
 Usuario aprobó versión corregida. PNG maestro RVE-01-primeros-discipulos.png conservado en entorno de conversación, 2665651 bytes, SHA-256 d1ccb46581d38a2f67ef1b97728c1c30ba3e5848395a55addd98df0bba9472c6. Transferencia a GitHub pendiente del paquete. RVE 02 autorizado: mapa 3D regional, comparación cronológica Juan/sinópticos; sin rutas exactas ni distancias no verificadas. RVE 03–04 pendientes. Main intacta.
+
+## RVE 02 aprobado
+Usuario aprobó versión corregida. PNG maestro RVE-02-jordan-galilea.png conservado, 3093194 bytes, SHA-256 95367cee4e522c55cfa3defb31338c7dc407fc8a977d29e816e7451a5a553fb2. Transferencia binaria a GitHub pendiente del paquete. RVE 03 autorizado: títulos cristológicos, escenas y significado bíblico. RVE 04 pendiente. Solo develop.
