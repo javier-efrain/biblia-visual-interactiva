@@ -23,3 +23,9 @@ Enseñanza y devocional revisados sin cambios; estructura y diferenciación adec
 
 ## Aprobación editorial y visual
 Usuario aprobó los cuatro textos sin modificaciones y la planificación de cuatro RVE. No tomó tiempos de lectura; percibió escaso aprendizaje nuevo. Registrar como evaluación cualitativa: priorizar descubrimiento sobre extensión, profundizar conexiones y no repetir lo evidente. Plan aprobado: RVE 01 primeros discípulos (red de encuentros), RVE 02 Jordán–Galilea (mapa y comparación cronológica), RVE 03 títulos cristológicos, RVE 04 Jacob y Jesús. Cotejos bíblicos secundarios completados; bibliografía especializada y geografía no certificadas. Sellado SHA-256 pendiente de cálculo verificable. Solo develop.
+
+Sellado SHA-256 de bytes base64 recuperados dos veces, implementación probada con vector abc. SHA256SUMS commit c36a2f85cca3106b8c1df73addf429f45ded37b3; manifiesto recuperado idéntico: true.
+3d0c7ece19644912c3687e9d94623b955cb3cf9b92149db808ba77b7e99728e6  CONTEXTO.md
+37350b48f5ea0ea865b040d06d9f3c6d317c1adeb99f82c8bdda85d650e4a05f  EXEGESIS.md
+083e0421ab14afdfcb946dd666738d876bac615df5e47ec12f6806758f8ba556  ENSENANZA.md
+9524ab8bb4a1dfce8d75c3a9311578d9f4a0a3d5d01fe33f5da072a609c288d3  DEVOCIONAL.md
