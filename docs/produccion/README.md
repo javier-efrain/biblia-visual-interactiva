@@ -1,0 +1,3 @@
+# Recepción remota BVI
+
+Crear un JSON nuevo en docs/produccion/solicitudes/ de develop con el esquema de docs/editorial/PAQUETE-PRODUCCION.md, sellos aprobados y lote del cargador. El workflow bvi-recepcion.yml se activa por push, recupera selectivamente el lote de infra/produccion-bvi, ejecuta recibir-paquete, check, test y build y conserva un artefacto candidato. No publica ni promueve automáticamente. Revisar ejecución y diff, verificar base vigente y aplicar promoción segura antes de considerar disponible el estudio. Si no aparece ejecución, revisar permisos y evento de push del conector. Primera prueba real: juan-1-35-51, solicitud 2d49886c722f91379a3d2015e310cf44296260e0; resultado pendiente de comprobación.
