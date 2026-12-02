@@ -27,10 +27,10 @@ jobs:
           control=$(git rev-parse HEAD)
           git fetch origin main infra/produccion-bvi
           base=$(git rev-parse origin/main)
-          git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/promociones/ > /tmp/bvi-promotions
+          git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/publicaciones/ > /tmp/bvi-promotions
           test "$(wc -l < /tmp/bvi-promotions)" = 1
           request=$(cat /tmp/bvi-promotions)
-          [[ "$request" =~ ^docs/produccion/promociones/[a-z0-9-]+\.json$ ]]
+          [[ "$request" =~ ^docs/produccion/publicaciones/[a-z0-9-]+\.json$ ]]
           id=$(node -e 'const p=require("./"+process.argv[1]); if(p.destino!=="main"||!p.aprobado||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id))process.exit(1); console.log(p.id)' "$request")
           package="docs/produccion/solicitudes/$id.json"
           lote=$(node -e 'const p=require("./"+process.argv[1]); if(p.id!==process.argv[2]||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1); console.log(p.lote)' "$package" "$id")
@@ -38,7 +38,7 @@ jobs:
           git checkout --detach "$base"
           git restore --source=origin/infra/produccion-bvi -- "docs/pruebas-transferencia/cargador/$lote"
           node scripts/recibir-paquete.mjs /tmp/bvi-package.json --aplicar
-                    rm -rf "docs/pruebas-transferencia/cargador/$lote"
+          rm -rf "docs/pruebas-transferencia/cargador/$lote"
           git add "static/images/estudios/$id" "contenido-editorial/compartidos/$id" "src/lib/data/estudios-compartidos/$id.json" src/lib/data/divisiones src/lib/data/editorial-generado
           git -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: integrar $id para publicación"
           node scripts/verificar-promocion.mjs "$base" "$(git rev-parse HEAD)" "$id"
@@ -46,6 +46,6 @@ jobs:
           npm run check
           npm test
           npm run build
-          git fetch origin develop
-          test "$(git rev-parse origin/develop)" = "$base"
-          git push origin HEAD:refs/heads/develop
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          git push origin "HEAD:refs/heads/candidato-bvi/$id-${{ github.run_id }}"
