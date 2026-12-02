@@ -1,0 +1,59 @@
+{
+  "id": "juan-1-35-51",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/banner.webp",
+      "original": "banner.webp",
+      "bytes": 407622,
+      "sha256": "58eb6e236f1000a46b5c37b7b768724c139bcb1548e025326a4a18f1995e2c9d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/contexto.webp",
+      "original": "contexto.webp",
+      "bytes": 133548,
+      "sha256": "aa6381a6011cab48ad9f60bffccf1e0d7a56e07da9c3d4faa55db9eb9f9ccb37"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/exegesis.webp",
+      "original": "exegesis.webp",
+      "bytes": 153098,
+      "sha256": "b48e95aa4659cfb1455b112e3f38017530425e44c41c9ca804f14e0adf918895"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/ensenanza.webp",
+      "original": "ensenanza.webp",
+      "bytes": 136094,
+      "sha256": "f24df5c3bc210d2d66e262b35b3e48c21cf06ca27e7dda7e279d45bacd49d6e4"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/devocional.webp",
+      "original": "devocional.webp",
+      "bytes": 130328,
+      "sha256": "ca9ff3e1597e69d8750478d47317fc8b8f75d4168dce817aaac871647b905260"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 553046,
+      "sha256": "8be2a430a9409b977f705140734c98fa4bc14c9f701d70dacba85c204971d536"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 730716,
+      "sha256": "8f31e42b5f6aea38d5e37b77c5179f8846c4e49444f2ac804303fb46b6b4887e"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 533952,
+      "sha256": "1aaf26c4c89feebcea1e78fa23b41ed2a2dd06fd8588e785c67c4b9ebd4b75f1"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan-1-35-51/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 583506,
+      "sha256": "f7094bf3ddd550070ac65863d14c15cef49001cda0a0e53208b490ded1838978"
+    }
+  ]
+}
