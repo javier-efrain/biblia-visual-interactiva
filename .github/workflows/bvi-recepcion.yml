@@ -1,0 +1,42 @@
+name: BVI recepción validada
+on:
+  push:
+    branches: [develop]
+    paths: ['docs/produccion/solicitudes/*.json']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update && sudo apt-get install -y webp
+      - name: Recibir solicitudes nuevas
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin infra/produccion-bvi
+          git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/solicitudes/ > /tmp/bvi-requests
+          while IFS= read -r request; do
+            [[ "$request" =~ ^docs/produccion/solicitudes/[a-z0-9-]+\.json$ ]] || exit 1
+            lote=$(node -e 'const p=require("./"+process.argv[1]); if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1); console.log(p.lote)' "$request")
+            git restore --source=origin/infra/produccion-bvi -- "docs/pruebas-transferencia/cargador/$lote"
+            node scripts/recibir-paquete.mjs "$request" --aplicar
+            rm -rf "docs/pruebas-transferencia/cargador/$lote"
+          done < /tmp/bvi-requests
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidato-bvi
+          path: |
+            static/images/estudios/
+            contenido-editorial/compartidos/
+            src/lib/data/
