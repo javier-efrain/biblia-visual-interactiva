@@ -41,3 +41,6 @@ Usuario aprobó versión definitiva. PNG maestro RVE-03-titulos-cristologicos.pn
 
 ## RVE 04 aprobado
 Usuario aprobó versión definitiva. PNG maestro RVE-04-jacob-jesus.png conservado, 2657852 bytes, SHA-256 26c7515456d613684366d5260d1ac71e310a74c89cd1be9c09d8ea8926e02de1. Transferencia binaria pendiente del paquete. Banner autorizado sin texto, izquierda despejada, personajes centro/derecha. Miniaturas pendientes. Solo develop.
+
+## Banner aprobado y excepción de miniaturas
+Usuario aprobó banner PNG de 2423959 bytes, SHA-256 153d925ff807c222a618876cf87389e1a45674bb3cd121b1264af3d75c573138. Usuario decidió explícitamente no utilizar miniaturas. Paquete visual de cinco roles (banner y rve-01 a rve-04), WebP 95. Los scripts actuales de preparación y recepción exigen cuatro miniaturas; requieren adaptación antes de integrar. No publicar en main.
