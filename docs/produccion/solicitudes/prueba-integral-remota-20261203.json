@@ -1,0 +1,46 @@
+{
+  "id": "prueba-integral-remota-20261203",
+  "title": "PRUEBA TÉCNICA — no es un estudio bíblico",
+  "versionPaquete": 1,
+  "aprobado": true,
+  "soloTexto": true,
+  "formatoImagen": "webp95",
+  "pasajes": [
+    {
+      "book": "JHN",
+      "chapter": 21,
+      "startVerse": 25,
+      "endVerse": 25
+    }
+  ],
+  "titulos": {
+    "contexto": "Prueba técnica: contexto",
+    "exegesis": "Prueba técnica: exegesis",
+    "ensenanza": "Prueba técnica: ensenanza",
+    "devocional": "Prueba técnica: devocional"
+  },
+  "textos": [
+    {
+      "role": "contexto",
+      "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "role": "exegesis",
+      "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "role": "ensenanza",
+      "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "role": "devocional",
+      "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    }
+  ],
+  "imagenes": [],
+  "rve": []
+}
