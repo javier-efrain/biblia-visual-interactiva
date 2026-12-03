@@ -30,6 +30,8 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
   const roles=['contexto','exegesis','ensenanza','devocional'];
   const hash=x=>createHash('sha256').update(x).digest('hex');
   fs.mkdirSync(join(root,'originales'));
+  fs.cpSync(resolve('scripts'),join(root,'scripts'),{recursive:true});
+  fs.cpSync(resolve('src/lib/editorial'),join(root,'src/lib/editorial'),{recursive:true});
   const md='# Prueba\n\n## 1. Texto\n\nContenido aprobado.\n';
   for(const role of roles)fs.writeFileSync(join(root,'originales',role+'.md'),md);
   const p={id:'prueba-textual',title:'Prueba',aprobado:true,soloTexto:true,rve:[],pasajes:[{book:'JHN',chapter:1,startVerse:1,endVerse:5}],titulos:Object.fromEntries(roles.map(x=>[x,x])),textos:roles.map(role=>({role,sha256:hash(md)}))};
@@ -40,6 +42,17 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
   assert.ok(!fs.existsSync(join(root,'salida/imagenes.zip')));
   run('recibir-paquete.mjs','salida/paquete.json');
   assert.ok(!fs.existsSync(join(root,'contenido-editorial/compartidos/prueba-textual')));
+  run('recibir-paquete.mjs','salida/paquete.json','--aplicar');
+  const descriptor=JSON.parse(fs.readFileSync(join(root,'src/lib/data/estudios-compartidos/prueba-textual.json'),'utf8'));
+  assert.equal(descriptor.bannerImage,undefined);
+  assert.equal(descriptor.central.length,1);
+  assert.equal(descriptor.central[0].image,undefined);
+  assert.ok(!fs.existsSync(join(root,'static/images/estudios/prueba-textual')));
+  const manifest=JSON.parse(fs.readFileSync(join(root,'contenido-editorial/compartidos/prueba-textual/formato23.json'),'utf8'));
+  assert.equal(manifest.recursos.length,4);
+  for(const e of manifest.recursos)assert.equal(e.sha256,hash(md));
+  assert.throws(()=>run('recibir-paquete.mjs','salida/paquete.json','--aplicar'));
+  paquete.id='prueba-alterada';
   paquete.textos[0].markdown+='alterado';
   fs.writeFileSync(join(root,'alterado.json'),JSON.stringify(paquete));
   assert.throws(()=>run('recibir-paquete.mjs','alterado.json'));
