@@ -1,0 +1,39 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "prueba-integral-remota-20261203-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "id": "prueba-integral-remota-20261203-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "id": "prueba-integral-remota-20261203-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    },
+    {
+      "id": "prueba-integral-remota-20261203-devocional",
+      "archivo": "devocional.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "472cf121a37fbaa29fed792f7497bedb9f2799bb8aa50a2d4b804f27b8118686"
+    }
+  ]
+}

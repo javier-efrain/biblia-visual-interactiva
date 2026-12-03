@@ -1,0 +1,32 @@
+{
+  "id": "prueba-integral-remota-20261203",
+  "title": "PRUEBA TÉCNICA — no es un estudio bíblico",
+  "contexto": [
+    {
+      "id": "prueba-integral-remota-20261203-contexto",
+      "title": "Prueba técnica: contexto",
+      "type": "contexto"
+    }
+  ],
+  "central": [
+    {
+      "id": "prueba-integral-remota-20261203-exegesis",
+      "title": "Prueba técnica: exegesis",
+      "type": "exegesis"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "prueba-integral-remota-20261203-ensenanza",
+      "title": "Prueba técnica: ensenanza",
+      "type": "ensenanza"
+    }
+  ],
+  "devocional": [
+    {
+      "id": "prueba-integral-remota-20261203-devocional",
+      "title": "Prueba técnica: devocional",
+      "type": "devocional"
+    }
+  ]
+}
