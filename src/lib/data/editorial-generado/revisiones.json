@@ -59,6 +59,26 @@
     "navegacion": false,
     "tablas": "tabla"
   },
+  "prueba-disparador-20261203-contexto": {
+    "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+    "navegacion": true,
+    "tablas": "tabla"
+  },
+  "prueba-disparador-20261203-exegesis": {
+    "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+    "navegacion": true,
+    "tablas": "tabla"
+  },
+  "prueba-disparador-20261203-ensenanza": {
+    "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+    "navegacion": false,
+    "tablas": "tabla"
+  },
+  "prueba-disparador-20261203-devocional": {
+    "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
+    "navegacion": false,
+    "tablas": "tabla"
+  },
   "prueba-integral-remota-20261203-contexto": {
     "markdown": "# Prueba técnica BVI\n\n## 1. Prueba\n\nContenido sintético. No es un estudio bíblico.\n",
     "navegacion": true,
