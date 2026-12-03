@@ -25,7 +25,7 @@
   let modoNoche = $state(false);
   let modoLectura = $state<'Lectura' | 'Estudio' | 'Devocional'>('Estudio');
   let temaLectura = $state('Clásico');
-  let estiloDivisiones = $state<'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'>('Editorial');
+  let estiloDivisiones = $state<'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'>('Banner imagen');
   let version = $state('local');
   let versiones = $state<VersionApi[]>([]);
   let librosApi = $state<LibroApi[]>([]);
@@ -34,9 +34,9 @@
   let capituloApiId = $state('');
   let contenidoApi = $state('');
   let avisoVersiones = $state('');
-  let libroId = $state(1);
+  let libroId = $state(43);
   // Referencia única, independiente de la traducción elegida.
-  let referencia = $state({ book: 'GEN', chapter: 1 });
+  let referencia = $state({ book: 'JHN', chapter: 1 });
   let libro = $state<Libro | null>(null);
   let capitulo = $state(1);
   let error = $state('');
@@ -183,7 +183,7 @@
     }
   }
 
-  onMount(() => { void cargarLibro(1); void cargarVersiones(); });
+  onMount(() => { void cargarLibro(43); void cargarVersiones(); });
 
   function cambiarCapitulo(nuevo: number) {
     if (nuevo < 1 || nuevo > totalCapitulos) return;
