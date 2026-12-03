@@ -18,3 +18,33 @@ test('todos los originales históricos siguen siendo renderizables',()=>{const d
 
 test('cita bíblica con línea vacía y referencia en un único bloque',()=>{const html=renderMarkdown('> Hace parar la tempestad.\n>\n> — Salmo 107:29');assert.equal((html.match(/<blockquote>/g)||[]).length,1);assert.ok(html.includes('<p>— Salmo 107:29</p>'));assert.ok(!html.includes('&gt;'));});
 test('metadatos internos no visibles',()=>{const html=renderMarkdown('BVI · Experimental 3.0 · Versión 2\n\nTexto aprobado.\n\n<!-- Cotejo pendiente -->\n### Referencias académicas para el cotejo');assert.ok(html.includes('Texto aprobado.'));assert.ok(html.includes('Referencias académicas'));assert.ok(!/Experimental|pendiente|para el cotejo/.test(html));});
+
+import fs from 'node:fs';
+import os from 'node:os';
+import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
+test('paquete textual: preparación, recepción, sellos y protección de originales',()=>{
+ const root=fs.mkdtempSync(join(os.tmpdir(),'bvi-texto-'));
+ const run=(script,...args)=>execFileSync(process.execPath,[resolve('scripts',script),...args],{cwd:root,stdio:'pipe'});
+ try{
+  const roles=['contexto','exegesis','ensenanza','devocional'];
+  const hash=x=>createHash('sha256').update(x).digest('hex');
+  fs.mkdirSync(join(root,'originales'));
+  const md='# Prueba\n\n## 1. Texto\n\nContenido aprobado.\n';
+  for(const role of roles)fs.writeFileSync(join(root,'originales',role+'.md'),md);
+  const p={id:'prueba-textual',title:'Prueba',aprobado:true,soloTexto:true,rve:[],pasajes:[{book:'JHN',chapter:1,startVerse:1,endVerse:5}],titulos:Object.fromEntries(roles.map(x=>[x,x])),textos:roles.map(role=>({role,sha256:hash(md)}))};
+  fs.writeFileSync(join(root,'meta.json'),JSON.stringify(p));
+  run('preparar-paquete.mjs','meta.json','originales','salida');
+  const paquete=JSON.parse(fs.readFileSync(join(root,'salida/paquete.json'),'utf8'));
+  assert.deepEqual(paquete.imagenes,[]);
+  assert.ok(!fs.existsSync(join(root,'salida/imagenes.zip')));
+  run('recibir-paquete.mjs','salida/paquete.json');
+  assert.ok(!fs.existsSync(join(root,'contenido-editorial/compartidos/prueba-textual')));
+  paquete.textos[0].markdown+='alterado';
+  fs.writeFileSync(join(root,'alterado.json'),JSON.stringify(paquete));
+  assert.throws(()=>run('recibir-paquete.mjs','alterado.json'));
+  delete p.soloTexto;
+  fs.writeFileSync(join(root,'meta.json'),JSON.stringify(p));
+  assert.throws(()=>run('preparar-paquete.mjs','meta.json','originales','otro'));
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
+});
