@@ -10,7 +10,7 @@
     {#if estilo === 'Banner imagen' && fondo}<img class="banner-fondo" src={fondo} alt="" aria-hidden="true" />{/if}
     <span class="banner-etiqueta">{libro.toUpperCase()} {capitulo} · BVI</span>
     <h3>{division.title}</h3>
-    <span class="banner-referencia">Versículos {division.startVerse}–{division.endVerse}</span>
+    <span class="banner-referencia">{division.startVerse === division.endVerse ? `Versículo ${division.startVerse}` : `Versículos ${division.startVerse}–${division.endVerse}`}</span>
   </div>
 {:else}
   <h3 class="titulo-division" class:editorial={estilo === 'Editorial'} class:minimalista={estilo === 'Minimalista'}>{division.title}</h3>
