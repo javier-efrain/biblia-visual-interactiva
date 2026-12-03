@@ -52,6 +52,30 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
   assert.equal(manifest.recursos.length,4);
   for(const e of manifest.recursos)assert.equal(e.sha256,hash(md));
   assert.throws(()=>run('recibir-paquete.mjs','salida/paquete.json','--aplicar'));
+  const descriptorPath=join(root,'src/lib/data/estudios-compartidos/prueba-textual.json');
+  const editorialDir=join(root,'contenido-editorial/compartidos/prueba-textual');
+  const seals=Object.fromEntries(fs.readdirSync(editorialDir).map(f=>[f,hash(fs.readFileSync(join(editorialDir,f)))]));
+  // PNG de prueba generado por el propio codificador a partir de un PPM.
+  fs.writeFileSync(join(root,'pixel.ppm'),'P3\n2 2\n255\n255 0 0 255 0 0 255 0 0 255 0 0\n');
+  const deliver=(role,seq)=>{
+   const lote='visual-'+seq,base='docs/pruebas-transferencia/cargador/'+lote+'/';
+   fs.mkdirSync(join(root,base),{recursive:true});
+   const target=join(root,base,role+'.webp');
+   execFileSync('cwebp',['-quiet','-q','95',join(root,'pixel.ppm'),'-o',target]);
+   const a=fs.readFileSync(target),entry={role,bytes:a.length,sha256:hash(a)};
+   fs.writeFileSync(join(root,base,'imagenes.json'),JSON.stringify({id:lote,files:[{...entry,path:base+role+'.webp'}]}));
+   const visual={id:'prueba-textual',lote,soloVisual:true,aprobado:true,versionPaquete:1,formatoImagen:'webp95',imagenes:[entry],rve:role.startsWith('rve-')?[{role,title:'Mapa',description:'Descripción',reference:'Juan 1'}]:[]};
+   const file=lote+'.json';fs.writeFileSync(join(root,file),JSON.stringify(visual));
+   run('recibir-paquete.mjs',file,'--aplicar');
+   assert.throws(()=>run('recibir-paquete.mjs',file,'--aplicar'));
+   return file;
+  };
+  deliver('banner',1);deliver('rve-03',2);deliver('contexto',3);
+  const visualDescriptor=JSON.parse(fs.readFileSync(descriptorPath,'utf8'));
+  assert.ok(visualDescriptor.bannerImage.endsWith('banner.webp'));
+  assert.ok(visualDescriptor.contexto[0].image.endsWith('contexto.webp'));
+  assert.ok(visualDescriptor.central[1].visual.src.endsWith('rve-03.webp'));
+  for(const [f,sha] of Object.entries(seals))assert.equal(hash(fs.readFileSync(join(editorialDir,f))),sha);
   paquete.id='prueba-alterada';
   paquete.textos[0].markdown+='alterado';
   fs.writeFileSync(join(root,'alterado.json'),JSON.stringify(paquete));
