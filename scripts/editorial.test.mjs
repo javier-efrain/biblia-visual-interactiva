@@ -57,6 +57,9 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
   const seals=Object.fromEntries(fs.readdirSync(editorialDir).map(f=>[f,hash(fs.readFileSync(join(editorialDir,f)))]));
   // PNG de prueba generado por el propio codificador a partir de un PPM.
   fs.writeFileSync(join(root,'pixel.ppm'),Buffer.concat([Buffer.from('P6\n2 2\n255\n'),Buffer.from([255,0,0,255,0,0,255,0,0,255,0,0])]));
+  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
+  git('init');git('config','user.name','BVI test');git('config','user.email','test@example.invalid');
+  git('add','contenido-editorial','src/lib/data');git('commit','-m','Estudio textual integrado');
   const deliver=(role,seq)=>{
    const lote='visual-'+seq,base='docs/pruebas-transferencia/cargador/'+lote+'/';
    fs.mkdirSync(join(root,base),{recursive:true});
@@ -66,7 +69,16 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
    fs.writeFileSync(join(root,base,'imagenes.json'),JSON.stringify({id:lote,files:[{...entry,path:base+role+'.webp'}]}));
    const visual={id:'prueba-textual',lote,soloVisual:true,aprobado:true,versionPaquete:1,formatoImagen:'webp95',imagenes:[entry],rve:role.startsWith('rve-')?[{role,title:'Mapa',description:'Descripción',reference:'Juan 1'}]:[]};
    const file=lote+'.json';fs.writeFileSync(join(root,file),JSON.stringify(visual));
+   const solicitud='prueba-textual-visual-'+seq,request='docs/produccion/solicitudes/'+solicitud+'.json';
+   fs.mkdirSync(join(root,'docs/produccion/solicitudes'),{recursive:true});
+   fs.copyFileSync(join(root,file),join(root,request));
+   git('add',request);git('commit','-m','Solicitud visual');
+   const before=git('rev-parse','HEAD');
+   run('recibir-paquete.mjs',file);
    run('recibir-paquete.mjs',file,'--aplicar');
+   git('add','static/images/estudios','src/lib/data/estudios-compartidos');
+   git('commit','-m','Promoción visual');
+   run('verificar-promocion.mjs',before,git('rev-parse','HEAD'),'prueba-textual',solicitud);
    assert.throws(()=>run('recibir-paquete.mjs',file,'--aplicar'));
    return file;
   };
