@@ -1,0 +1,23 @@
+{
+  "id": "prueba-integral-remota-20261203",
+  "lote": "bvi-prueba-parcial-01",
+  "soloVisual": true,
+  "aprobado": true,
+  "versionPaquete": 1,
+  "formatoImagen": "webp95",
+  "imagenes": [
+    {
+      "role": "rve-03",
+      "bytes": 3098,
+      "sha256": "880248fcdc07115226448d64fa385e6cc722d63e371420c33a1649843fe98247"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-03",
+      "title": "Prueba técnica RVE 03",
+      "description": "Imagen sintética para verificar incorporación incremental.",
+      "reference": "Juan 21:25 — prueba técnica"
+    }
+  ]
+}
