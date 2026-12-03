@@ -13,6 +13,18 @@
       "id": "prueba-integral-remota-20261203-exegesis",
       "title": "Prueba técnica: exegesis",
       "type": "exegesis"
+    },
+    {
+      "id": "prueba-integral-remota-20261203-rve-03",
+      "title": "Prueba técnica RVE 03",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/prueba-integral-remota-20261203/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/prueba-integral-remota-20261203/rve-03.webp",
+        "alt": "Prueba técnica RVE 03. Imagen sintética para verificar incorporación incremental.",
+        "description": "Imagen sintética para verificar incorporación incremental.",
+        "reference": "Juan 21:25 — prueba técnica"
+      }
     }
   ],
   "ensenanza": [
