@@ -56,7 +56,7 @@ test('paquete textual: preparación, recepción, sellos y protección de origina
   const editorialDir=join(root,'contenido-editorial/compartidos/prueba-textual');
   const seals=Object.fromEntries(fs.readdirSync(editorialDir).map(f=>[f,hash(fs.readFileSync(join(editorialDir,f)))]));
   // PNG de prueba generado por el propio codificador a partir de un PPM.
-  fs.writeFileSync(join(root,'pixel.ppm'),'P3\n2 2\n255\n255 0 0 255 0 0 255 0 0 255 0 0\n');
+  fs.writeFileSync(join(root,'pixel.ppm'),Buffer.concat([Buffer.from('P6\n2 2\n255\n'),Buffer.from([255,0,0,255,0,0,255,0,0,255,0,0])]));
   const deliver=(role,seq)=>{
    const lote='visual-'+seq,base='docs/pruebas-transferencia/cargador/'+lote+'/';
    fs.mkdirSync(join(root,base),{recursive:true});
