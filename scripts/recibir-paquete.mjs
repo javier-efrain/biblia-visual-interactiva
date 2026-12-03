@@ -1,7 +1,8 @@
 import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import {createHash} from 'node:crypto';import {execFileSync} from 'node:child_process';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=a=>createHash('sha256').update(a).digest('hex'),fail=m=>{throw Error(m)},slug=s=>typeof s==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s);
 const [file,...args]=process.argv.slice(2);if(!file||args.some(x=>x!=='--aplicar'))fail('Uso: estudio:recibir -- paquete.json [--aplicar]');
-const p=read(file),id=p.id,kinds=['contexto','exegesis','ensenanza','devocional'];if(p.versionPaquete!==1||p.aprobado!==true||!slug(id)||(p.soloTexto!==true&&!slug(p.lote))||!Array.isArray(p.rve)||(p.soloTexto!==true&&!p.rve.length)||p.rve.length>40)fail('Paquete inválido');
+const p=read(file);if(p.soloVisual===true){execFileSync(process.execPath,['scripts/integrar-visuales.mjs',file,...args],{stdio:'inherit'});process.exit(0)}
+const id=p.id,kinds=['contexto','exegesis','ensenanza','devocional'];if(p.versionPaquete!==1||p.aprobado!==true||!slug(id)||(p.soloTexto!==true&&!slug(p.lote))||!Array.isArray(p.rve)||(p.soloTexto!==true&&!p.rve.length)||p.rve.length>40)fail('Paquete inválido');
 if(p.soloTexto===true&&p.rve.length)fail('Paquete textual sin RVE');
 const base='docs/pruebas-transferencia/cargador/'+p.lote+'/',m=p.soloTexto===true?{id:p.lote,files:[]}:read(base+'imagenes.json'),roles=p.soloTexto===true?[]:['banner',...kinds,...p.rve.map((_,i)=>'rve-'+String(i+1).padStart(2,'0'))];
 if(m.id!==p.lote||!Array.isArray(m.files)||m.files.length!==roles.length||!Array.isArray(p.imagenes)||p.imagenes.length!==roles.length||!Array.isArray(p.textos)||p.textos.length!==4)fail('Manifiestos incompletos');
