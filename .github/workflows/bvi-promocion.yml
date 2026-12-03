@@ -32,14 +32,15 @@ jobs:
           request=$(cat /tmp/bvi-promotions)
           [[ "$request" =~ ^docs/produccion/promociones/[a-z0-9-]+\.json$ ]]
           id=$(node -e 'const p=require("./"+process.argv[1]); if(p.destino!=="develop"||!p.aprobado||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id))process.exit(1); console.log(p.id)' "$request")
-          package="docs/produccion/solicitudes/$id.json"
+          solicitud=$(node -e 'const p=require("./"+process.argv[1]); const s=p.solicitud??p.id; if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s))process.exit(1); console.log(s)' "$request")
+          package="docs/produccion/solicitudes/$solicitud.json"
           lote=$(node -e 'const p=require("./"+process.argv[1]); if(p.id!==process.argv[2])process.exit(1); if(p.soloTexto===true)process.exit(0); if(! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1); console.log(p.lote)' "$package" "$id")
           if [[ -n "$lote" ]]; then git restore --source=origin/infra/produccion-bvi -- "docs/pruebas-transferencia/cargador/$lote"; fi
           node scripts/recibir-paquete.mjs "$package" --aplicar
           if [[ -n "$lote" ]]; then rm -rf "docs/pruebas-transferencia/cargador/$lote"; git add "static/images/estudios/$id"; fi
           git add "contenido-editorial/compartidos/$id" "src/lib/data/estudios-compartidos/$id.json" src/lib/data/divisiones src/lib/data/editorial-generado
           git -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: integrar $id en laboratorio"
-          node scripts/verificar-promocion.mjs "$base" "$(git rev-parse HEAD)" "$id"
+          node scripts/verificar-promocion.mjs "$base" "$(git rev-parse HEAD)" "$id" "$solicitud"
           node scripts/editorial.mjs --check
           npm run check
           npm test
