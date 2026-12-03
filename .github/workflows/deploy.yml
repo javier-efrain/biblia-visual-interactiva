@@ -3,6 +3,9 @@ name: Publicar BVI oficial y laboratorio
 on:
   push:
     branches: [main, develop]
+    paths-ignore:
+      - 'docs/produccion/solicitudes/**'
+      - 'docs/produccion/promociones/**'
   workflow_dispatch:
 
 permissions:
@@ -10,7 +13,7 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:

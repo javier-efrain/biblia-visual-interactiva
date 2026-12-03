@@ -5,8 +5,9 @@ on:
     paths: ['docs/produccion/promociones/*.json']
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: bvi-promocion-develop
+  group: github-pages
   cancel-in-progress: false
 jobs:
   promover:
@@ -48,3 +49,7 @@ jobs:
           git fetch origin develop
           test "$(git rev-parse origin/develop)" = "$base"
           git push origin HEAD:refs/heads/develop
+      - name: Solicitar despliegue después de promoción exitosa
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref develop
