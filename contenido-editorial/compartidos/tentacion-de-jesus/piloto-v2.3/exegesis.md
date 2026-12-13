@@ -1,111 +1,47 @@
-# El Hijo de Dios frente al adversario
+# Exégesis profunda y accesible (v2.3) — Jesús en el desierto y las tentaciones
 
-Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13.
+Columna vertebral narrativa: Mateo 4:1–11
+Relatos paralelos integrados: Lucas 4:1–13 y Marcos 1:12–13
+Archivo: 03_exegesis_jesus_en_el_desierto_y_las_tentaciones.md
 
-## 1. El Espíritu lo conduce al desierto
+## Bloque 1: Conducción al desierto y cuarenta días de prueba (Mateo 4:1–2; cf. Lucas 4:1–2; Marcos 1:12–13)
 
-¿Por qué Jesús entra en el desierto inmediatamente después de su bautismo? La voz del Padre acaba de declarar que es su Hijo amado. Ahora esa identidad será puesta a prueba.
+Apenas resuena la voz del cielo que proclama a Jesús como Hijo amado, el relato da un giro abrupto: el mismo Espíritu que descendió sobre Él lo lleva hacia el desierto. La palabra griega que Mateo emplea (anḗchthē) sugiere un ascenso desde el valle bajo del Jordán hacia las tierras altas y áridas de Judea, al tiempo que funciona como un modo discreto de señalar que es Dios quien dirige el movimiento. En Marcos, esa conducción adquiere un impulso dramático casi de choque (ekbállei, «arroja» o «impulsa hacia afuera»), mostrando que la misión de Jesús arranca en un terreno de confrontación abierta contra el adversario, mientras Lucas subraya el acompañamiento continuo del Espíritu (ḗgeto en tô pneúmati) a lo largo de toda la etapa.
 
-Los evangelios distinguen dos acciones: el Espíritu conduce a Jesús y el diablo lo tienta. Dios no lo induce al mal (Santiago 1:13). La prueba ocurre dentro de su misión, no porque haya perdido el favor del Padre.
+¿Por qué el Espíritu llevaría al Hijo recién proclamado a un lugar desolado para ser puesto a prueba? Porque en la historia bíblica una identidad o vocación no se consolida en el vacío, sino cuando es probada. El verbo griego que aparece aquí (peirasthênai) puede significar tanto «examinar o probar la fidelidad» como «tentar o inducir a caer». Cuando lo ejerce el Espíritu, el propósito es revelar y afianzar la obediencia filial de Jesús; cuando lo ejecuta el acusador o tentador (ho diábolos, y en otros momentos Satanâs), la intención es torcer esa filiación para que Jesús actúe según un camino propio, alejado de la voluntad del Padre.
 
-La cuestión que recorre el relato es cómo vivirá Jesús su condición de Hijo: ¿en obediencia al Padre o bajo las condiciones del adversario?
+Durante cuarenta días y cuarenta noches, Jesús permanece en ese espacio inhóspito sin comer. La doble mención de días y noches en Mateo evoca de inmediato a Moisés en el Sinaí, que estuvo cuarenta días y cuarenta noches sin pan ni agua antes de recibir las tablas del pacto, y resuena también con Elías caminando hacia Horeb. Marcos añade un detalle que intensifica la escena: Jesús está allí «con las fieras» y los ángeles lo asisten, mostrando tanto la aspereza de un entorno no domesticado como el respaldo silencioso del cielo en medio de la prueba. Solo al cumplirse ese tiempo el texto dice que Jesús «tuvo hambre» (epeínasen): no se trata de una incomodidad pasajera tras saltarse una comida, sino del desgaste real de un cuerpo llevado al límite, el punto exacto donde el adversario decide intervenir.
 
-## 2. Cuarenta días de prueba
+Para recordar: El Espíritu lleva a Jesús al desierto no para que abandone su identidad filial, sino para que su fidelidad al Padre quede probada antes de comenzar su misión pública.
 
-La tentación no se reduce necesariamente a tres conversaciones. Marcos y Lucas describen una estancia prolongada marcada por la prueba.
+## Bloque 2: La prueba del pan y la confianza en la palabra de Dios (Mateo 4:3–4; cf. Lucas 4:3–4)
 
-Los cuarenta días recuerdan especialmente los cuarenta años de Israel en el desierto. Dios había llamado a Israel su hijo (Éxodo 4:22), pero durante la peregrinación el pueblo tuvo dificultades para confiar en él.
+Con el hambre ya instalada, el tentador entra en escena y apunta directo a la fibra más sensible del momento: «Si eres Hijo de Dios, di que estas piedras se conviertan en pan». En la Judea del siglo I, donde las piedras calizas redondeadas del desierto se parecían a las tortas planas de pan cotidiano y donde un ayuno prolongado dejaba el cuerpo exhausto, la propuesta suena casi razonable. El adversario no le pide que cometa un crimen grosero; le sugiere que use su poder recién afirmado para resolver una necesidad urgente y legítima por su propia cuenta.
 
-Deuteronomio 8:2 explica que aquella experiencia puso de manifiesto lo que había en el corazón del pueblo. Jesús atraviesa una situación semejante y permanece fiel. Esta conexión se fortalece porque sus tres respuestas proceden de las instrucciones que Moisés dio a Israel.
+El truco está en el «si» condicional y en el atajo que propone. Es como si alguien que acaba de recibir un cargo de confianza y un presupuesto público para servir a la comunidad escuchara el consejo de usar esos recursos para comprarse un auto de lujo porque «total, tenés autoridad y necesitás transportarte»: el problema no es necesitar transporte, sino inaugurar el servicio usando la autoridad para uno mismo al margen de quien la dio. Jesús ya había escuchado del cielo que era Hijo; convertir piedras en pan a pedido del tentador habría significado demostrar su filiación bajo las reglas del adversario y en busca de autosuficiencia, en vez de esperar el sustento en las manos del Padre.
 
-## 3. Las piedras y el pan: depender del Padre
+Jesús responde citando Deuteronomio 8:3: «No solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios» (mientras Lucas recoge la primera parte de la frase). En su contexto original, Moisés recordaba a Israel que durante cuarenta años en el desierto Dios los dejó pasar hambre y luego los alimentó con el maná para enseñarles que la vida humana no depende exclusivamente del alimento material, sino de la palabra creadora y fiel de Dios que sostiene. Jesús no desprecia el pan ni niega que el cuerpo necesite comer; lo que afirma es que el alimento físico no es la última palabra sobre la vida, y que obedecer la palabra de Dios pesa más que saciar el hambre por un atajo.
 
-Mateo 4:3–4; Lucas 4:3–4.
+Para recordar: Ser Hijo no consiste en usar el poder para resolver las propias necesidades por cuenta propia, sino en vivir confiado en la palabra y el tiempo de Dios.
 
-Jesús tiene hambre. Convertir una piedra en pan parece una solución razonable. ¿Dónde está entonces la tentación?
+## Bloque 3: El borde del templo y la trampa de forzar a Dios (Mateo 4:5–7; cf. Lucas 4:9–12)
 
-El problema no es comer ni realizar un milagro. El adversario pretende que Jesús utilice su condición de Hijo para actuar bajo sus condiciones.
+Superada la prueba del hambre, el relato lleva a Jesús a Jerusalén, la «ciudad santa», y lo coloca sobre el punto alto o saliente del recinto del templo (pterýgion toû hieroû). En la arquitectura del templo reconstruido por Herodes, ese borde elevado —como la esquina alta sobre el valle del Cedrón o la cubierta del Pórtico Real— ofrecía una caída vertiginosa y un escenario visible. Allí el tentador cambia de estrategia: si antes apeló a la carencia y al hambre oculta en el desierto, ahora apuesta al espectáculo público y a la seguridad religiosa.
 
-Jesús responde con Deuteronomio 8:3. Durante la peregrinación, Dios permitió que Israel experimentara hambre y después lo alimentó con maná. Quería enseñarle que su vida dependía de Dios y de su provisión.
+Lo sorprendente es que el adversario también sabe citar las Escrituras. Toma palabras del Salmo 91:11–12, donde se promete que Dios enviará a sus ángeles para guardar al que confía en Él y evitar que su pie tropiece en una piedra, y las usa como cebo para invitar a Jesús a lanzarse al vacío. Sin embargo, el tentador recorta el texto a su conveniencia y deja fuera la expresión «en todos tus caminos». Ese detalle es decisivo: el Salmo habla de la protección de Dios cuando el creyente camina por el sendero que Dios le marca, no de saltar desde un techo para obligar a Dios a hacer un truco acrobático y demostrar que cumple sus promesas.
 
-El maná era alimento real: Jesús no contrapone las necesidades físicas a las espirituales. Tampoco rechaza todos los milagros de provisión, como demuestra la multiplicación de los panes (Mateo 14:13–21). Rechaza esta propuesta concreta.
+Es como si un conductor pusiera los frenos a prueba lanzándose a toda velocidad por una pendiente pronunciada solo para ver si el sistema responde: exigirle a Dios una señal espectacular en un riesgo fabricado por capricho no es fe, sino presunción. Con una cita de Deuteronomio 6:16 —que remite a cuando Israel en Masá exigió agua y dudó de si Dios estaba o no en medio de ellos—, Jesús corta la trampa de raíz: «No tentarás al Señor tu Dios». Confiar en Dios significa caminar en obediencia dentro de su voluntad, nunca ponerlo en el banquillo para que valide nuestra audacia.
 
-**Significado:** Jesús permanece fiel al Padre incluso cuando experimenta una necesidad legítima. Su hambre no determina su obediencia.
+Para recordar: La verdadera confianza en Dios camina por su voluntad y no le exige espectáculos ni milagros a pedido para probar su fidelidad.
 
-## 4. El templo: confiar sin exigir demostraciones
+## Bloque 4: La oferta de todos los reinos, el quiebre del diálogo y el desenlace (Mateo 4:8–11; cf. Lucas 4:5–8, 13; Marcos 1:13)
 
-Mateo 4:5–7; Lucas 4:9–12.
+En la secuencia de Mateo, el movimiento final lleva a Jesús a un monte muy alto desde donde se le muestran todos los reinos del mundo y su gloria; Lucas, que invierte el orden de estas dos escenas para hacer culminar el relato en Jerusalén, describe la visión como algo contemplado «en un instante de tiempo» (en stigmê chrónou) y subraya que el adversario presenta ese poder sobre los reinos como algo que le ha sido entregado y que puede repartir a quien quiera. En los estudios sobre los Evangelios suele notarse que este cambio de orden responde al diseño narrativo propio de cada autor —Mateo busca un ascenso de escenarios que culmine en una ruptura frontal, y Lucas orienta todo hacia Jerusalén—, y que la visión de los reinos tiene el tono amplio y revelador de las visiones proféticas más que el de un mirador geográfico ordinario.
 
-El adversario propone que Jesús se arroje desde el templo y utiliza Salmo 91:11–12, donde Dios promete protección angelical.
+Aquí la propuesta ya no es disfrazada ni sutil: el tentador ofrece el dominio político y el esplendor de las naciones a cambio de un gesto de sumisión, postrándose en reverencia ante él (proskynéō). Es la oferta de un mesianismo rápido, visible y dominante, sin cruz, sin espera y sin conflicto con los poderes del mundo, pero a costa de entregar la lealtad suprema a quien no es Dios.
 
-La tentación resulta especialmente sutil porque emplea una promesa verdadera. Sin embargo, convierte esa promesa en una exigencia: Jesús debería provocar deliberadamente una situación de peligro para comprobar que Dios lo protegerá.
+Por primera vez en todo el diálogo, Jesús no responde citando un versículo más de Deuteronomio, sino que ordena con autoridad: «¡Vete, Satanás!», y recién entonces formula el principio de Deuteronomio 6:13: adorar y servir únicamente al Señor Dios. Al cambiar proskynéō para dejar en claro que la reverencia y el culto exclusivo pertenecen solo a Dios, Jesús expone la falsedad del atajo: no se puede construir el reino de Dios rindiéndole pleitesía al adversario. Con esa orden tajante el combate en el desierto llega a su clímax y el tentador se retira.
 
-Jesús responde con Deuteronomio 6:16, que recuerda lo ocurrido en Masah. Allí Israel, ante la falta de agua, cuestionó si el Señor realmente estaba con ellos (Éxodo 17:1–7).
+En Mateo, al irse el diablo, se acercan ángeles y sirven a Jesús (diēkónoun), dándole el sustento y el cuidado que rechazó fabricar por su cuenta al principio de la prueba. Marcos resume ese acompañamiento angelical desde el inicio, y Lucas añade una nota sobria que abre hacia el resto del Evangelio: el adversario se aparta solo «hasta un tiempo oportuno», recordando que la victoria en el desierto no elimina las futuras pruebas —desde los conflictos con los líderes y la incomprensión de los discípulos hasta Getsemaní y la cruz—, sino que fija la postura inquebrantable con la que Jesús las enfrentará hasta el final.
 
-El problema no era pedir agua, sino exigir una demostración de la presencia divina. Jesús no necesita poner al Padre a prueba para confiar en él.
-
-**Significado:** confiar en Dios no consiste en obligarlo a demostrar su fidelidad. Jesús acepta su protección sin convertirla en una condición de su obediencia.
-
-## 5. Los reinos: una autoridad que no se compra con adoración
-
-Mateo 4:8–10; Lucas 4:5–8.
-
-El adversario ofrece a Jesús los reinos del mundo y su gloria a cambio de adoración. La autoridad que afirma poseer forma parte de su propia pretensión; el relato no confirma que su dominio sea absoluto.
-
-Jesús responde con Deuteronomio 6:13. Moisés había advertido a Israel que, cuando disfrutara de ciudades, casas y abundancia en la tierra prometida, no olvidara al Señor ni siguiera a otros dioses.
-
-La propuesta enfrenta a Jesús con una cuestión de lealtad. El problema no es recibir autoridad, sino obtenerla mediante la adoración de otro.
-
-Al final de Mateo, Jesús declara que ha recibido toda autoridad (28:18). Lucas vincula su entrada en la gloria con el sufrimiento (24:26). A la luz de estos textos, la oferta puede entenderse como un atajo que evita el camino de obediencia, aunque el tentador no menciona expresamente la cruz.
-
-**Significado:** Jesús rechaza alcanzar incluso un fin relacionado con su misión mediante una lealtad contraria al Padre.
-
-## 6. Entre las fieras y los ángeles
-
-Marcos 1:13; Mateo 4:11.
-
-Marcos presenta a Jesús entre animales salvajes y atendido por ángeles. La imagen reúne la exposición al peligro y la asistencia divina.
-
-El relato recuerda experiencias como la de Elías, quien recibió alimento de un mensajero de Dios durante su huida (1 Reyes 19:5–8). No sabemos qué servicio concreto prestaron los ángeles a Jesús ni si los animales fueron hostiles.
-
-Lo importante es que la presencia del adversario no significa ausencia de Dios. El Hijo atraviesa la prueba sin quedar abandonado.
-
-## 7. La prueba termina, la misión continúa
-
-Mateo 4:11; Marcos 1:13–15; Lucas 4:13–14.
-
-Jesús no permanece en el desierto. Sale de allí para comenzar su misión. Lucas señala que el diablo se aparta hasta una ocasión oportuna: el conflicto no ha desaparecido definitivamente.
-
-Más adelante, la oposición reaparece en el camino hacia la cruz (Lucas 22:3, 28, 53). La fidelidad que caracteriza a Jesús en el desierto continuará marcando su ministerio.
-
-## 8. Síntesis
-
-Las tres tentaciones cuestionan una misma realidad: la fidelidad del Hijo al Padre.
-
-| Propuesta | Respuesta de Jesús |
-|---|---|
-| Satisfacer el hambre bajo las condiciones del adversario | Dependencia de Dios |
-| Exigir una demostración de protección | Confianza en Dios |
-| Recibir autoridad a cambio de adoración | Lealtad exclusiva a Dios |
-
-Jesús permanece fiel donde Israel había tropezado. El relato no enseña simplemente una técnica para resistir tentaciones: revela quién es Jesús y cómo llevará adelante su misión. Hebreos 4:15 afirma que fue tentado, pero sin pecado.
-
-## Profundización opcional (propuesta de desplegables)
-
-- Espíritu: Marcos usa ekbállei, verbo enérgico que no implica resistencia de Jesús.¹
-- Duración: el participio presente de Marcos y Lucas caracteriza la estancia como período de tentación; no determina su frecuencia.¹
-- Pan: la condición griega «si eres Hijo de Dios» no implica necesariamente duda; Lucas 4:4 presenta una variante breve y otra larga.² ³
-- Templo: pterýgion no identifica un punto arquitectónico preciso. La abreviación del Salmo 91 no demuestra por sí sola una falsificación intencional.²
-- Reinos: exousía significa autoridad; la exclusividad de la adoración explicita el contexto de Deuteronomio 6. Variantes de Lucas 4:5,8 no cambian la enseñanza central.³
-- Fieras: Israel, Adán, Isaías y Daniel 4 son conexiones interpretativas de distinto grado de certeza. Marcos no describe ataques ni armonía entre animales.⁴ ⁵
-- Orden: Mateo termina con los reinos y Lucas con Jerusalén; no conocemos con certeza el orden histórico.² ³
-
-## Fuentes
-
-1. Bratcher y Nida (1961), comentario de traducción de Marcos; bibliografía histórica aprobada.
-2. [Mateo 4, NET y SBLGNT](https://www.biblegateway.com/passage/?search=Matthew+4&version=NET%3BSBLGNT).
-3. [Lucas 4, NET y LEB](https://www.biblegateway.com/passage/?search=Luke+4&version=NET%3BLEB).
-4. Heil (2006), CBQ 68, 63–78.
-5. Atkins (2024), [DOI 10.1177/0142064X231211524](https://doi.org/10.1177/0142064X231211524).
-
-Bibliografía reutilizada del estudio anterior; no reconsultada íntegramente. Las referencias bíblicas se mantienen en el cuerpo. Los desplegables y las citas interactivas son propuestas, no funcionalidades implementadas.
+Para recordar: El camino de Jesús rechaza los atajos de poder que exigen comprometer la lealtad a Dios y sostiene su obediencia hasta el final.
