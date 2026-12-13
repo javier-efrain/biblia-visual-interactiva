@@ -13,11 +13,11 @@
     },
     {
       "id": "tempestad-exegesis",
-      "archivo": "exegesis.md",
+      "archivo": "exegesis-drive-fluida.md",
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "b6ff7eb49770c851264c4310222f652c6c1b4ece5230aaf408e5b6f368870f01"
+      "sha256": "85b43991693f030ed86170f02909713bed6c059158139dfc5cb50877c3c9a9e2"
     },
     {
       "id": "tempestad-ensenanza",
