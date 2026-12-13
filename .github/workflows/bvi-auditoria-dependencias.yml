@@ -1,0 +1,32 @@
+name: BVI auditoría de dependencias
+on:
+  push:
+    branches: [develop]
+    paths:
+      - '.github/workflows/bvi-auditoria-dependencias.yml'
+      - 'package.json'
+      - 'package-lock.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Diagnóstico sin modificar dependencias
+        run: |
+          npm ci --ignore-scripts --no-audit
+          npm audit --json > audit.json || true
+          cat audit.json
+          npm audit --omit=dev --json > audit-production.json || true
+          cat audit-production.json
+          node -e 'for (const f of ["audit.json","audit-production.json"]) { const a=JSON.parse(require("fs").readFileSync(f)); if(a.error || !a.metadata) process.exit(1); }'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-npm
+          path: audit*.json
