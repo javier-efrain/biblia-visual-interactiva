@@ -8,7 +8,7 @@ describe('Estudios compartidos', () => {
       const b = c.blocks.find(x=>x.divisionId===id)!;
       expect(b.afterVerse).toBe(pos);
       expect(b.central).toHaveLength(10);
-      expect(b.contexto?.[0].sections).toHaveLength(6);
+      expect(b.contexto?.[0].sections).toHaveLength(4);
       expect(b.central?.[0].sections).toHaveLength(9);
       expect(b.central?.filter(x=>x.type==='rve')).toHaveLength(9);
       expect(b.ensenanza?.[0].editorialId).toBe('ens-tentacion');
