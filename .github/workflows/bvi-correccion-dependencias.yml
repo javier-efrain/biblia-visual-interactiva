@@ -1,0 +1,51 @@
+name: BVI corrección mínima de dependencias
+on:
+  push:
+    branches: [develop]
+    paths: ['.github/workflows/bvi-correccion-dependencias.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  fix:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Actualizar exclusivamente dependencias afectadas
+        run: |
+          npm update cross-spawn minimatch --package-lock-only --ignore-scripts --no-audit
+          git diff --exit-code -- package.json
+          node --input-type=module -e 'import fs from "node:fs"; import {execFileSync} from "node:child_process"; const a=JSON.parse(execFileSync("git",["show","HEAD:package-lock.json"])); const b=JSON.parse(fs.readFileSync("package-lock.json")); for(const k of new Set([...Object.keys(a.packages),...Object.keys(b.packages)])){if(JSON.stringify(a.packages[k])!==JSON.stringify(b.packages[k])){console.log(k,a.packages[k]?.version,b.packages[k]?.version);if(!/node_modules\/(cross-spawn|minimatch)$/.test(k))throw Error("Cambio ajeno: "+k)}}'
+          npm ci
+          npm audit --audit-level=low
+          npm audit --omit=dev --audit-level=low
+      - name: Validar laboratorio
+        env:
+          BVI_BASE_PATH: /biblia-visual-interactiva/pruebas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y webp
+          npm run editorial:generar
+          npm run check
+          npm test
+          npm run build
+      - name: Guardar únicamente lockfile validado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin develop
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/develop)"
+          git add package-lock.json
+          git diff --cached --quiet && exit 1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "BVI: corregir cross-spawn y minimatch"
+          git push origin HEAD:develop
+          gh workflow run deploy.yml --ref develop
