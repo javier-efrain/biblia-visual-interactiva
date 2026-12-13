@@ -1,0 +1,11 @@
+{
+  "id": "tentacion-de-jesus",
+  "solicitud": "tentacion-exegesis-drive-20261213",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 49172612098,
+  "artefacto": {
+    "id": 16699619502,
+    "digest": "sha256:55d627acd0661cc63057356f28a9d5d4e23dd8f2e45bed4635105d05d67eda5b"
+  }
+}
