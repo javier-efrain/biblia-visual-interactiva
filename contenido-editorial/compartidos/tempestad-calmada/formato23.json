@@ -21,11 +21,11 @@
     },
     {
       "id": "tempestad-ensenanza",
-      "archivo": "ensenanza.md",
+      "archivo": "ensenanza-drive.md",
       "navegacion": false,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "f33828138efcb429d04f92c17f248a01aebf1e3585cd5ede9dc58c93427adc9d"
+      "sha256": "ccd6589adebfd7cb46c46288cead1cb88b683fc231df472141b3cd8aca36b41b"
     },
     {
       "id": "tempestad-devocional",
