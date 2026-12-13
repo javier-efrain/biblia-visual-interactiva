@@ -7,7 +7,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: github-pages
+  group: bvi-dependencias-develop
   cancel-in-progress: false
 jobs:
   fix:
