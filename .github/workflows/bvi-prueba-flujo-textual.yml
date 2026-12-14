@@ -1,0 +1,44 @@
+name: BVI prueba aislada de flujo textual
+on:
+  push:
+    branches: [develop]
+    paths: ['.github/workflows/bvi-prueba-flujo-textual.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Ensayar integración conjunta sin publicar
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const dir='contenido-editorial/compartidos/tentacion-de-jesus/piloto-v2.3/';
+          const m=JSON.parse(fs.readFileSync(dir+'formato23.json','utf8'));
+          const textos=['contexto','exegesis','ensenanza'].map(role=>{
+            const e=m.recursos.find(x=>x.archivo===role+'.md');
+            const markdown=fs.readFileSync(dir+e.archivo,'utf8')+'\n';
+            return {role,markdown,sha256Anterior:e.sha256,sha256:createHash('sha256').update(markdown).digest('hex')};
+          });
+          fs.writeFileSync('docs/produccion/solicitudes/ensayo-aislado.json',JSON.stringify({versionPaquete:1,id:'tentacion-de-jesus',aprobado:true,actualizarTexto:true,promocionAutomatica:true,textos}));
+          JS
+          git add docs/produccion/solicitudes/ensayo-aislado.json
+          git -c user.name=bvi-test -c user.email=test@example.invalid commit -m 'Solicitud de prueba local'
+          base=$(git rev-parse HEAD)
+          node scripts/recibir-paquete.mjs docs/produccion/solicitudes/ensayo-aislado.json --aplicar
+          git add contenido-editorial/compartidos/tentacion-de-jesus src/lib/data/editorial-generado
+          git -c user.name=bvi-test -c user.email=test@example.invalid commit -m 'Integración de prueba local'
+          node scripts/verificar-promocion.mjs "$base" "$(git rev-parse HEAD)" tentacion-de-jesus ensayo-aislado
+          npm run check
+          npm test
+          npm run build
