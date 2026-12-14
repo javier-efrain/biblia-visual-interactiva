@@ -2,7 +2,7 @@ name: BVI promoción selectiva
 on:
   push:
     branches: [develop]
-    paths: ['docs/produccion/promociones/*.json']
+    paths: ['docs/produccion/promociones/*.json', 'docs/produccion/solicitudes/*.json']
 permissions:
   contents: write
   actions: write
@@ -22,6 +22,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y webp
       - run: npm ci
       - name: Reconstruir y validar candidato sobre destino vigente
+        id: integrar
         shell: bash
         run: |
           set -euo pipefail
@@ -29,12 +30,24 @@ jobs:
           git fetch origin develop infra/produccion-bvi
           test "$(git rev-parse origin/develop)" = "$base"
           git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/promociones/ > /tmp/bvi-promotions
+          if [[ ! -s /tmp/bvi-promotions ]]; then
+            git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/solicitudes/ > /tmp/bvi-requests
+            test "$(wc -l < /tmp/bvi-requests)" = 1
+            package=$(cat /tmp/bvi-requests)
+            [[ "$package" =~ ^docs/produccion/solicitudes/[a-z0-9-]+\.json$ ]]
+            if ! node -e 'const p=require("./"+process.argv[1]); process.exit(p.actualizarTexto===true&&p.aprobado===true&&p.promocionAutomatica===true?0:1)' "$package"; then
+              echo "Solicitud tradicional: sin promoción automática"; exit 0
+            fi
+            solicitud=$(basename "$package" .json)
+            id=$(node -e 'const p=require("./"+process.argv[1]); if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id))process.exit(1); console.log(p.id)' "$package")
+          else
           test "$(wc -l < /tmp/bvi-promotions)" = 1
           request=$(cat /tmp/bvi-promotions)
           [[ "$request" =~ ^docs/produccion/promociones/[a-z0-9-]+\.json$ ]]
           id=$(node -e 'const p=require("./"+process.argv[1]); if(p.destino!=="develop"||!p.aprobado||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id))process.exit(1); console.log(p.id)' "$request")
           solicitud=$(node -e 'const p=require("./"+process.argv[1]); const s=p.solicitud??p.id; if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s))process.exit(1); console.log(s)' "$request")
           package="docs/produccion/solicitudes/$solicitud.json"
+          fi
           lote=$(node -e 'const p=require("./"+process.argv[1]); if(p.id!==process.argv[2])process.exit(1); if(p.soloTexto===true||p.actualizarTexto===true)process.exit(0); if(! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1); console.log(p.lote)' "$package" "$id")
           if [[ -n "$lote" ]]; then git restore --source=origin/infra/produccion-bvi -- "docs/pruebas-transferencia/cargador/$lote"; fi
           node scripts/recibir-paquete.mjs "$package" --aplicar
@@ -49,7 +62,9 @@ jobs:
           git fetch origin develop
           test "$(git rev-parse origin/develop)" = "$base"
           git push origin HEAD:refs/heads/develop
+          echo "promovido=true" >> "$GITHUB_OUTPUT"
       - name: Solicitar despliegue después de promoción exitosa
+        if: steps.integrar.outputs.promovido == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref develop
