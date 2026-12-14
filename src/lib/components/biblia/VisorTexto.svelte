@@ -2,6 +2,8 @@
   import { tick } from 'svelte';
   import { resolve } from '$app/paths';
   import revisiones from '../../data/editorial-generado/revisiones.json';
+  // Revisiones habilitadas explícitamente fuera del laboratorio.
+  const revisionesOficiales = new Set(["ctx-mrk-1-3","exe-mrk-1-3","ens-mrk-1-3","dev-mrk-1-3"]);
   const revisionesEditoriales = revisiones as Record<string,{markdown:string;navegacion:boolean;tablas:'tabla'|'tarjetas'}>;
   import { seccionesEditorial } from '../../editorial/formato.mjs';
   import TextoEditorial from './TextoEditorial.svelte';
@@ -19,7 +21,7 @@
     contexto: 'Contexto', exegesis: 'Exégesis', ensenanza: 'Enseñanza', devocional: 'Devocional'
   };
   const etiqueta = (tipo: string) => nombres[tipo] ?? 'Recurso';
-  const revision = $derived(resolve('/').includes('/pruebas') && recurso ? revisionesEditoriales[recurso.id] : undefined);
+  const revision = $derived(recurso && (resolve('/').includes('/pruebas') || revisionesOficiales.has(recurso.id)) ? revisionesEditoriales[recurso.id] : undefined);
   const secciones = $derived(revision ? (revision.navegacion ? seccionesEditorial(revision.markdown) : []) : ['contexto', 'exegesis', 'ensenanza', 'devocional'].includes(recurso?.type ?? '') ? (recurso?.sections ?? []) : []);
   const indice = $derived(Math.max(0, secciones.findIndex((s) => s.id === pestana)));
   const activa = $derived(secciones[indice]);
