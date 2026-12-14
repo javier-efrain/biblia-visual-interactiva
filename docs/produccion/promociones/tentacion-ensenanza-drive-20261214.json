@@ -1,0 +1,11 @@
+{
+  "id": "tentacion-de-jesus",
+  "solicitud": "tentacion-ensenanza-drive-20261214",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 49268357543,
+  "artefacto": {
+    "id": 16740129237,
+    "digest": "sha256:294496cf4ab59375cc41ae36965f2c8bfb7e8611283889fa66495a7275b3ed7f"
+  }
+}
