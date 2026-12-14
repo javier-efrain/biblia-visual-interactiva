@@ -1,0 +1,70 @@
+name: BVI ensayo oficial textual
+on:
+  push:
+    branches: [develop]
+    paths: ['docs/produccion/ensayos-oficiales/*.json']
+permissions:
+  contents: read
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reconstruir candidato aislado sobre main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          base=$(git rev-parse origin/main)
+          request=$(git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/ensayos-oficiales/)
+          [[ "$request" =~ ^docs/produccion/ensayos-oficiales/[a-z0-9-]+\.json$ ]]
+          cp "$request" /tmp/bvi-textos.json
+          git worktree add --detach /tmp/bvi-candidato "$base"
+          cp scripts/actualizar-textos.mjs /tmp/bvi-candidato/scripts/
+          cp scripts/editorial.test.mjs /tmp/bvi-candidato/scripts/
+          cd /tmp/bvi-candidato
+          npm ci
+          node scripts/actualizar-textos.mjs /tmp/bvi-textos.json --aplicar
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          import {createHash} from 'node:crypto';
+          const p=JSON.parse(fs.readFileSync('/tmp/bvi-textos.json','utf8'));
+          const git=(...a)=>execFileSync('git',a,{encoding:'utf8'});
+          const index='src/lib/data/editorial-generado/revisiones.json';
+          const before=JSON.parse(git('show','HEAD:'+index));
+          const d=JSON.parse(fs.readFileSync('src/lib/data/estudios-compartidos/'+p.id+'.json','utf8'));
+          const roles={contexto:'contexto',exegesis:'central',ensenanza:'ensenanza',devocional:'devocional'};
+          const allowed=new Set([index,'scripts/editorial.test.mjs']);
+          const manifests=git('ls-tree','-r','--name-only','HEAD','contenido-editorial/compartidos/'+p.id).trim().split('\n').filter(f=>f.endsWith('/formato23.json'));
+          const expected=new Map();
+          for(const t of p.textos){
+            const card=d[roles[t.role]].find(c=>c.type===t.role);
+            const matches=manifests.flatMap(f=>JSON.parse(git('show','HEAD:'+f)).recursos.filter(e=>e.id===card.id).map(e=>({f,e})));
+            if(matches.length!==1)throw Error('Manifiesto ambiguo');
+            const {f,e}=matches[0],target=f.slice(0,-'formato23.json'.length)+e.archivo;
+            if(e.sha256!==t.sha256Anterior||fs.readFileSync(target,'utf8')!==t.markdown||createHash('sha256').update(t.markdown).digest('hex')!==t.sha256)throw Error('Texto incompatible');
+            if(!expected.has(f))expected.set(f,JSON.parse(git('show','HEAD:'+f)));
+            expected.get(f).recursos.find(x=>x.id===card.id).sha256=t.sha256;
+            before[card.id].markdown=t.markdown;allowed.add(f);allowed.add(target);
+          }
+          for(const [f,m] of expected)if(JSON.stringify(m)!==JSON.stringify(JSON.parse(fs.readFileSync(f,'utf8'))))throw Error('Manifiesto fuera de alcance');
+          if(JSON.stringify(before)!==JSON.stringify(JSON.parse(fs.readFileSync(index,'utf8'))))throw Error('Índice fuera de alcance');
+          for(const f of git('diff','--name-only').trim().split('\n'))if(!allowed.has(f))throw Error('Cambio fuera de alcance: '+f);
+          JS
+          npm run check
+          npm test
+          npm run build
+          git diff --binary > /tmp/bvi-candidato.patch
+          git rev-parse HEAD > /tmp/bvi-base.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidato-oficial-textual
+          path: |
+            /tmp/bvi-candidato.patch
+            /tmp/bvi-base.txt
