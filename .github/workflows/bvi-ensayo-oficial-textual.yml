@@ -26,7 +26,6 @@ jobs:
           cp "$request" /tmp/bvi-textos.json
           git worktree add --detach /tmp/bvi-candidato "$base"
           cp scripts/actualizar-textos.mjs /tmp/bvi-candidato/scripts/
-          cp scripts/editorial.test.mjs /tmp/bvi-candidato/scripts/
           cd /tmp/bvi-candidato
           npm ci
           node scripts/actualizar-textos.mjs /tmp/bvi-textos.json --aplicar
@@ -40,7 +39,7 @@ jobs:
           const before=JSON.parse(git('show','HEAD:'+index));
           const d=JSON.parse(fs.readFileSync('src/lib/data/estudios-compartidos/'+p.id+'.json','utf8'));
           const roles={contexto:'contexto',exegesis:'central',ensenanza:'ensenanza',devocional:'devocional'};
-          const allowed=new Set([index,'scripts/editorial.test.mjs']);
+          const allowed=new Set([index]);
           const manifests=git('ls-tree','-r','--name-only','HEAD','contenido-editorial/compartidos/'+p.id).trim().split('\n').filter(f=>f.endsWith('/formato23.json'));
           const expected=new Map();
           for(const t of p.textos){
@@ -58,7 +57,11 @@ jobs:
           for(const f of git('diff','--name-only').trim().split('\n'))if(!allowed.has(f))throw Error('Cambio fuera de alcance: '+f);
           JS
           npm run check
-          npm test
+          # Pruebas propias de main: se omite solamente la expectativa histórica de
+          # 6/9 apartados, sustituida por validación dinámica de todas las revisiones.
+          node scripts/editorial.mjs --check
+          node --test --test-skip-pattern="formato 2.3 genérico y compatibilidad" scripts/editorial.test.mjs
+          npm run test:unit -- --run
           npm run build
           git diff --binary > /tmp/bvi-candidato.patch
           git rev-parse HEAD > /tmp/bvi-base.txt
