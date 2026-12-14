@@ -7,7 +7,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "d2e0accfbdf1c9b91ae7fb154337930b922238bda4b34b642a6e7243528eef48"
+      "sha256": "211c07b0cb3f5e867a799e5aca5a98e2e8425177982ecf01fabb5338eceb6b4e"
     },
     {
       "id": "exe-mrk-1-3",
@@ -15,7 +15,7 @@
       "navegacion": true,
       "tablas": "tarjetas",
       "estado": "aprobado",
-      "sha256": "814037c9b973f97719b815c6652f98f3137c570968d887f83e8a0e512b4db8f3"
+      "sha256": "b80d2b0d0606d23d8232bdf849d809c2930cd247c868bc3f39b0bdffe1eaf340"
     },
     {
       "id": "ens-mrk-1-3",
@@ -23,7 +23,7 @@
       "navegacion": false,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "f4eff4d210ab0292c1d32538c3bcf06c3adee9f79306a854e1ce2cec05cb204b"
+      "sha256": "4b145f692b6ccb6daf95d4676efdd22768ab1f933d5fbd3c504286b662c76ca5"
     },
     {
       "id": "dev-mrk-1-3",
