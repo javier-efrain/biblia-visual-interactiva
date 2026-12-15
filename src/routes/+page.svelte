@@ -3,7 +3,6 @@
   import TextoEditorial from '../lib/components/biblia/TextoEditorial.svelte';
   import originales from '../lib/data/editorial-generado/originales.json';
   const introducciones: Record<string, string> = Object.fromEntries([['MAT','Mateo'],['MRK','Marcos'],['LUK','Lucas'],['JHN','Juan']].map(([id,nombre]) => [id, '# Introducción al Evangelio de ' + nombre + '\n\nTexto provisional para verificar la navegación y el visor editorial.\n\n## Panorama general\n\nEste contenido será reemplazado por la introducción aprobada.']));
-  let introduccion = $derived(esLaboratorio ? introducciones[referencia.book] : undefined);
   let laboratorioAbierto = $state(false);
   const esLaboratorio = resolve('/').includes('/pruebas');
   import { onMount } from 'svelte';
@@ -39,6 +38,7 @@
   let libroId = $state(43);
   // Referencia única, independiente de la traducción elegida.
   let referencia = $state({ book: 'JHN', chapter: 1 });
+  let introduccion = $derived(esLaboratorio ? introducciones[referencia.book] : undefined);
   let libro = $state<Libro | null>(null);
   let capitulo = $state(1);
   let error = $state('');
