@@ -2,6 +2,8 @@
   import { resolve } from '$app/paths';
   import TextoEditorial from '../lib/components/biblia/TextoEditorial.svelte';
   import originales from '../lib/data/editorial-generado/originales.json';
+  const introducciones: Record<string, string> = Object.fromEntries([['MAT','Mateo'],['MRK','Marcos'],['LUK','Lucas'],['JHN','Juan']].map(([id,nombre]) => [id, '# Introducción al Evangelio de ' + nombre + '\n\nTexto provisional para verificar la navegación y el visor editorial.\n\n## Panorama general\n\nEste contenido será reemplazado por la introducción aprobada.']));
+  let introduccion = $derived(esLaboratorio ? introducciones[referencia.book] : undefined);
   let laboratorioAbierto = $state(false);
   const esLaboratorio = resolve('/').includes('/pruebas');
   import { onMount } from 'svelte';
@@ -88,7 +90,7 @@
       if (!datos.chapters?.['1']) throw new Error('El archivo no contiene capítulos válidos');
       if (solicitud !== solicitudActual) return;
       libro = datos;
-      capitulo = datos.chapters[String(capituloDeseado)] ? capituloDeseado : 1;
+      capitulo = capituloDeseado === 0 && esLaboratorio && introducciones[idCanonico(id)] ? 0 : datos.chapters[String(capituloDeseado)] ? capituloDeseado : 1;
       libroId = id;
       referencia = { book: idCanonico(id), chapter: capitulo };
     } catch (e) {
@@ -157,7 +159,7 @@
       capitulosApi = datos.filter((item) => /^\d+$/.test(item.number));
       if (!capitulosApi.length) throw new Error('No hay capítulos disponibles');
       const capituloDestino = capitulosApi.find((item) => Number(item.number) === capituloDeseado) ?? capitulosApi[0];
-      await elegirCapituloApi(capituloDestino.id, solicitud);
+      await elegirCapituloApi(capituloDeseado === 0 && esLaboratorio && introducciones[id] ? '__intro__' : capituloDestino.id, solicitud);
     } catch (e) {
       if (solicitud === solicitudApi) error = String(e);
     } finally {
@@ -168,6 +170,13 @@
   async function elegirCapituloApi(id: string, solicitud = ++solicitudApi) {
     if (solicitud === solicitudApi) { cargando = true; error = ''; }
     try {
+      if (id === '__intro__' && esLaboratorio && introducciones[libroApiId]) {
+        capituloApiId = id;
+        referencia = { book: libroApiId, chapter: 0 };
+        versiculosApi = []; contenidoApi = '';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
       const datos = await pedirApi<{ content: string }>('/bibles/' + encodeURIComponent(version) + '/chapters/' + encodeURIComponent(id) + '?content-type=html&include-notes=false&include-titles=false');
       if (solicitud !== solicitudApi) return;
       const versiculos = extraerVersiculosHtml(datos.content);
@@ -186,7 +195,7 @@
   onMount(() => { void cargarLibro(43); void cargarVersiones(); });
 
   function cambiarCapitulo(nuevo: number) {
-    if (nuevo < 1 || nuevo > totalCapitulos) return;
+    if (nuevo < (introduccion ? 0 : 1) || nuevo > totalCapitulos) return;
     capitulo = nuevo;
     referencia = { book: idCanonico(libroId), chapter: nuevo };
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -302,11 +311,15 @@
           </label>
           <label class="selector"><span>Capítulo</span>
             <select value={capituloApiId} onchange={(evento) => void elegirCapituloApi(evento.currentTarget.value)}>
+              {#if introduccion}<option value="__intro__">Introducción</option>{/if}
               {#each capitulosApi as opcion (opcion.id)}<option value={opcion.id}>{opcion.number}</option>{/each}
             </select>
           </label>
         </div>
         <article class="texto" style:--tamano-letra={`${tamanoLetra}px`}>
+          {#if referencia.chapter === 0 && introduccion}
+            <TextoEditorial markdown={introduccion}/>
+          {:else}
           <h2 class="titulo-lectura">{librosApi.find((item) => item.id === libroApiId)?.name ?? 'Biblia'} {numeroCapituloApi}</h2>
           {#if versiculosApi.length}
             {#each versiculosApi as versiculo (versiculo.verse)}
@@ -327,11 +340,12 @@
           {:else}
             <div class="contenido-api">{contenidoApi}</div>
           {/if}
+          {/if}
         </article>
         <nav class="navegacion" aria-label="Navegación entre capítulos">
-          <button onclick={() => { const i = capitulosApi.findIndex((c) => c.id === capituloApiId); if (i > 0) void elegirCapituloApi(capitulosApi[i - 1].id); }} disabled={numeroCapituloApi <= 1}>← Anterior</button>
-          <span>{numeroCapituloApi} de {capitulosApi.length}</span>
-          <button onclick={() => { const i = capitulosApi.findIndex((c) => c.id === capituloApiId); if (i >= 0 && i < capitulosApi.length - 1) void elegirCapituloApi(capitulosApi[i + 1].id); }} disabled={numeroCapituloApi >= capitulosApi.length}>Siguiente →</button>
+          <button onclick={() => { const i = capitulosApi.findIndex((c) => c.id === capituloApiId); if (i > 0) void elegirCapituloApi(capitulosApi[i - 1].id); else if (i === 0 && introduccion) void elegirCapituloApi('__intro__'); }} disabled={referencia.chapter === 0 || (numeroCapituloApi <= 1 && !introduccion)}>← Anterior</button>
+          <span>{referencia.chapter === 0 ? 'Introducción' : `${numeroCapituloApi} de ${capitulosApi.length}`}</span>
+          <button onclick={() => { const i = capitulosApi.findIndex((c) => c.id === capituloApiId); if (i < capitulosApi.length - 1) void elegirCapituloApi(capitulosApi[i + 1].id); }} disabled={numeroCapituloApi >= capitulosApi.length}>Siguiente →</button>
         </nav>
       {:else if libro}
         <div class="barra">
@@ -350,6 +364,7 @@
               onchange={(evento) => cambiarCapitulo(Number(evento.currentTarget.value))}
               aria-label="Seleccionar capítulo"
             >
+              {#if introduccion}<option value={0}>Introducción</option>{/if}
               {#each Array.from({ length: totalCapitulos }, (_, i) => i + 1) as numero}
                 <option value={numero}>{numero}</option>
               {/each}
@@ -358,6 +373,9 @@
         </div>
 
         <article class="texto" style:--tamano-letra={`${tamanoLetra}px`}>
+          {#if capitulo === 0 && introduccion}
+            <TextoEditorial markdown={introduccion}/>
+          {:else}
           <h2 class="titulo-lectura">{libro.name} {capitulo}</h2>
           {#each versiculos as versiculo (versiculo.verse)}
             {#each divisionesActuales.filter((division) => division.startVerse === versiculo.verse) as division (division.id)}
@@ -374,11 +392,12 @@
               {#if modoLectura === 'Estudio'}<RecursosBloque posicion="final" tarjetas={bloquesEstudio.find((bloque) => bloque.divisionId === division.id)?.ensenanza ?? []} />{:else if modoLectura === 'Devocional'}<RecursosBloque posicion="final" tarjetas={bloquesDevocional.find((bloque) => bloque.divisionId === division.id)?.devocional ?? []} />{/if}
             {/each}
           {/each}
+          {/if}
         </article>
 
         <nav class="navegacion" aria-label="Navegación entre capítulos">
-          <button onclick={() => cambiarCapitulo(capitulo - 1)} disabled={capitulo === 1}>← Anterior</button>
-          <span>{capitulo} de {totalCapitulos}</span>
+          <button onclick={() => cambiarCapitulo(capitulo - 1)} disabled={capitulo === (introduccion ? 0 : 1)}>← Anterior</button>
+          <span>{capitulo === 0 ? 'Introducción' : `${capitulo} de ${totalCapitulos}`}</span>
           <button onclick={() => cambiarCapitulo(capitulo + 1)} disabled={capitulo === totalCapitulos}>Siguiente →</button>
         </nav>
       {/if}
