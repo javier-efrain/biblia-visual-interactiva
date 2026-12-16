@@ -9,7 +9,7 @@ concurrency:
   group: bvi-publicacion-main
   cancel-in-progress: false
 jobs:
-  promover:
+  candidato:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,35 +17,49 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-      - run: sudo apt-get update && sudo apt-get install -y webp
-      - run: npm ci
-      - name: Reconstruir y validar candidato sobre destino vigente
+          node-version: '24'
+      - name: Validar y reconstruir la entrega autorizada
         shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
           set -euo pipefail
-          control=$(git rev-parse HEAD)
-          git fetch origin main infra/produccion-bvi
-          base=$(git rev-parse origin/main)
-          git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- docs/produccion/publicaciones/ > /tmp/bvi-promotions
-          test "$(wc -l < /tmp/bvi-promotions)" = 1
-          request=$(cat /tmp/bvi-promotions)
+          mapfile -t solicitudes < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- docs/produccion/publicaciones/)
+          test "${#solicitudes[@]}" = 1
+          request="${solicitudes[0]}"
           [[ "$request" =~ ^docs/produccion/publicaciones/[a-z0-9-]+\.json$ ]]
-          id=$(node -e 'const p=require("./"+process.argv[1]); if(p.destino!=="main"||!p.aprobado||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id))process.exit(1); console.log(p.id)' "$request")
-          package="docs/produccion/solicitudes/$id.json"
-          lote=$(node -e 'const p=require("./"+process.argv[1]); if(p.id!==process.argv[2]||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1); console.log(p.lote)' "$package" "$id")
-          cp "$package" /tmp/bvi-package.json
+          read -r id solicitud < <(node -e '
+            const p=require("./"+process.argv[1]); const slug=x=>typeof x==="string"&&/^[a-z0-9]+(-[a-z0-9]+)*$/.test(x);
+            const solicitud=p.solicitud??p.id;
+            if(p.destino!=="main"||p.aprobado!==true||!slug(p.id)||!slug(solicitud))process.exit(1);
+            console.log(p.id,solicitud);
+          ' "$request")
+          paquete=$(mktemp /tmp/bvi-publicacion.XXXXXX.json)
+          cp "docs/produccion/solicitudes/$solicitud.json" "$paquete"
+          lote=$(node -e '
+            const p=require(process.argv[1]);
+            if(p.id!==process.argv[2]||p.aprobado!==true||p.actualizarTexto===true||(p.soloVisual===true&&p.soloTexto===true))process.exit(1);
+            if(p.soloTexto===true)process.exit(0);
+            if(typeof p.lote!=="string"||! /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.lote))process.exit(1);
+            console.log(p.lote);
+          ' "$paquete" "$id")
+          git fetch origin main
+          base=$(git rev-parse FETCH_HEAD)
           git checkout --detach "$base"
-          git restore --source=origin/infra/produccion-bvi -- "docs/pruebas-transferencia/cargador/$lote"
-          node scripts/recibir-paquete.mjs /tmp/bvi-package.json --aplicar
-          rm -rf "docs/pruebas-transferencia/cargador/$lote"
-          git add "static/images/estudios/$id" "contenido-editorial/compartidos/$id" "src/lib/data/estudios-compartidos/$id.json" src/lib/data/divisiones src/lib/data/editorial-generado
-          git -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: integrar $id para publicación"
-          node scripts/verificar-promocion.mjs "$base" "$(git rev-parse HEAD)" "$id"
-          node scripts/editorial.mjs --check
+          sudo apt-get update && sudo apt-get install -y webp
+          if [[ -n "$lote" ]]; then
+            git fetch origin infra/produccion-bvi
+            git restore --worktree --source=FETCH_HEAD -- "docs/pruebas-transferencia/cargador/$lote"
+          fi
+          node scripts/preparar-publicacion.mjs "$paquete" "$base"
+          if [[ -n "$lote" ]]; then rm -rf "docs/pruebas-transferencia/cargador/$lote"; fi
+          git add --all
+          git diff --cached --check -- . ":(exclude,glob)contenido-editorial/compartidos/$id/*.md"
+          git -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: candidato oficial para $id"
+          npm ci
           npm run check
           npm test
           npm run build
           git fetch origin main
-          test "$(git rev-parse origin/main)" = "$base"
-          git push origin "HEAD:refs/heads/candidato-bvi/$id-${{ github.run_id }}"
+          test "$(git rev-parse FETCH_HEAD)" = "$base"
+          git push origin "HEAD:refs/heads/candidato-bvi/$id-${GITHUB_RUN_ID}"
