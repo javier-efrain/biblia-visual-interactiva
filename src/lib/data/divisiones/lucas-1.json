@@ -1,0 +1,14 @@
+{
+  "book": "LUK",
+  "chapter": 1,
+  "sections": [
+    {
+      "id": "luk-1-prefacio-historico-lucas-1",
+      "startVerse": 1,
+      "endVerse": 4,
+      "title": "Prefacio histórico de Lucas",
+      "estudioId": "prefacio-historico-lucas",
+      "afterVerse": 1
+    }
+  ]
+}

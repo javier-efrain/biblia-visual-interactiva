@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "prefacio-historico-lucas-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "b5eb7ae211f74bf50ad42d6c747b47db36d6b18621691c8a536013369ad29db4"
+    },
+    {
+      "id": "prefacio-historico-lucas-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "966c05b1170ea1046ebea4bbbaecac43fb9d1dd9f894c1cf9e1c73435cce7160"
+    },
+    {
+      "id": "prefacio-historico-lucas-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9b2edcdecdcaab8e450bd62e6455a06ebbd5d61590debf94e563abc6e372061c"
+    }
+  ]
+}
