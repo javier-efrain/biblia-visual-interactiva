@@ -7,7 +7,7 @@ function inline(s){
   out+='<a href="'+esc(m[2])+'" rel="noopener noreferrer">'+emphasis(m[1])+'</a>';
   last=m.index+m[0].length;
  }
- return out+emphasis(s.slice(last));
+ return out+emphasis(s.slice(last).replace(/\\([.)])/g,'$1'));
 }
 export function renderMarkdown(source){
  const lines=source.replace(/\r\n/g,'\n').replace(/<!--[\s\S]*?-->/g,'').split('\n').filter(line=>!/^BVI · (?:Estudio piloto experimental|Experimental)\b/i.test(line)).map(line=>line==='### Referencias académicas para el cotejo'?'### Referencias académicas':line);let i=0,out=[];
