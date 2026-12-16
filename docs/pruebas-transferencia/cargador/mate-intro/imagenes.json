@@ -1,0 +1,35 @@
+{
+  "id": "mate-intro",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/mate-intro/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 761148,
+      "sha256": "6611c70569da8f2ca36c16af5f00b35b7e13116012f5353273abe83b0ad36b53"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mate-intro/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 876956,
+      "sha256": "83acf99fbcb9997091ad3524127f5e5db7fda36881d89cb7334ef34fa0dc3c91"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mate-intro/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 737570,
+      "sha256": "5dd685944f59fc0102b05e9c8005db92cda4560f5c63435dab9d6623d0ffefaa"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mate-intro/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 766134,
+      "sha256": "25e6df575fff51aa85334afc9aa2d337689df5e6f3861ccff5a12d03d0c89771"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mate-intro/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 815016,
+      "sha256": "73a0723b0f91bc0a371f949d775309fd6be41946512bb6f10b4bc6269415ffa6"
+    }
+  ]
+}
