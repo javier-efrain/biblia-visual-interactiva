@@ -58,6 +58,25 @@ jobs:
         run: |
           bash scripts/optimizar-imagenes.sh
 
+      - name: Incorporar imágenes aprobadas de introducciones
+        working-directory: laboratorio
+        run: |
+          set -euo pipefail
+          git fetch origin 9df17ab5304301e2f5eac9b4b3f2caccb8507606
+          mkdir -p static/imagenes/introducciones/mateo
+          for n in 01 02 03 04 05; do
+            git show "9df17ab5304301e2f5eac9b4b3f2caccb8507606:docs/pruebas-transferencia/cargador/mate-intro/rve-$n.webp" > "static/imagenes/introducciones/mateo/rve-$n.webp"
+            webpinfo "static/imagenes/introducciones/mateo/rve-$n.webp"
+          done
+          cd static/imagenes/introducciones/mateo
+          sha256sum -c <<'EOF'
+          6611c70569da8f2ca36c16af5f00b35b7e13116012f5353273abe83b0ad36b53  rve-01.webp
+          83acf99fbcb9997091ad3524127f5e5db7fda36881d89cb7334ef34fa0dc3c91  rve-02.webp
+          5dd685944f59fc0102b05e9c8005db92cda4560f5c63435dab9d6623d0ffefaa  rve-03.webp
+          25e6df575fff51aa85334afc9aa2d337689df5e6f3861ccff5a12d03d0c89771  rve-04.webp
+          73a0723b0f91bc0a371f949d775309fd6be41946512bb6f10b4bc6269415ffa6  rve-05.webp
+          EOF
+
       - name: Instalar y verificar laboratorio
         working-directory: laboratorio
         env:
