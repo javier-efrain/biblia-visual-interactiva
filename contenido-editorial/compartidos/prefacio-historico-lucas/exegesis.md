@@ -1,0 +1,23 @@
+# **Exégesis profunda y accesible (v2.3) — Prefacio histórico de Lucas**
+
+**Pasaje base:** Lucas 1:1–4
+
+# **Bloque 1: Los relatos previos y la cadena de testigos oculares (Lucas 1:1–2)**
+
+Los primeros cuatro versículos de Lucas forman en griego una única oración cuidadosamente articulada con la que el autor abre no solo su Evangelio, sino también la segunda parte de su obra en Hechos de los Apóstoles. En lugar de iniciar directamente con una escena narrativa, Lucas comienza mirando hacia atrás para situar su propio trabajo dentro de una historia viva que ya venía transmitiéndose: muchos habían emprendido la tarea de poner por escrito una narración ordenada (diēgēsis, un relato seguido y coherente, más que una lista suelta de frases) sobre los acontecimientos que se habían cumplido y confirmado plenamente entre los creyentes.
+
+Lejos de descalificar esos intentos anteriores, Lucas los reconoce con naturalidad y deja en claro de dónde proviene la sustancia de todo ese testimonio. La cadena de transmisión no nace de rumores anónimos ni de especulaciones tardías, sino de quienes «desde el principio fueron testigos oculares y servidores de la palabra». En la expresión griega original, ambas cualidades aparecen estrechamente unidas bajo un mismo grupo: no se trata por un lado de simples espectadores curiosos y por otro de predicadores desconectados de los hechos, sino de personas que presenciaron directamente el ministerio de Jesús desde sus inicios y entregaron su vida a custodiar y anunciar ese mensaje.
+
+Es como reconstruir una noticia de enorme impacto público no a partir de comentarios sueltos en la calle, sino entrevistando a los protagonistas directos que estuvieron en el lugar desde la primera hora y luego dedicaron su vida a documentar y explicar lo sucedido. Con esas dos pinceladas iniciales, Lucas establece la base de credibilidad de todo su relato: antes de que él tomara la pluma, ya existía una memoria viva sostenida por testigos presenciales y por los primeros relatos escritos que circulaban en las comunidades.
+
+**Para recordar:** El relato de Lucas no nace en el vacío ni de rumores tardíos, sino de la memoria fiel transmitida por quienes presenciaron los hechos desde el principio y sirvieron a la palabra.
+
+# **Bloque 2: La investigación minuciosa de Lucas y la certeza para Teófilo (Lucas 1:3–4)**
+
+Apoyado en esa herencia testimonial, Lucas da un paso al frente en primera persona para explicar qué decidió hacer él mismo: habiendo seguido de cerca e investigado con exactitud todas las cosas desde su origen, le pareció bien escribirlas en orden para el «excelentísimo Teófilo». El verbo griego que describe su tarea (parakolouthéō, seguir paso a paso o acompañar atentamente un proceso) junto con los adverbios «desde el origen» (*ánōthen*) y «con exactitud» (*akribōs*) muestran a un autor que no se conforma con repetir de oídas lo primero que encuentra, sino que rastrea los acontecimientos desde sus raíces —comenzando incluso antes del nacimiento de Juan el Bautista y de Jesús— y contrasta con rigor cada pieza de información.
+
+Conviene precisar qué significa que Lucas se proponga escribir «en orden» (kathexēs). No implica necesariamente una cronología de reloj minuto a minuto al estilo de una crónica periodística moderna, sino una exposición consecutiva, articulada y coherente donde cada episodio ocupa el lugar que mejor ilumina el avance del plan de Dios: desde Judea y Galilea hasta el camino hacia Jerusalén, y luego desde Jerusalén hacia las naciones en Hechos. Al mismo tiempo, la dedicatoria al «excelentísimo Teófilo» —un título honorífico habitual en el mundo romano para personas de posición distinguida, como un mecenas o funcionario culto— muestra que el texto estaba pensado para sostenerse con dignidad frente a un lector exigente.
+
+El propósito final de todo ese esfuerzo aparece en el versículo 4: «para que conozcas bien la certeza de las cosas en las cuales has sido instruido». La palabra griega que aquí se traduce como «certeza» o «verdad» (aspháleia) evocaba originalmente aquello que no resbala ni se derrumba, una base firme y probada sobre la cual apoyarse con seguridad. Teófilo ya había recibido enseñanza inicial sobre la fe cristiana, pero Lucas le entrega un relato investigado, ordenado y respaldado por testigos para que esa instrucción deje de ser una noción frágil y se transforme en una convicción sólida, verificada y capaz de resistir cualquier duda.
+
+**Para recordar:** Lucas investiga con rigor desde el origen y ordena su relato para que quien ya fue instruido en la fe pueda apoyarse en una certeza firme y comprobada.

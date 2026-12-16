@@ -54,8 +54,8 @@ export function integrarCompartidos(capitulos: Iterable<CapituloBVI>, fuentes: I
       if (!Number.isInteger(afterVerse) || afterVerse < division.startVerse || afterVerse > division.endVerse) throw new Error('Posición inválida: ' + division.id);
       if (capitulo.blocks.some(b => b.divisionId === division.id) || capitulo.devotionals.some(b => b.divisionId === division.id)) throw new Error('Recursos duplicados: ' + division.id);
       division.bannerImage ??= estudio.bannerImage;
-      capitulo.blocks.push({ divisionId: division.id, afterVerse, contexto: estudio.contexto, central: estudio.central, ensenanza: estudio.ensenanza });
-      capitulo.devotionals.push({ divisionId: division.id, devocional: estudio.devocional });
+      if (estudio.contexto?.length || estudio.central?.length || estudio.ensenanza?.length) capitulo.blocks.push({ divisionId: division.id, afterVerse, contexto: estudio.contexto, central: estudio.central, ensenanza: estudio.ensenanza });
+      if (estudio.devocional?.length) capitulo.devotionals.push({ divisionId: division.id, devocional: estudio.devocional });
     }
   }
 }

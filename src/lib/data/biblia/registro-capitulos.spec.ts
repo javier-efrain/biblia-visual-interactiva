@@ -24,6 +24,14 @@ describe('Estudios compartidos', () => {
     }
     expect(obtenerCapituloBVI('MRK',1)?.blocks.find(x=>x.divisionId==='mrk-1-1')).toBeDefined();
   });
+  it('registra Lucas 1:1–4 con tres recursos y sin devocional', () => {
+    const c = obtenerCapituloBVI('LUK',1)!;
+    const d = c.sections.find(x=>x.estudioId==='prefacio-historico-lucas')!;
+    const b = c.blocks.find(x=>x.divisionId===d.id)!;
+    expect([d.startVerse,d.endVerse]).toEqual([1,4]);
+    expect([b.contexto?.[0].type,b.central?.[0].type,b.ensenanza?.[0].type]).toEqual(['contexto','exegesis','ensenanza']);
+    expect(c.devotionals.some(x=>x.divisionId===d.id)).toBe(false);
+  });
   it('rechaza referencias inexistentes y duplicados', () => {
     const c: CapituloBVI={book:'MAT',chapter:4,sections:[{id:'x',title:'x',startVerse:1,endVerse:2,estudioId:'x'}],blocks:[],devotionals:[]};
     expect(()=>integrarCompartidos([c],[])).toThrow('Estudio inexistente');

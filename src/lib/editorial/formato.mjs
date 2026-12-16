@@ -5,7 +5,9 @@ import {renderMarkdown} from './markdown.mjs';
 function apartadosNaturales(source){
  if(/^## \d+\. /m.test(source)||/\n## Profundización (?:opcional|académica)/.test(source))return [];
  const matches=Array.from(source.matchAll(/^## (.+)$/gm));
- return matches.map((m,i)=>({id:'apartado-'+(i+1),label:m[1],start:m.index,end:matches[i+1]?.index??source.length}));
+ // Google Docs puede exportar bloques editoriales como H1 en negrita.
+ const bloques=matches.length?matches:Array.from(source.matchAll(/^# (\*\*)?(Bloque \d+: .*?)$/gm));
+ return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/\*\*$/,''),start:m.index,end:bloques[i+1]?.index??source.length}));
 }
 export function seccionesEditorial(source){
  const naturales=apartadosNaturales(source);if(naturales.length)return naturales.map(({id,label})=>({id,label,reference:undefined,paragraphs:[],editorialId:undefined}));
@@ -20,7 +22,7 @@ export function renderEditorial(source, selected, tablas='tabla'){
  if(naturales.length&&selected?.startsWith('apartado-')){
   const i=naturales.findIndex(x=>x.id===selected);if(i<0)return '';
   const x=naturales[i];const intro=i===0?source.slice(0,x.start).replace(/^# .+\n/,''):'';
-  return renderMarkdown(intro+source.slice(x.start,x.end).replace(/^## .+\n/,''));
+  return renderMarkdown(intro+source.slice(x.start,x.end).replace(/^#{1,2} .+\n/,''));
  }
  const [main, optional] = source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/);
  const parts = (optional ?? main).split(/\n## (?:\d+\. )?Fuentes\n/);

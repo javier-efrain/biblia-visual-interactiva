@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import { ordenarRoles, tarjetasDelRol } from './roles-editoriales.mjs';
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const hash=a=>createHash('sha256').update(a).digest('hex');
 const fail=m=>{throw Error(m)};
@@ -12,12 +13,14 @@ if(p.soloVisual!==true||p.aprobado!==true||p.versionPaquete!==1||p.formatoImagen
 const descriptor='src/lib/data/estudios-compartidos/'+id+'.json',d=read(descriptor);
 if(d.id!==id)fail('Descriptor incompatible');
 const dir='contenido-editorial/compartidos/'+id+'/',manifest=read(dir+'formato23.json');
-const kinds=['contexto','exegesis','ensenanza','devocional'];
-if(manifest.recursos.length!==4)fail('Estudio editorial incompleto');
-for(const k of kinds){const e=manifest.recursos.find(x=>x.id===id+'-'+k);if(!e||e.archivo!==k+'.md'||e.estado!=='aprobado'||hash(fs.readFileSync(dir+e.archivo))!==e.sha256)fail('Original editorial alterado: '+k)}
+const kinds=ordenarRoles(manifest.recursos.map(e=>e.id.startsWith(id+'-')?e.id.slice(id.length+1):undefined));
+for(const k of kinds){
+ const e=manifest.recursos.find(x=>x.id===id+'-'+k);
+ const [card,...extra]=tarjetasDelRol(d,k);
+ if(!card||card.id!==e.id||extra.length||e.archivo!==k+'.md'||e.estado!=='aprobado'||hash(fs.readFileSync(dir+e.archivo))!==e.sha256)fail('Original editorial alterado o sin tarjeta: '+k);
+}
 const base='docs/pruebas-transferencia/cargador/'+p.lote+'/',m=read(base+'imagenes.json'),dest='static/images/estudios/'+id+'/',url='/biblia-visual-interactiva/images/estudios/'+id+'/';
 if(m.id!==p.lote||!Array.isArray(m.files)||m.files.length!==p.imagenes.length||new Set(p.imagenes.map(x=>x.role)).size!==p.imagenes.length)fail('Manifiesto visual inválido');
-const cards={contexto:d.contexto,exegesis:d.central,ensenanza:d.ensenanza,devocional:d.devocional};
 const rv=p.rve??[];
 if(!Array.isArray(rv)||new Set(rv.map(x=>x.role)).size!==rv.length||rv.some(x=>!/^rve-(0[1-9]|[1-3][0-9]|40)$/.test(x.role)||!p.imagenes.some(i=>i.role===x.role)))fail('Metadatos RVE inválidos');
 const files=[];
@@ -29,11 +32,11 @@ for(const i of p.imagenes){
  execFileSync('webpinfo',['-quiet',src]);
  if(fs.existsSync(target))fail('Imagen existente: '+role);
  if(role==='banner'){if(d.bannerImage)fail('Banner existente');d.bannerImage='images/estudios/'+id+'/banner.webp'}
- else if(kinds.includes(role)){const card=cards[role]?.find(x=>x.type===role);if(!card||card.image)fail('Miniatura existente o tarjeta ausente: '+role);card.image=url+role+'.webp'}
- else{const v=rv.find(x=>x.role===role);if(!v||![v.title,v.description,v.reference].every(x=>typeof x==='string'&&x.trim())||d.central.some(x=>x.id===id+'-'+role))fail('RVE inválido o existente: '+role);d.central.push({id:id+'-'+role,title:v.title,type:'rve',image:url+role+'.webp',visual:{src:url+role+'.webp',alt:v.title+'. '+v.description,description:v.description,reference:v.reference}})}
+ else if(kinds.includes(role)){const card=tarjetasDelRol(d,role)[0];if(!card||card.image)fail('Miniatura existente o tarjeta ausente: '+role);card.image=url+role+'.webp'}
+ else{const v=rv.find(x=>x.role===role);if(!v||![v.title,v.description,v.reference].every(x=>typeof x==='string'&&x.trim())||(d.central??[]).some(x=>x.id===id+'-'+role))fail('RVE inválido o existente: '+role);(d.central??=[]).push({id:id+'-'+role,title:v.title,type:'rve',image:url+role+'.webp',visual:{src:url+role+'.webp',alt:v.title+'. '+v.description,description:v.description,reference:v.reference}})}
  files.push({target,a});
 }
-d.central.sort((a,b)=>a.type==='exegesis'?-1:b.type==='exegesis'?1:a.id.localeCompare(b.id));
+d.central?.sort((a,b)=>a.type==='exegesis'?-1:b.type==='exegesis'?1:a.id.localeCompare(b.id));
 if(args.includes('--aplicar')){
  const original=fs.readFileSync(descriptor),created=[];
  try{fs.mkdirSync(dest,{recursive:true});for(const f of files){fs.writeFileSync(f.target,f.a,{flag:'wx'});created.push(f.target)}fs.writeFileSync(descriptor,JSON.stringify(d,null,2)+'\n');execFileSync(process.execPath,['scripts/editorial.mjs','--check'],{stdio:'inherit'})}

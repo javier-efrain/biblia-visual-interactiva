@@ -1,0 +1,25 @@
+{
+  "id": "prefacio-historico-lucas",
+  "title": "Prefacio histórico de Lucas",
+  "contexto": [
+    {
+      "id": "prefacio-historico-lucas-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "prefacio-historico-lucas-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "prefacio-historico-lucas-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
