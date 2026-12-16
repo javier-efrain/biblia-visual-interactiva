@@ -43,6 +43,7 @@
   let libroId = $state(1);
   // Referencia única, independiente de la traducción elegida.
   let referencia = $state({ book: 'GEN', chapter: 1 });
+  const recursosIntroducciones: Record<string, import('../lib/data/biblia/registro-capitulos').TarjetaRecurso[]> = {"MAT":[{"id":"mat-intro-rve-01","title":"Jesús, el Mesías prometido","type":"rve","image":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-01.webp","visual":{"src":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-01.webp","alt":"Jesús, el Mesías prometido","reference":"Introducción al Evangelio de Mateo"}},{"id":"mat-intro-rve-02","title":"El mundo en tiempos de Jesús","type":"rve","image":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-02.webp","visual":{"src":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-02.webp","alt":"El mundo en tiempos de Jesús","reference":"Introducción al Evangelio de Mateo"}},{"id":"mat-intro-rve-03","title":"La arquitectura del Evangelio","type":"rve","image":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-03.webp","visual":{"src":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-03.webp","alt":"La arquitectura del Evangelio","reference":"Introducción al Evangelio de Mateo"}},{"id":"mat-intro-rve-04","title":"¿Quién es Jesús según Mateo?","type":"rve","image":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-04.webp","visual":{"src":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-04.webp","alt":"¿Quién es Jesús según Mateo?","reference":"Introducción al Evangelio de Mateo"}},{"id":"mat-intro-rve-05","title":"El Reino y la vida del discípulo","type":"rve","image":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-05.webp","visual":{"src":"/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-05.webp","alt":"El Reino y la vida del discípulo","reference":"Introducción al Evangelio de Mateo"}}]};
   let introduccion = $derived(introducciones[referencia.book]);
   let libro = $state<Libro | null>(null);
   let capitulo = $state(1);
@@ -324,6 +325,7 @@
         <article class="texto" style:--tamano-letra={`${tamanoLetra}px`}>
           {#if referencia.chapter === 0 && introduccion}
             <TextoEditorial markdown={introduccion}/>
+            <RecursosBloque tarjetas={recursosIntroducciones[referencia.book] ?? []} posicion="centro" />
           {:else}
           <h2 class="titulo-lectura">{librosApi.find((item) => item.id === libroApiId)?.name ?? 'Biblia'} {numeroCapituloApi}</h2>
           {#if versiculosApi.length}
@@ -380,6 +382,7 @@
         <article class="texto" style:--tamano-letra={`${tamanoLetra}px`}>
           {#if capitulo === 0 && introduccion}
             <TextoEditorial markdown={introduccion}/>
+            <RecursosBloque tarjetas={recursosIntroducciones[referencia.book] ?? []} posicion="centro" />
           {:else}
           <h2 class="titulo-lectura">{libro.name} {capitulo}</h2>
           {#each versiculos as versiculo (versiculo.verse)}
