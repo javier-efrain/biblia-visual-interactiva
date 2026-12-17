@@ -47,7 +47,7 @@
 <VisorImagen recurso={visualSeleccionado} cerrar={() => (visualSeleccionado = null)} />
 
 <style>
-  .recursos { margin: 14px 0 22px; --cuadrado: 82px; --miniatura: 178px; }
+  .recursos { margin: 14px 0 22px; --cuadrado: 82px; --miniatura: 140px; }
   .lista { display: grid; gap: 10px; }
   .carrusel { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-inline: contain; padding: 2px 1px 12px; }
   .tarjeta { --acento: #3b7c6d; --fondo: #e2eee7; min-width: 0; border: 1px solid #d9e5dc; background: #fafcf9; color: #29453b; border-radius: 12px; overflow: hidden; }
@@ -68,9 +68,11 @@
   strong { font: 600 15px/1.3 Georgia, serif; }
   .accion { color: var(--acento); font: 600 11px/1.4 Arial, sans-serif; }
   .miniatura { flex: 0 0 min(var(--miniatura), 72%); scroll-snap-align: start; }
-  .miniatura .apertura { display: block; }
-  .miniatura .imagen { width: 100%; aspect-ratio: 4 / 3; }
-  .miniatura .informacion { min-height: 90px; padding: 10px 12px 13px; }
-  .miniatura strong { font-size: 14px; }
-  @media (max-width: 360px) { .recursos { --cuadrado: 72px; --miniatura: 160px; } .informacion { padding: 9px 11px; } }
+  .miniatura .apertura { display: block; position: relative; aspect-ratio: 1; overflow: hidden; }
+  .miniatura .imagen { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .miniatura .informacion { position: absolute; inset: auto 0 0; min-height: 44%; box-sizing: border-box; padding: 18px 8px 9px; justify-content: flex-end; align-items: center; text-align: center; background: linear-gradient(to bottom, transparent, rgba(0,0,0,.82) 65%, rgba(0,0,0,.96)); color: #fff; }
+  .miniatura .tipo, .miniatura .accion { display: none; }
+  .miniatura strong { font-size: 13px; line-height: 1.2; overflow-wrap: anywhere; }
+  .miniatura .apertura:focus-visible { outline-offset: -4px; z-index: 1; }
+  @media (max-width: 360px) { .recursos { --cuadrado: 72px; --miniatura: 124px; } .informacion { padding: 9px 11px; } }
 </style>
