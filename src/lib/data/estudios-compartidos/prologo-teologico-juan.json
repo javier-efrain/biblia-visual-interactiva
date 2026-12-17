@@ -1,0 +1,25 @@
+{
+  "id": "prologo-teologico-juan",
+  "title": "Prólogo teológico: El Verbo hecho carne",
+  "contexto": [
+    {
+      "id": "prologo-teologico-juan-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "prologo-teologico-juan-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "prologo-teologico-juan-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

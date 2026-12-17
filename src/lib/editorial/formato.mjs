@@ -2,11 +2,20 @@ import {renderMarkdown} from './markdown.mjs';
 
 // Formato editorial 2.3; compatible con documentos aprobados de cualquier libro.
 // BVI 3.0: encabezados naturales, sin modificar los originales sellados.
+function limpiarPresentacion(source){
+ // Solo metadatos explícitos de exportaciones editoriales; no altera el original.
+ source=source.replace(/^# \*\*(?:Contexto|Enseñanza|Exégesis)[^\n]*\(v\d+(?:\.\d+)*\)[^\n]*\n/gm,'');
+ source=source.replace(/^# \*\*Propuesta de bloques temáticos \(botones BVI\)\*\*[^\n]*\n[\s\S]*?(?=^# \*\*Bloque \d+:)/gm,'');
+ source=source.replace(/^([^\n]*?)(?:\s*\\?\|\s*)?(?:\*{1,2})?Archivo (?:en Drive|de referencia):[^\n]*$/gmi,(_,prefix)=>/Pasaje base:/i.test(prefix)?prefix.replace(/\s*\\?\|\s*$/,'').replace(/^\*([^*]+)$/,'*$1*'):'');
+ return source;
+}
 function apartadosNaturales(source){
  if(/^## \d+\. /m.test(source)||/\n## Profundización (?:opcional|académica)/.test(source))return [];
  const matches=Array.from(source.matchAll(/^## (.+)$/gm));
  // Google Docs puede exportar bloques editoriales como H1 en negrita.
- const bloques=matches.length?matches:Array.from(source.matchAll(/^# (\*\*)?(Bloque \d+: .*?)$/gm));
+ const explicitos=Array.from(source.matchAll(/^# (\*\*)?(Bloque \d+: .*?)$/gm));
+ const tematicos=Array.from(source.matchAll(/^# (\*\*)?(.+?\([^()\n]+\d+:\d+(?:[–-]\d+)?\)(?:\*\*)?)$/gm));
+ const bloques=matches.length?matches:explicitos.length?explicitos:tematicos.length>1?tematicos:[];
  return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/\*\*$/,''),start:m.index,end:bloques[i+1]?.index??source.length}));
 }
 export function seccionesEditorial(source){
@@ -18,6 +27,7 @@ export function seccionesEditorial(source){
  return sections;
 }
 export function renderEditorial(source, selected, tablas='tabla'){
+ source=limpiarPresentacion(source);
  const naturales=apartadosNaturales(source);
  if(naturales.length&&selected?.startsWith('apartado-')){
   const i=naturales.findIndex(x=>x.id===selected);if(i<0)return '';
