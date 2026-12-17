@@ -14,7 +14,7 @@
     {
       "id": "prologo-teologico-juan-exegesis",
       "archivo": "exegesis.md",
-      "navegacion": false,
+      "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
       "sha256": "c41b566bf013e9458e0b777980b0c947d52a269b9f0e112717b79a0d2a158c87"
