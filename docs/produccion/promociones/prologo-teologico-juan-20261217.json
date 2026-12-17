@@ -1,0 +1,11 @@
+{
+  "id": "prologo-teologico-juan",
+  "solicitud": "prologo-teologico-juan-20261217",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50159862912,
+  "artefacto": {
+    "id": 17165551267,
+    "digest": "sha256:5894ff18699e141e5319b51902e2c85bdabf284483675a25de4fcf56a5f2f197"
+  }
+}
