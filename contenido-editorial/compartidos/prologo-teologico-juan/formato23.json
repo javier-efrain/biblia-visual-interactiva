@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "prologo-teologico-juan-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ae6c9448cdd02b79376078af7bcb5ed9d285c748924ee53f9a517b2f2129948e"
+    },
+    {
+      "id": "prologo-teologico-juan-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "c41b566bf013e9458e0b777980b0c947d52a269b9f0e112717b79a0d2a158c87"
+    },
+    {
+      "id": "prologo-teologico-juan-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "1e9f9425d2817c8b202c86c1d0385273427a26a8f4999a71c794382b1c6c460c"
+    }
+  ]
+}
