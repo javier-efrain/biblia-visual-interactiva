@@ -22,10 +22,10 @@ Reutilizar **un único lector**, **un componente de tarjetas** y **una estructur
 Los banners/subtítulos y el texto bíblico se mantienen en los tres modos.
 
 ## Contrato visual (móvil primero)
-- Banner: horizontal, alto objetivo 100–115 px, título con zona segura; los diseños CSS y con imagen siguen siendo opciones.
+- Banner: horizontal, compacto: mínimo CSS 28 px (25 px móvil), imagen 38 px; altura flexible según título. CSS sin imagen por defecto; banner ilustrado compacto pendiente de prueba visual.
 - Contexto / Enseñanza / Devocional: tarjeta horizontal, imagen **1:1** a la izquierda, lado **82 px** (72 px en pantallas <=360 px). No se exige imagen: el componente dibuja un marcador visual genérico.
-- Exégesis / RVE: miniatura vertical en carrusel, ancho **178 px** (160 px en pantallas <=360 px), imagen superior **4:3**, texto debajo.
-- Las imágenes definitivas se generan para su proporción de destino: cuadradas 1024×1024 y miniaturas 1200×900, o resoluciones equivalentes. `object-fit: cover`; mantener sujetos y texto lejos de bordes. Evitar texto incrustado en la imagen: el título es HTML accesible.
+- Exégesis / RVE: miniatura cuadrada 1:1 en carrusel, **140 px** (124 px en pantallas <=360 px), imagen completa, degradado negro inferior y título blanco superpuesto.
+- Las imágenes definitivas se generan para su proporción de destino: cuadradas 1024×1024, o resoluciones equivalentes. `object-fit: cover`; mantener sujetos y texto lejos de bordes. Evitar texto incrustado en la imagen: el título es HTML accesible.
 - El componente permite el campo opcional `image` (ruta de imagen publicada); no requiere una imagen para funcionar.
 - Los tamaños se ajustan mediante variables CSS `--cuadrado` y `--miniatura`, no con cambios dispersos.
 
@@ -34,7 +34,7 @@ Una división tiene `id`, `startVerse`, `endVerse`, `title`.
 Un bloque de Estudio usa `divisionId`, `afterVerse`, `contexto[]`, `central[]`, `ensenanza[]`.
 Un bloque de Devocional usa `divisionId`, `devocional[]`.
 Cada tarjeta tiene `id`, `title`, `type` y opcionalmente `image`. Los tipos admitidos son `contexto`, `exegesis`, `rve`, `ensenanza`, `devocional`.
-Arrays ausentes o vacíos no deben mostrar tarjetas. `afterVerse` se elige cerca de la mitad narrativa, en una pausa natural.
+Arrays ausentes o vacíos no deben mostrar tarjetas. `afterVerse` se calcula por defecto como floor((startVerse + endVerse)/2), ajustable a una pausa natural. Exégesis y RVE comparten carrusel.
 Los recursos pertenecen al relato, **no a una traducción específica**.
 
 ## Prueba de escalabilidad: Marcos 1\n- Marcos 1 tiene nueve divisiones narrativas (versículos 1–45).\n- Los JSON de Estudio y Devocional están vacíos deliberadamente: **no inventar tarjetas ni estudios**.\n- El banner de Marcos 1 usa CSS en ausencia de ilustración; no reutilizar la imagen de Marcos 2 para otro capítulo.\n- Para un nuevo capítulo, agregar `divisiones/<libro>-<capítulo>.json` con `book`, `chapter`, `sections` y opcional `bannerImage`. El registro lo descubre automáticamente mediante `import.meta.glob`. Los JSON de recursos son opcionales; no modificar los bucles de versículos ni el registro.\n- La carga ahora es descubrimiento automático en compilación (Vite `import.meta.glob`), no una petición de archivos en tiempo de ejecución. Nuevos JSON se incorporan al próximo despliegue.\n\n## Regla de implementación
@@ -42,7 +42,7 @@ Los recursos pertenecen al relato, **no a una traducción específica**.
 2. Reutilizar `RecursosBloque.svelte` para cualquier tarjeta, sin duplicar su HTML/CSS.
 3. Para contenido abierto de recursos, diseñar **un único visor reutilizable** cuando se defina el formato definitivo; por ahora `details` es solo una demostración.
 4. Probar modos Estudio, Devocional, Lectura y traducciones local/API en celular.
-5. Verificar GitHub Actions antes de fusionar `develop` a `main`. No fusionar sin aprobación.
+5. Verificar GitHub Actions antes de publicar selectivamente en `main`. Nunca fusionar develop completo.
 
 ## Pendientes
 - El registro acepta cualquier libro con ID canónico API.Bible. La referencia de lectura `{book, chapter}` es independiente de la traducción y se conserva al alternar RV1909/API.Bible (si el destino incluye ese pasaje). Verificar visualmente con distintas versiones y capítulos; la conservación de posición exacta del versículo todavía no está implementada.
