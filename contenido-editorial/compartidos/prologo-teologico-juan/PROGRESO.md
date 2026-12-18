@@ -35,3 +35,8 @@
 - contexto: SHA anterior `ae6c9448cdd02b79376078af7bcb5ed9d285c748924ee53f9a517b2f2129948e`, SHA nuevo `45839c2542349468b8ad558a65bf602b565e7355790491d789c22fe5bbcf0e27`, 4 apartados; documento `14XRKpZqUz1TOBZyoPNJWmX9ruVOjlE89TcfYG-HApo8`.
 - exegesis: SHA anterior `c41b566bf013e9458e0b777980b0c947d52a269b9f0e112717b79a0d2a158c87`, SHA nuevo `ff70e5e6b6d5905b820b7c48b3bb14401a62ec14ab8edc0ec3b3e6e862ce760e`, 3 apartados; documento `137qebbaXzrhgDTqX33OsN2eFDsJurKPwH6NCzTpiKOU`.
 - Solicitud automática `docs/produccion/solicitudes/prologo-teologico-juan-textos-20261218.json`. RVE 02–04, descriptor, banner, miniaturas y Enseñanza permanecen sin cambios. Estado: solicitud preparada; pendiente de CI, promoción, despliegue y revisión del usuario.
+
+### Alcance definitivo confirmado por el usuario, 18/12/2026
+- Únicamente Contexto y Exégesis; no reemplazar Enseñanza ni Investigación activa. Se restituye el blob previo de INVESTIGACION.md (la copia recuperada de Drive queda solamente en el historial del commit 023f95b6f9b2950ef959ecf2ce005228b2a91542). No se modifica contenido visual ni descriptor.
+- Promoción [50297831318](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/50297831318): éxito. Commit `6a1b7ede621f6503f84b306ec133e5c92694a93f`. Diff de integración limitado a contexto.md, exegesis.md, formato23.json e índice de revisiones. Ambos Markdown recuperados coinciden exactamente con la solicitud y sus sellos; Enseñanza y RVE 02–04 conservan blobs originales.
+- Despliegue de laboratorio [50297944824](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/50297944824): éxito; 0 errores y advertencias Svelte. Pendiente de revisión del usuario. Main intacta, sin autorización oficial para esta entrega.

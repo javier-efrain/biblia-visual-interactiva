@@ -1,63 +1,107 @@
-# **Investigación Profunda Independiente (v1.1) — Prólogo teológico: El Verbo hecho carne**
+# **Investigación Profunda Independiente (v1.1)**
 
-* **Pasaje base:** Juan 1:1–18
-* **Relatos paralelos:** Ninguno en sentido sinóptico (prólogo teológico propio del Cuarto Evangelio; cf. Génesis 1:1, Proverbios 8, Eclesiástico/Sirácida 24, 1 Juan 1:1–3 y el contraste formal con Lucas 1:1–4)
-* **Columna vertebral narrativa:** Juan 1:1–18 (sin paralelos narrativos que exijan columna sinóptica)
-* **Archivo en Drive:** 01\_investigacion\_profunda\_independiente\_prologo\_teologico\_juan\_1\_1\_18\_v1.1.md
+# **Prólogo teológico: El Verbo hecho carne**
 
-# **1. Arquitectura literaria, narrativa y canónica**
+## **Metadatos del Documento**
 
-El prólogo de Juan 1:1–18 funciona como obertura teológica y pórtico hermenéutico de todo el Cuarto Evangelio. Mientras Lucas 1:1–4 abre con una dedicatoria historiográfica grecorromana y Mateo 1:1–17 con una genealogía pactual, Juan retrocede más allá del tiempo narrativo hacia la eternidad intradivina para presentar al lector las claves con las que deberá interpretar los signos, discursos, conflictos y la cruz de Jesús.
+* **Pasaje base:** Juan 1:1–18  
+* **Relatos paralelos:** Ninguno. Prólogo teológico distintivo del cuarto Evangelio (comparar con Lucas 1:1–4 como prefacio literario-histórico y Hechos 1:1–2 como prólogo de continuación).  
+* **Archivo en Drive:** 01\_investigacion\_profunda\_independiente\_prologo\_teologico\_juan.md
 
-En su conexión inmediata, hacia adelante el prólogo anticipa casi todos los motivos mayores del libro: la preexistencia y agencia creadora del Lógos (1:1–3), la oposición entre luz y tinieblas (1:4–5; cf. 3:19; 8:12), el testimonio subordinado de Juan el Bautista (1:6–8, 15; cf. 3:28–30), el rechazo de «los suyos» y la filiación de quienes reciben el nombre (1:11–13), la manifestación de la gloria en la carne (1:14; cf. 2:11; 17:5) y la revelación definitiva del Padre por parte del Hijo unigénito (1:18; cf. 14:9). Hacia atrás, no tiene antecedente narrativo dentro del Evangelio, aunque dialoga estrechamente con la creación en Génesis 1 y con la tradición sapiencial del Antiguo Testamento.
+# **1\. Arquitectura literaria, narrativa y canónica**
 
-El recorrido interno cubre la totalidad de los dieciocho versículos en movimientos encadenados:
+## **Ubicación en el libro**
 
-* **Juan 1:1–5 (Eternidad, relación intradivina, creación y luz):** Establece la preexistencia del Lógos («en el principio»), su distinción relacional y unidad ontológica con Dios, su mediación creadora («todo llegó a ser por medio de él») y la vida-luz que brilla en las tinieblas.
-* **Juan 1:6–8 (Inserción del testigo histórico):** Introduce a Juan enviado por Dios no como la luz, sino para dar testimonio de ella, anclando el himno o prólogo en la historia verificable.
-* **Juan 1:9–13 (Llegada al mundo, rechazo y filiación):** Describe la luz verdadera que viene al mundo, la paradoja de un cosmos hecho por él que no lo reconoce, el rechazo particular de «los suyos» y el don de llegar a ser hijos de Dios por nacimiento divino, no por sangre, voluntad de carne ni voluntad de varón.
-* **Juan 1:14–18 (Encarnación, plenitud y exégesis del Padre):** Culmina en el Lógos hecho carne que «puso su tienda» entre nosotros, la contemplación de su gloria, el testimonio renovado del Bautista (1:15), la superación/plenitud respecto de la Ley dada por Moisés (1:17) y la revelación del Padre por el unigénito (1:18).
+Abre el Evangelio según san Juan (1:1–18) y funciona como obertura teológica y hermenéutica de toda la obra. A diferencia de los Evangelios sinópticos —Mateo con su genealogía mesiánica-davídica (1:1–17), Marcos con el anuncio del evangelio y el desierto (1:1–13) y Lucas con su dedicatoria historiográfica a Teófilo (1:1–4)—, Juan eleva la mirada desde el inicio hacia la eternidad divina y la encarnación del *Lógos* («Verbo» o «Palabra»). Presenta de antemano las categorías, tensiones y claves de lectura que se desplegarán tanto en el «Libro de los signos» (capítulos 1–12) como en el «Libro de la hora» o glorificación (capítulos 13–21).
 
-Entre los rasgos literarios sobresalen el paralelismo escalonado (anáfora y anadiplosis o encadenamiento de palabras clave como *archḗ*, *Lógos*, *Theós*, *phōs*, *zōḗ*), el contraste dualista funcional (luz/tinieblas, recibir/no recibir, gracia/verdad) y la tensión estructural provocada por las referencias explícitas a Juan el Bautista (1:6–8, 15), que muchos estudiosos leen como inserciones redaccionales o anclajes deliberados del autor para impedir una lectura puramente especulativa o gnóstica.
+## **Conexión inmediata**
 
-# **2. Marco histórico, geográfico, cultural y social**
+* **Hacia adelante (Juan 1:19 en adelante):** Tras la declaración cumbre de la encarnación y la manifestación de la gloria del Unigénito (1:14–18), el relato pasa inmediatamente al testimonio público de Juan el Bautista ante los enviados de Jerusalén (1:19–28) y al señalamiento de Jesús como el Cordero de Dios (1:29–34). El testimonio de Juan en el prólogo (1:6–8, 15\) funciona como anticipo y bisagra hacia la escena narrativa que comienza en 1:19.  
+* **Relación con la Etapa 1 de la cronología BVI:** En el orden cronológico acordado para BVI, Juan 1:1–18 ocupa el segundo lugar de la Etapa 1 (Prólogo, nacimiento, infancia y vida oculta), justo después del prefacio de Lucas (Lucas 1:1–4) y antes de los anuncios y relatos de infancia, estableciendo el horizonte eterno y creador de quien entra en la historia humana.
 
-El prólogo carece de coordenadas geográficas inmediatas dentro de los dieciocho versículos —el anclaje espacial explícito llega recién en 1:19–28 con Betania al otro lado del Jordán—, pero su horizonte cultural es el judaísmo del Segundo Templo en diálogo con el mundo helenístico-romano de fines del siglo I d. C. (en la órbita de Éfeso o Asia Menor según la tradición más extendida, aunque sin certeza documental absoluta).
+## **Movimientos internos del pasaje (Juan 1:1–18)**
 
-En el plano institucional y teológico, el texto presupone la centralidad de la Torá mosaica como revelación normativa de Israel (1:17) y la memoria del tabernáculo del desierto (Éxodo 25–40; 33–34), donde la Shekiná o gloria de Dios habitaba entre su pueblo. Al mismo tiempo, la tensión entre «los suyos» que no lo recibieron y los que creyeron en su nombre refleja las fricciones históricas entre comunidades joánicas y sectores de la sinagoga hacia el último cuarto del siglo I, así como la existencia de grupos o simpatizantes del Bautista que requerían delimitar con precisión el lugar de Juan frente a Jesús.
+* **Juan 1:1–5 (Preexistencia eterna, creación y vida/luz):** Sitúa al *Lógos* «en el principio» junto a Dios y como Dios mismo, agente de toda creación («por medio de él fueron hechas todas las cosas»), fuente de vida y luz que brilla en las tinieblas sin que las tinieblas la hayan dominado o apagado.  
+* **Juan 1:6–8 (La misión testimonial de Juan):** Introduce a Juan enviado por Dios no como la luz misma, sino como testigo para dar testimonio de la luz, a fin de que todos creyeran por medio de él.  
+* **Juan 1:9–13 (Llegada de la luz al mundo, rechazo y filiación por la fe):** Describe la venida de la luz verdadera al mundo, la paradoja de que el mundo hecho por medio de Él no lo conoció y los suyos no lo recibieron, y la promesa para quienes lo reciben y creen en su nombre: recibir la potestad o autoridad de llegar a ser hijos de Dios, no por sangre, voluntad de carne ni voluntad de varón, sino nacidos de Dios.  
+* **Juan 1:14–18 (La encarnación, la gloria revelada y la mediación del Unigénito):** Culmina con la encarnación del Verbo («se hizo carne y habitó entre nosotros», literalmente «puso su tabernáculo/tienda entre nosotros»), manifestando gloria plena de gracia y verdad, ratificada por el testimonio de Juan (versículo 15\) y por la plenitud recibida de gracia sobre gracia, en contraste/plenitud respecto de la ley dada por Moisés, culminando en el Hijo unigénito que está en el seno del Padre y lo ha dado a conocer.
 
-Los datos materiales verificables en el texto son nulos en términos de medidas, monedas o arquitectura; el respaldo histórico descansa en la literatura bíblica griega (LXX), los escritos sapienciales judíos y el testimonio de la recepción cristiana temprana.
+## **Rasgos literarios y ecos intertextuales**
 
-# **3. Análisis lingüístico y filológico clave**
+* **Eco inaugural de Génesis 1:1:** La apertura «En el principio» (*En archē̂*) remite deliberadamente al inicio de la creación en Génesis (Septuaginta) y al comienzo de la nueva creación inaugurada en Cristo, entrelazando creación, palabra divina, luz y vida.  
+* **Sabiduría divina y palabra creadora:** El prólogo dialoga con la tradición bíblica de la Palabra creadora de Dios (por ejemplo, Salmo 33:6; Isaías 55:10–11) y con reflexiones sapienciales y judías del Segundo Templo sobre la Sabiduría/Palabra cercana a Dios, pero da un paso decisivo al identificar esa Palabra eterna con una persona histórica —Jesucristo— encarnada en la carne humana.  
+* **Pares antitéticos y estructura poética/prosaica:** El pasaje trabaja con contrastes y encadenamientos conceptuales (principio / Dios / Verbo, vida / luz / tinieblas, suyos / no recibieron / recibieron / creyeron, Moisés / Jesucristo, gracia y verdad) y con intervenciones en prosa que anclan el poema/himno en la historia concreta (especialmente las referencias al Bautista en 1:6–8 y 1:15).
 
-* **En archēî (1:1–2):** Remite deliberadamente a *bereshit* de Génesis 1:1, pero con un matiz aspectual decisivo: mientras el relato génico inaugura el tiempo creado, aquí el imperfecto *ēn* («era») sitúa al Lógos ya existente cuando el principio comienza.
-* **Ho Lógos (1:1, 14):** Categoría polisémica que reúne la palabra creadora y reveladora de Dios en el Antiguo Testamento (Sal 33:6; Is 55:11) con la racionalidad ordenadora del cosmos en el pensamiento griego, sin reducirse a ninguno de los dos moldes.
-* **Pròs tòn Theón (1:1–2):** La preposición *prós* con acusativo expresa no solo proximidad espacial, sino orientación relacional dinámica y comunión íntima «hacia/junto a Dios».
-* **Kaì Theòs ēn ho Lógos (1:1):** Predicado nominal anartro (sin artículo definido) en posición preverbal, que en la sintaxis griega funciona de modo cualitativo: el Lógos comparte la naturaleza/divinidad misma de Dios sin colapsar su identidad personal con la del Padre en *pròs tòn Theón*.
-* **Katélaben (1:5):** Verbo de doble valencia semántica en griego; según el contexto puede significar «comprender/asimilar» o «dominar/vencer/apoderarse de» (con matiz hostil). El juego deliberado de ambigüedad en Juan sugiere que las tinieblas ni logran extinguir la luz ni logran aprehenderla plenamente.
-* **Eskḗnōsen (1:14):** Literalmente «levantó tienda» o «acampó», eco verbal directo de la morada pactual de Dios en el tabernáculo (*skēnḗ* / *kataskēnṓsō* en la LXX).
-* **Plḗrēs cháritos kaì alētheías (1:14) y hē cháris kaì hē alḗtheia (1:17):** Traducción de *ḥesed we'emet* (bondad fiel/lealtad pactual y verdad de Dios en Éxodo 34:6), recontextualizada en clave cristológica.
-* **Monogenḕs Theós / ho monogenḕs hyiós (1:18):** Variante textual mayoritaria en la crítica actual para *monogenḕs Theós* (apoyada por testigos tempranos como P66, P75, Sinaiticus y Vaticanus en su forma primaria), frente a *ho monogenḕs hyiós* en tradiciones posteriores. Denota singularidad irrepetible y filiación única, no «creado» ni «engendrado en el tiempo».
+# **2\. Marco histórico, geográfico, cultural y social**
 
-# **4. Consensos, debates e hipótesis interpretativas**
+## **Geografía y entorno físico**
 
-* **Datos textuales y literarios:** El texto de Juan 1:1–18 abre el Evangelio; menciona explícitamente a Juan el Bautista en 1:6–8 y 1:15; afirma que el Lógos se hizo carne (*sàrx egéneto*, 1:14); contrasta a Moisés y a Jesucristo en 1:17.
-* **Consensos académicos amplios:** El prólogo opera como clave de lectura cristológica de todo el Evangelio; existe un eco consciente de Génesis 1 y de la teología del tabernáculo; la filiación en 1:12–13 es un don de iniciativa divina y no un privilegio étnico o hereditario automático.
-* **Debates abiertos:**
-  * *Estructura y fuentes:* Se discute si el prólogo reelabora un himno prejoánico al Lógos (con o sin intervenciones sobre el Bautista) o si es una composición unitaria del autor/escuela joánica.
-  * *Puntuación de 1:3–4:* Si *hò gégonen* («lo que llegó a ser») cierra el v. 3 (en relación con la creación) o abre el v. 4 (en relación con la vida).
-  * *Alcance de 1:17:* Si «gracia y verdad» contrapone radicalmente la Ley mosaica a Cristo o expresa cumplimiento y superación reveladora dentro de la historia de la salvación.
-  * *Crítica textual de 1:18:* La ponderación entre *monogenḕs Theós* y *ho monogenḕs hyiós* y su traducción («un Dios unigénito» / «el Hijo unigénito»).
-* **Hipótesis y lecturas simbólicas o tradicionales:** Las lecturas patrísticas y litúrgicas suelen correlacionar el prólogo con el primer día de la creación y con la confesión de fe trinitaria; las lecturas histórico-sociológicas hipotetizan comunidades en conflicto con la sinagoga o con discípulos residuales del Bautista.
+Aunque el prólogo no describe un escenario geográfico puntual como Belén o el río Jordán, su horizonte se despliega entre lo cósmico y lo histórico-cultural del Mediterráneo oriental en el siglo I. Su redacción final suele ubicarse en la investigación bíblica hacia fines del siglo I (en torno a los años 90–100 d. C.) en un contexto urbano del Asia Menor (como Éfeso), mirando retrospectivamente a la tierra de Israel, a la figura de Juan el Bautista y a la misión de Jesús en Judea y Galilea.
 
-# **5. Implicaciones visuales y editoriales para BVI**
+## **Instituciones, costumbres y vida cotidiana**
 
-* **Alertas de precisión visual:** Evitar escenas literales «fotográficas» de un momento pre-cósmico como si fuera un paisaje histórico; si se representa la tienda/morada de 1:14, no confundirla con un campamento romano ni con la liturgia sacrificial del templo tardío como retrato literal del versículo; no presentar a Juan el Bautista como figura secundaria despectiva, sino como testigo de peso.
-* **Frontera editorial:**
-  * *Contexto (Parte 2):* Desarrollará el trasfondo sapiencial/creacional, la teología de la Shekiná y el tabernáculo, el clima del judaísmo tardío y el horizonte helenístico del Lógos.
-  * *Exégesis (Parte 3):* Recorrerá en prosa continua los movimientos de 1:1–18 resolviendo las tensiones del Lógos, la luz/tinieblas, el rechazo de «los suyos» y la relación con Moisés.
+* **El Lógos en el cruce entre judaísmo y mundo grecorromano:** En la cultura griega del siglo I, *lógos* abarcaba desde el discurso o la palabra articulada hasta el principio racional y ordenador del cosmos; en la tradición bíblica judía, la palabra de Dios es activa, eficaz y creadora. Juan toma esa palabra cargada de resonancias para mostrar que el principio creador y revelador de Dios no es una idea abstracta, sino Jesús mismo.  
+* **Tabernáculo, gloria y ley mosaica:** La imagen de «habitar» (*eskḗnōsen*, «levantó tienda/tabernáculo») evoca la presencia de Dios en medio de Israel en el tabernáculo del desierto y luego en el templo, mientras que la mención de Moisés y la ley (1:17) sitúa el testimonio de Jesús en diálogo directo con la Torá y las instituciones centrales del judaísmo del Segundo Templo, marcadas además por el impacto posterior a la destrucción del templo de Jerusalén en el 70 d. C.  
+* **Filiación y pertenencia en la sociedad antigua:** En el mundo mediterráneo del siglo I, el estatus, la legitimidad y la pertenencia familiar dependían fuertemente del linaje paterno, la sangre y la estructura patriarcal. Afirmar que la condición de hijos de Dios nace de Dios mismo y no de la sangre ni de la voluntad humana (1:13) reconfigura radicalmente los criterios de identidad y pertenencia.
 
-# **6. Registro de fuentes consultadas (verificación interna)**
+## **Datos materiales verificables**
 
-* **Fuentes primarias:** Evangelio según Juan 1:1–18 (texto griego crítico / NA28, tradición manuscrita P66, P75, א, B); Génesis 1; Éxodo 25–40; 33–34; Proverbios 8; Eclesiástico 24; 1 Juan 1:1–3.
-* **Fuentes secundarias y de referencia:** Léxicos griegos de referencia (BDAG), gramática del griego del Nuevo Testamento (Wallace / Blass-Debrunner-Funk), comentarios exegéticos sobre Juan (Brown, Beasley-Murray, Carson, Köstenberger, Schnackenburg) y estudios sobre el judaísmo del Segundo Templo.
+No hay medidas físicas, monedas ni calendarios explícitos en Juan 1:1–18; el anclaje histórico verificable del pasaje reside en el marco cronológico-cultural de la composición joánica (finales del siglo I d. C.) y en las referencias históricas a Juan el Bautista y a Moisés/la ley dentro de la tradición de Israel.
+
+# **3\. Datos lingüísticos clave (griego)**
+
+* **Lógos (1:1, 14):** Sustantivo griego traducido tradicionalmente como «Verbo» (en latín *Verbum*) o «Palabra». En 1:1 designa la realidad eterna preexistente en relación íntima con Dios (*pròs tòn theón*) y de naturaleza divina (*theòs ē̂n* en la construcción predicativa sin artículo que evita identificar mecánicamente al Verbo con la totalidad de la persona del Padre sin distinción). En 1:14, ese *Lógos* se convierte en «carne» (*sàrx egéneto*). En el resto del cuarto Evangelio, *lógos* reaparece en el sentido de palabra o enseñanza de Jesús (por ejemplo, Juan 4:41, 50; 5:24; 8:31), conectando la palabra reveladora de Jesús con su identidad eterna.  
+* **Skēnóō / eskḗnōsen (1:14):** Verbo derivado de *skēnḗ* («tienda», «tabernáculo»). Significa literalmente «acampar», «levantar tienda» o «habitar/morar» en un lugar. En la Septuaginta, *skēnḗ* traduce el hebreo *miškān* (el tabernáculo donde habitaba la gloria de Dios en el desierto, por ejemplo, Éxodo 25:8–9; 40:34–35), por lo que el verbo en 1:14 comunica una presencia cercana y real de Dios entre los suyos con resonancias del tabernáculo del Antiguo Testamento.  
+* **Sárx (1:13, 14):** En 1:14 («se hizo carne»), *sárx* no significa «pecaminosidad», sino la condición humana concreta, mortal, frágil y palpable de Jesús —su verdadera humanidad histórica—. En 1:13 («voluntad de carne»), remite a la dimensión biológica/humana natural en contraste con el origen divino («nacidos de Dios»).  
+* **Monogenḗs (1:14, 18):** Adjetivo compuesto que significa «único en su género», «único» o «unigénito» (no derivado de *gennáō*, «engendrar», sino de *génos*, «clase/linaje/tipo», aunque en la tradición teológica posterior se ha vertido como «unigénito» para subrayar la relación singular e irrepetible del Hijo con el Padre). En 1:18 aparece con la variante textual *monogenḕs theós* o *ho monogenḕs huiós* en distintos testigos manuscritos, expresando en ambos casos la singularidad absoluta del Hijo que revela al Padre.  
+* **Cháris y alḗtheia (1:14, 16, 17):** *Cháris* («gracia», favor inmerecido, don generoso) y *alḗtheia* («verdad», realidad fiel y fidedigna, en eco del hebreo *ḥesed we'ĕmet*, «misericordia/bondad fiel y verdad» del Antiguo Testamento, como en Éxodo 34:6). En 1:16, *chárin antì cháritos* expresa una sobreabundancia continua o sucesiva de gracia («gracia sobre gracia» o «gracia en lugar de gracia»).  
+* **Exousía (1:12):** Suele traducirse como «potestad», «derecho» o «autoridad». Aquí indica la capacidad o el estatuto otorgado por Dios a quienes creen para ser contados como hijos suyos, subrayando que la filiación no es un logro humano sino un don concedido.
+
+# **4\. Consensos, debates e hipótesis interpretativas**
+
+## **Consensos amplios**
+
+* **Función introductoria y densidad teológica:** Existe acuerdo generalizado en que Juan 1:1–18 es el prólogo teológico del cuarto Evangelio y condensa sus grandes motivos (preexistencia del Verbo, creación, luz y vida, testimonio del Bautista, encarnación, gloria y fe).  
+* **Realidad de la encarnación:** Se coincide en que 1:14 afirma que el Verbo eterno entró en la historia humana real en la persona de Jesús («se hizo carne»), sin disolver su humanidad en una mera apariencia.  
+* **La fe como camino de filiación:** Hay consenso en que 1:12–13 vincula la condición de hijos de Dios con recibir al Verbo y creer en su nombre, por iniciativa y obra de Dios.
+
+## **Debates abiertos**
+
+* **Estructura literaria y presencia de un himno previo:** Se debate si el prólogo fue compuesto de una sola pieza por el autor/redactor final del Evangelio o si reelabora un himno/poema cristológico preexistente (posiblemente en torno al *Lógos*), intercalando versículos en prosa (como las alusiones a Juan el Bautista en 1:6–8 y 1:15).  
+* **Puntuación y sentido de 1:3–4:** En el griego antiguo no había puntuación fija, por lo que se discute si «lo que fue hecho en él era vida» (*hò gégonen en autō̂ zōḗ ē̂n*) cierra la frase sobre la creación (1:3) o abre la frase sobre la vida y la luz (1:4), aunque ambos sentidos mantienen un estrecho vínculo entre la obra creadora y la vida/luz del Verbo.  
+* **Variante textual en 1:18 (monogenḕs theós vs. ho monogenḕs huiós):** Los manuscritos antiguos presentan esta diferencia bien conocida; ambas lecturas apuntan a la singularidad divina/filial de Jesús y a su proximidad única con el Padre, aunque los críticos textuales debaten cuál refleja con mayor probabilidad la redacción original joánica.
+
+## **Hipótesis y lecturas simbólicas o tradicionales**
+
+* **Reconstrucciones de la «comunidad joánica» y sus conflictos:** Diversas hipótesis histórico-sociológicas reconstruyen el entorno comunitario detrás del prólogo (debates con grupos o sinagogas contemporáneas, o matices respecto a seguidores de Juan el Bautista), útiles como marcos explicativos pero siempre sujetas a cautela por la escasez de datos externos directos.  
+* **Lecturas simbólicas y patrísticas:** A lo largo de la historia cristiana, los Padres de la Iglesia y la tradición litúrgica han leído el prólogo como clave de la cristología nicena y de la liturgia de Navidad y Epifanía, vinculando el Verbo encarnado con la luz que ilumina a todo ser humano y con el nuevo nacimiento espiritual. Conviene distinguir siempre esa rica recepción teológica de lo que el texto afirma de manera explícita en su contexto inmediato.
+
+# **5\. Implicaciones visuales y editoriales para BVI**
+
+## **Alertas de precisión visual**
+
+* Si se acompaña el pasaje con una pieza visual, infografía o escena ilustrativa, conviene evitar representaciones anacrónicas (como códices encuadernados modernos en el siglo I o imágenes donde Jesús parezca flotar o brillar de modo irreal restándole humanidad histórica).  
+* Para el entorno del siglo I / tradición joánica, son coherentes los rollos o papiro, la luz contrastada de lámparas de aceite o amanecer/tinieblas como recurso visual simbólico claramente diferenciado del dato histórico, y las referencias al tabernáculo/templo y a la figura histórica de Juan el Bautista.
+
+## **Frontera editorial**
+
+* **Parte 2 (Contexto):** Desarrollará el trasfondo del judaísmo del Segundo Templo y del mundo grecorromano del siglo I, el uso del concepto de *Lógos*, el horizonte histórico de la composición joánica y el lugar de este prólogo en la Etapa 1 de la cronología.  
+* **Parte 3 (Exégesis):** Recorrerá el movimiento del pasaje de forma fluida y accesible (de la eternidad del Verbo y la creación hasta la encarnación y el testimonio final del Hijo), explicando sus contrastes y significados sin cargar al lector con tecnicismos innecesarios.
+
+# **6\. Registro de fuentes consultadas (Verificación interna)**
+
+## **Fuentes primarias**
+
+* Evangelio según Juan 1:1–18 (texto griego NA28).  
+* Génesis 1:1–5 y Éxodo 25:8–9; 34:6; 40:34–35 (Septuaginta / texto hebreo masorético como trasfondo bíblico).  
+* Lucas 1:1–4 y Hechos 1:1–2 (prólogos comparados en la obra lucana).
+
+## **Fuentes secundarias y de referencia**
+
+* Léxico griego estándar del Nuevo Testamento (BDAG — Bauer, Danker, Arndt, Gingrich).  
+* Introducciones y comentarios exegéticos de referencia sobre el Evangelio de Juan:  
+  * Raymond E. Brown, *The Gospel According to John I–XII*, Anchor Bible.  
+  * Leon Morris, *The Gospel According to John*, NICNT.  
+  * Craig S. Keener, *The Gospel of John: A Commentary*.  
+  * Raymond E. Brown, *An Introduction to the New Testament*.
+
