@@ -20,6 +20,42 @@
       "id": "prologo-teologico-juan-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "prologo-teologico-juan-rve-02",
+      "title": "El Lógos: Verbo eterno en Juan",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-02.webp",
+        "alt": "El Lógos: Verbo eterno en Juan. El significado del Lógos en el prólogo: existencia eterna, relación con Dios y naturaleza divina.",
+        "description": "El significado del Lógos en el prólogo: existencia eterna, relación con Dios y naturaleza divina.",
+        "reference": "Juan 1:1–3, 14"
+      }
+    },
+    {
+      "id": "prologo-teologico-juan-rve-03",
+      "title": "El Verbo eterno: luz y creación",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-03.webp",
+        "alt": "El Verbo eterno: luz y creación. El Verbo, la creación, la vida y la luz que resplandece en las tinieblas.",
+        "description": "El Verbo, la creación, la vida y la luz que resplandece en las tinieblas.",
+        "reference": "Juan 1:1–5"
+      }
+    },
+    {
+      "id": "prologo-teologico-juan-rve-04",
+      "title": "De la filiación humana a la divina",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/prologo-teologico-juan/rve-04.webp",
+        "alt": "De la filiación humana a la divina. El derecho de llegar a ser hijos de Dios al recibir a Jesús y creer en su nombre.",
+        "description": "El derecho de llegar a ser hijos de Dios al recibir a Jesús y creer en su nombre.",
+        "reference": "Juan 1:12–13"
+      }
     }
   ]
 }
