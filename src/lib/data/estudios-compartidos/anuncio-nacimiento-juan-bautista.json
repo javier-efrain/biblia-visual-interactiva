@@ -20,6 +20,54 @@
       "id": "anuncio-nacimiento-juan-bautista-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-rve-01",
+      "title": "Una familia fiel frente a la adversidad",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-01.webp",
+        "alt": "Una familia fiel frente a la adversidad. Comparación del comienzo y el final del relato: linaje sacerdotal, justicia, descendencia, honor social y restauración de Isabel.",
+        "description": "Comparación del comienzo y el final del relato: linaje sacerdotal, justicia, descendencia, honor social y restauración de Isabel.",
+        "reference": "Lucas 1:5–7, 24–25"
+      }
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-rve-02",
+      "title": "El incienso en el Templo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-02.webp",
+        "alt": "El incienso en el Templo. Reconstrucción artística aproximada del santuario herodiano: turnos sacerdotales, sorteo, incienso, oración del pueblo y aparición de Gabriel.",
+        "description": "Reconstrucción artística aproximada del santuario herodiano: turnos sacerdotales, sorteo, incienso, oración del pueblo y aparición de Gabriel.",
+        "reference": "Lucas 1:8–11"
+      }
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-rve-03",
+      "title": "Juan: una misión en el espíritu de Elías",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-03.webp",
+        "alt": "Juan: una misión en el espíritu de Elías. Comparación profética entre Elías y Juan, anuncio de Gabriel y preparación del pueblo para la llegada del Mesías.",
+        "description": "Comparación profética entre Elías y Juan, anuncio de Gabriel y preparación del pueblo para la llegada del Mesías.",
+        "reference": "Lucas 1:13–17; Malaquías 3:1; 4:5–6"
+      }
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-rve-04",
+      "title": "La señal del silencio",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-nacimiento-juan-bautista/rve-04.webp",
+        "alt": "La señal del silencio. Secuencia narrativa de la promesa, incredulidad, silencio y cumplimiento; comparación con el anuncio posterior a María.",
+        "description": "Secuencia narrativa de la promesa, incredulidad, silencio y cumplimiento; comparación con el anuncio posterior a María.",
+        "reference": "Lucas 1:18–23; 1:34–38"
+      }
     }
   ]
 }
