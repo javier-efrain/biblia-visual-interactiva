@@ -9,6 +9,14 @@
       "title": "Prefacio histórico de Lucas",
       "estudioId": "prefacio-historico-lucas",
       "afterVerse": 1
+    },
+    {
+      "id": "luk-1-anuncio-nacimiento-juan-bautista-5",
+      "startVerse": 5,
+      "endVerse": 25,
+      "title": "Anuncio del nacimiento de Juan el Bautista",
+      "estudioId": "anuncio-nacimiento-juan-bautista",
+      "afterVerse": 15
     }
   ]
 }

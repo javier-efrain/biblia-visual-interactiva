@@ -1,0 +1,25 @@
+{
+  "id": "anuncio-nacimiento-juan-bautista",
+  "title": "Anuncio del nacimiento de Juan el Bautista",
+  "contexto": [
+    {
+      "id": "anuncio-nacimiento-juan-bautista-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "anuncio-nacimiento-juan-bautista-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "anuncio-nacimiento-juan-bautista-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
