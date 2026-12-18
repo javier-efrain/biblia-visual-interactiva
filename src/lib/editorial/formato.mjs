@@ -15,10 +15,11 @@ function apartadosNaturales(source){
  // Google Docs puede exportar bloques editoriales como H1 en negrita.
  const explicitos=Array.from(source.matchAll(/^# (\*\*)?(Bloque \d+: .*?)$/gm));
  const tematicos=Array.from(source.matchAll(/^# (\*\*)?(.+?\([^()\n]+\d+:\d+(?:[–-]\d+)?\)(?:\*\*)?)$/gm));
- const bloques=matches.length?matches:explicitos.length?explicitos:tematicos.length>1?tematicos:[];
- return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/\*\*$/,''),start:m.index,end:bloques[i+1]?.index??source.length}));
+ const bloques=explicitos.length?explicitos:matches.length?matches:tematicos.length>1?tematicos:[];
+ return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/^\*\*|\*\*$/g,'').replace(/\\([.)])/g,'$1'),start:m.index,end:bloques[i+1]?.index??source.length}));
 }
 export function seccionesEditorial(source){
+ source=limpiarPresentacion(source);
  const naturales=apartadosNaturales(source);if(naturales.length)return naturales.map(({id,label})=>({id,label,reference:undefined,paragraphs:[],editorialId:undefined}));
  const main=source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/)[0];
  const sections=Array.from(main.matchAll(/^## (\d+)\. (.+)$/gm),m=>({id:'seccion-'+m[1],label:m[2],reference:undefined,paragraphs:[],editorialId:undefined}));
@@ -32,7 +33,11 @@ export function renderEditorial(source, selected, tablas='tabla'){
  if(naturales.length&&selected?.startsWith('apartado-')){
   const i=naturales.findIndex(x=>x.id===selected);if(i<0)return '';
   const x=naturales[i];const intro=i===0?source.slice(0,x.start).replace(/^# .+\n/,''):'';
-  return renderMarkdown(intro+source.slice(x.start,x.end).replace(/^#{1,2} .+\n/,''));
+  let contenido=source.slice(x.start,x.end).replace(/^#{1,2} .+\n/,'');
+  // Dentro de un bloque explícito, Docs exporta subtítulos como H1 también.
+  // El título del bloque ya está en el visor; los internos son un nivel inferior.
+  if(/^Bloque \d+:/i.test(x.label))contenido=contenido.replace(/^# (.+)$/gm,'## $1');
+  return renderMarkdown(intro+contenido);
  }
  const [main, optional] = source.split(/\n## Profundización (?:opcional|académica)(?:[^\n]*)\n/);
  const parts = (optional ?? main).split(/\n## (?:\d+\. )?Fuentes\n/);
