@@ -39,3 +39,19 @@
 - RVE 01 — **Una familia fiel frente a la adversidad**, versión revisada definitiva aprobada expresamente por el usuario. Lc 1:5–7, 24–25. Cinco bloques históricos y sociales: linaje, justicia, descendencia, honor y restauración; comparación del inicio y cierre. PNG 1536 × 1024, 2.498.005 bytes; SHA-256 del generado `92cf2d41da3c920b127466faae906a3d0e998b3616bfd9d793b36cd91dcb0088`. [Archivo Library](https://chatgpt.com/library?file_id=libfile_e390462efd34819181826d1b620ac9bc&account_id=personal); existencia y tamaño confirmados, hash sobre copia Library pendiente. Sustituye la primera versión en la futura entrega, que se conserva como antecedente. No integrado todavía. Próximo paso: propuesta textual RVE 03 y aprobación antes de generar.
 
 - RVE 03 — **Juan: una misión en el espíritu de Elías**, aprobado por el usuario (Lc 1:13–17; Mal 3:1; 4:5–6). Cinco bloques teológicos, comparación Elías/Juan y secuencia profética; continuidad con la escena de Gabriel en el RVE 02. PNG 1536 × 1024, 2.601.349 bytes; SHA-256 del generado `6954e1eef2a5e1a5e05eaefd5612e247358550800552bbf63f11dddc7958f911`. [Archivo Library](https://chatgpt.com/library?file_id=libfile_eafbe4a2415481919328af22ba4615c4&account_id=personal), existencia y tamaño confirmados. Hash de copia Library, legibilidad móvil e integración WebP pendientes. Próximo paso: aprobación de textos RVE 04 antes de generar.
+
+- RVE 04 — **La señal del silencio**, aprobado por el usuario (Lc 1:18–23; comparación con Lc 1:34–38). Cinco bloques exegéticos, secuencia y comparación Zacarías/María como episodios distintos. PNG 1536 × 1024, 2.630.882 bytes; SHA-256 del generado `63593008449111be75ed06471ed99887b69992bb502d6982613cd2fc123b47d3`. [Archivo Library](https://chatgpt.com/library?file_id=libfile_2232e609dbe881918c9f4e75a316c1cd&account_id=personal), existencia y tamaño confirmados. Hash de copia Library y prueba móvil pendientes.
+
+## Entrega visual parcial — 18/12/2026
+Los cuatro RVE definitivos aprobados se convierten a WebP calidad 95 (libwebp 1.6.0, método 6), sin redimensionar (1536 × 1024). PNG originales conservados. ZIP plano con solo cuatro WebP, sin manifiesto interno. Se verificaron decodificación, cabeceras RIFF, dimensiones, CRC del ZIP y sellos SHA-256 de los miembros. No se incluye la primera versión del RVE 01.
+- Lote propuesto: `lucas-1-5-25-rve-20261218`.
+- ZIP [lucas-1-5-25-rve-webp95.zip](https://chatgpt.com/library?file_id=libfile_5b8adb4e11488191b5fb752548db4129&account_id=personal), 2.264.284 bytes, SHA-256 `7671b18ac54f1372bb282ac556430f0e6a477597ae6fcb1bc0c8fa2cb1127537`.
+
+| Rol | Bytes | SHA-256 WebP |
+|---|---:|---|
+| rve-01 | 515478 | `4f96e0c1891bf0928d6ad263e902a7b83c440314a878fb2c809fd694812cc404` |
+| rve-02 | 612430 | `fadf102dae0f622ab3905d44927d316fdff320d22d098727704d0f01da5d1c0e` |
+| rve-03 | 560922 | `4852f686969834714fa745b64282774b9ccba332bc0b921179cb87b83eed3ae6` |
+| rve-04 | 575040 | `1fdf3ddde93993df8760f792e887ec7ff4c6b558934fdf0dbc178cdd7d729e83` |
+
+Pendiente: carga del usuario mediante [cargador parcial](https://javier-efrain.github.io/biblia-visual-interactiva/pruebas/cargador-pruebas/index.html), recuperar manifiesto y cotejar hashes antes de recepción/promoción a develop. Revisar legibilidad móvil en laboratorio. Main intacta.
