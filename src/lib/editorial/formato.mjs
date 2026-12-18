@@ -4,6 +4,16 @@ import {renderMarkdown} from './markdown.mjs';
 // BVI 3.0: encabezados naturales, sin modificar los originales sellados.
 function limpiarPresentacion(source){
  // Solo metadatos explícitos de exportaciones editoriales; no altera el original.
+ // Metadatos de recepción de Contexto y Exégesis: ocultar solo líneas
+ // independientes de la cabecera, jamás el contenido de los apartados.
+ if (/^# (?:\*\*)?(?:Contexto|Exégesis)(?:\s|:)/i.test(source)){
+  const next=source.indexOf('\n');
+  const tail=source.slice(next+1);
+  const boundary=tail.search(/^#{1,6} /m);
+  const header=boundary<0?tail:tail.slice(0,boundary);
+  const body=boundary<0?'':tail.slice(boundary);
+  source=source.slice(0,next+1)+header.replace(/^(?:[-+*]\s+)?(?:\*\*)?(?:Pasaje base|Estado de aprobación):(?:\*\*)?[^\r\n]*(?:\r?\n|$)/gmi,'')+body;
+ }
  source=source.replace(/^# \*\*(?:Contexto|Enseñanza|Exégesis)[^\n]*\(v\d+(?:\.\d+)*\)[^\n]*\n/gm,'');
  source=source.replace(/^# \*\*Propuesta de bloques temáticos \(botones BVI\)\*\*[^\n]*\n[\s\S]*?(?=^# \*\*Bloque \d+:)/gm,'');
  source=source.replace(/^([^\n]*?)(?:\s*\\?\|\s*)?(?:\*{1,2})?Archivo (?:en Drive|de referencia):[^\n]*$/gmi,(_,prefix)=>/Pasaje base:/i.test(prefix)?prefix.replace(/\s*\\?\|\s*$/,'').replace(/^\*([^*]+)$/,'*$1*'):'');

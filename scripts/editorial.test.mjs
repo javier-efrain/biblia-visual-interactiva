@@ -140,3 +140,23 @@ test('estudios recientes aprobados: se leen sus listas y recordatorios reales',(
  assert.equal(apartados.length,3);
  for(const a of apartados) assert.ok(renderEditorial(exegesis,a.id).includes('class="editorial-recordar"'));
 });
+
+test('metadatos de cabecera: no mostrar pasaje base ni aprobación en contexto y exégesis',()=>{
+ const base='contenido-editorial/compartidos/anuncio-nacimiento-juan-bautista/';
+ for(const role of ['contexto','exegesis']){
+  const md=readFileSync(base+role+'.md','utf8');
+  const sections=seccionesEditorial(md);
+  assert.equal(sections.length,role==='contexto'?4:5);
+  for(const selected of [undefined,...sections.map(s=>s.id)]){
+   const html=renderEditorial(md,selected);
+   assert.ok(!/Pasaje base:|Estado de aprobación:/.test(html));
+  }
+  assert.ok(md.includes('Pasaje base:')&&md.includes('Estado de aprobación:'));
+ }
+ const md='# Contexto\n\n- **Pasaje base:** Lucas 1\n- **Estado de aprobación:** aprobado\n- **Insumo previo:** investigación\n\n## Bloque 1: Inicio\n\n**Estado de aprobación:** frase del contenido.';
+ const html=renderEditorial(md);
+ assert.ok(html.includes('Insumo previo')&&html.includes('frase del contenido'));
+ assert.ok(!html.includes('Lucas 1'));
+ const teaching=renderEditorial(md.replace('# Contexto','# Enseñanza'));
+ assert.ok(teaching.includes('Lucas 1'));
+});
