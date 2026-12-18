@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "anuncio-nacimiento-juan-bautista-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "11943883b83cf388a96e09251ecbd36454a61544c8dad9c4d0cb6d0c6dc1cf2f"
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "b332cb9c57df03a7c57084a647a8e96a272ffe04807b7e42c70bdf5cb85023f8"
+    },
+    {
+      "id": "anuncio-nacimiento-juan-bautista-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ad694e23b310515f15b081a54a1f5a3a0426fa3081435a93b127d95ba29e12c6"
+    }
+  ]
+}
