@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "anunciacion-maria-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "e1b6ddda1329d5652030d54a947f8132ce150e8bb3a8f3693886f28cbdec8156"
+    },
+    {
+      "id": "anunciacion-maria-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "88f04e53b5732d8b93d5435fb508ba6fe23d2b60787a7683c7ff5efd4603218c"
+    },
+    {
+      "id": "anunciacion-maria-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "c1e23ba0d5dd66da1daec6a86675bd88297a6e5068e9b810686d29e88f0f559f"
+    }
+  ]
+}

@@ -17,6 +17,14 @@
       "title": "Anuncio del nacimiento de Juan el Bautista",
       "estudioId": "anuncio-nacimiento-juan-bautista",
       "afterVerse": 15
+    },
+    {
+      "id": "luk-1-anunciacion-maria-26",
+      "startVerse": 26,
+      "endVerse": 38,
+      "title": "La anunciación a María",
+      "estudioId": "anunciacion-maria",
+      "afterVerse": 32
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "anunciacion-maria",
+  "title": "La anunciación a María",
+  "contexto": [
+    {
+      "id": "anunciacion-maria-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "anunciacion-maria-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "anunciacion-maria-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
