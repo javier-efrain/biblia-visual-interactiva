@@ -25,3 +25,13 @@
 - Sellos originales del manifiesto: contexto `ae6c9448cdd02b79376078af7bcb5ed9d285c748924ee53f9a517b2f2129948e`, exégesis `c41b566bf013e9458e0b777980b0c947d52a269b9f0e112717b79a0d2a158c87`, enseñanza `1e9f9425d2817c8b202c86c1d0385273427a26a8f4999a71c794382b1c6c460c`. Los sellos visuales corresponden a la tabla anterior y fueron verificados por el candidato oficial.
 - [Despliegue oficial 50201430459](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/50201430459): éxito. Prueba en la [BVI oficial](https://javier-efrain.github.io/biblia-visual-interactiva/), Juan 1:1–18: Contexto, Exégesis y Enseñanza abren; los tres RVE abren y cargan imágenes de 1024×1536. Sin otros estudios ni cambios experimentales publicados.
 - Estado: entrega aprobada y publicada; banner CSS y miniaturas textuales conservados. RVE 01 diferido, RVE 05 descartado.
+
+## Recepción de actualización editorial — 18/12/2026
+
+- Solicitud del usuario: reemplazar el prólogo (Juan 1:1–18) con la entrega de Drive. Actualización parcial sobre `develop`, sin autorización para `main`.
+- Carpeta: https://drive.google.com/drive/folders/1F3PFYV0d0FpSmwOcvbzZaFLNngxIdZ3i. Recuperados Contexto, Exégesis e Investigación; Enseñanza no estaba presente en la carpeta y se conserva la anterior hasta nueva entrega. No hay devocional.
+- Conversión fiel de la estructura nativa de Docs a Markdown; cotejo exacto de los párrafos sin marcas de formato. Los encabezados de los bloques se presentan como pestañas sin marcadores literales; se conserva el texto de metadatos editoriales en el original, oculto al lector. Se uniforma la etiqueta Para recordar en los tres bloques exegéticos.
+- Investigación actualizada en `INVESTIGACION.md` (no constituye tarjeta pública); SHA-256 `bac8ffe4f6ebfae3caa9070e1888dee42c17be8dc43f5ea56a506f41873ef51e`, origen documento `1xydHDiU5rZF2V4sD_4BhInh7viNi4NgTRATY-jQE6Vs`, revisión `AIABs59c_9xxLKJPZYRne598oBNcL0G26usq-l-sBaCB1GfZcG7kPaUe_WYDNbDI4WE8rr66eCrA5e2StMutLBil4IY60Kpe-lCtIhImf0g`.
+- contexto: SHA anterior `ae6c9448cdd02b79376078af7bcb5ed9d285c748924ee53f9a517b2f2129948e`, SHA nuevo `45839c2542349468b8ad558a65bf602b565e7355790491d789c22fe5bbcf0e27`, 4 apartados; documento `14XRKpZqUz1TOBZyoPNJWmX9ruVOjlE89TcfYG-HApo8`.
+- exegesis: SHA anterior `c41b566bf013e9458e0b777980b0c947d52a269b9f0e112717b79a0d2a158c87`, SHA nuevo `ff70e5e6b6d5905b820b7c48b3bb14401a62ec14ab8edc0ec3b3e6e862ce760e`, 3 apartados; documento `137qebbaXzrhgDTqX33OsN2eFDsJurKPwH6NCzTpiKOU`.
+- Solicitud automática `docs/produccion/solicitudes/prologo-teologico-juan-textos-20261218.json`. RVE 02–04, descriptor, banner, miniaturas y Enseñanza permanecen sin cambios. Estado: solicitud preparada; pendiente de CI, promoción, despliegue y revisión del usuario.
