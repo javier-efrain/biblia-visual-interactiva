@@ -18,3 +18,44 @@ test('todos los originales históricos siguen siendo renderizables',()=>{const d
 
 test('cita bíblica con línea vacía y referencia en un único bloque',()=>{const html=renderMarkdown('> Hace parar la tempestad.\n>\n> — Salmo 107:29');assert.equal((html.match(/<blockquote>/g)||[]).length,1);assert.ok(html.includes('<p>— Salmo 107:29</p>'));assert.ok(!html.includes('&gt;'));});
 test('metadatos internos no visibles',()=>{const html=renderMarkdown('BVI · Experimental 3.0 · Versión 2\n\nTexto aprobado.\n\n<!-- Cotejo pendiente -->\n### Referencias académicas para el cotejo');assert.ok(html.includes('Texto aprobado.'));assert.ok(html.includes('Referencias académicas'));assert.ok(!/Experimental|pendiente|para el cotejo/.test(html));});
+
+test('Markdown de Google Docs: listas con asterisco, énfasis y escapes',()=>{
+ const md='# **4\\. Aplicación**\n\nTexto *en cursiva* y **en negrita**.\n* **Primer punto:** contenido\n* Segundo con _cursiva_ y __negrita__\n+ Tercero\n\n3. Número tres\n4. Número cuatro\n\n***\n\n\\*literal\\* y archivo\\_original.md';
+ const html=renderMarkdown(md);
+ assert.ok(html.includes('<h3><strong>4. Aplicación</strong></h3>'));
+ assert.ok(html.includes('<em>en cursiva</em>')&&html.includes('<strong>en negrita</strong>'));
+ assert.ok(html.includes('<ul><li><strong>Primer punto:</strong> contenido</li><li>Segundo con <em>cursiva</em> y <strong>negrita</strong></li><li>Tercero</li></ul>'));
+ assert.ok(html.includes('<ol start="3"><li>Número tres</li><li>Número cuatro</li></ol>'));
+ assert.ok(html.includes('<hr>'));
+ assert.ok(html.includes('&#42;literal&#42;')&&html.includes('archivo&#95;original.md'));
+ assert.ok(renderMarkdown('**texto *interno* final**').includes('<strong>texto <em>interno</em> final</strong>'));
+ assert.ok(renderMarkdown('***ambos***').includes('<strong><em>ambos</em></strong>'));
+});
+
+test('Para recordar: un recuadro sin cambiar el texto ni convertir otras listas',()=>{
+ const html=renderMarkdown('* **Para recordar:** Texto *central*.\n\n* **Aplicación:** Acción.\n* Otra.\n\n**Para recordar:** Segunda idea.');
+ assert.equal((html.match(/class="editorial-recordar"/g)||[]).length,2);
+ assert.ok(html.includes('<strong>Para recordar:</strong> Texto <em>central</em>.'));
+ assert.ok(html.includes('<ul><li><strong>Aplicación:</strong> Acción.</li><li>Otra.</li></ul>'));
+});
+
+test('bloques importados: jerarquía de subtítulos y navegación coherente',()=>{
+ const md='# **Contexto (v1.0)**\n\n# **Bloque 1: Introducción**\n\n# **Subtítulo**\n\nTexto en el primer bloque.\n\n# **Bloque 2: Segundo**\n\n## Otro subtítulo\n\nTexto en el segundo bloque.';
+ const sections=seccionesEditorial(md);
+ assert.deepEqual(sections.map(s=>s.label),['Bloque 1: Introducción','Bloque 2: Segundo']);
+ assert.ok(renderEditorial(md,sections[0].id).includes('<h4><strong>Subtítulo</strong></h4>'));
+ assert.ok(renderEditorial(md,sections[1].id).includes('<h4>Otro subtítulo</h4>'));
+ assert.ok(!renderEditorial(md,sections[0].id).includes('Texto en el segundo bloque.'));
+});
+
+test('estudios recientes aprobados: se leen sus listas y recordatorios reales',()=>{
+ const base='contenido-editorial/compartidos/';
+ const juan=readFileSync(base+'prologo-teologico-juan/ensenanza.md','utf8');
+ const lucas=readFileSync(base+'prefacio-historico-lucas/ensenanza.md','utf8');
+ assert.equal((renderEditorial(juan).match(/<li>/g)||[]).length,8);
+ assert.equal((renderEditorial(lucas).match(/<li>/g)||[]).length,6);
+ const exegesis=readFileSync(base+'prologo-teologico-juan/exegesis.md','utf8');
+ const apartados=seccionesEditorial(exegesis);
+ assert.equal(apartados.length,3);
+ for(const a of apartados) assert.ok(renderEditorial(exegesis,a.id).includes('class="editorial-recordar"'));
+});
