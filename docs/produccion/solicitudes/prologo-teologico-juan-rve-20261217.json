@@ -1,0 +1,45 @@
+{
+  "versionPaquete": 1,
+  "id": "prologo-teologico-juan",
+  "lote": "juan1",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "imagenes": [
+    {
+      "role": "rve-02",
+      "bytes": 514758,
+      "sha256": "82e1aa1d351b1691ad73ea65d8271de6e46ffca29a1008a98109a1d84a3b378c"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 550336,
+      "sha256": "af898b6905810271823898e35ceabd226ab69e62ffae43e7e124b23fc16de73a"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 619520,
+      "sha256": "ae75341ebc1632c23db35fcde1a6e8631373a0a5e7cb0904159ee14d969dfb90"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-02",
+      "title": "El Lógos: Verbo eterno en Juan",
+      "description": "El significado del Lógos en el prólogo: existencia eterna, relación con Dios y naturaleza divina.",
+      "reference": "Juan 1:1–3, 14"
+    },
+    {
+      "role": "rve-03",
+      "title": "El Verbo eterno: luz y creación",
+      "description": "El Verbo, la creación, la vida y la luz que resplandece en las tinieblas.",
+      "reference": "Juan 1:1–5"
+    },
+    {
+      "role": "rve-04",
+      "title": "De la filiación humana a la divina",
+      "description": "El derecho de llegar a ser hijos de Dios al recibir a Jesús y creer en su nombre.",
+      "reference": "Juan 1:12–13"
+    }
+  ]
+}
