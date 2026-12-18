@@ -1,0 +1,11 @@
+{
+  "id": "anunciacion-maria",
+  "solicitud": "anunciacion-maria-20261218",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50395354655,
+  "artefacto": {
+    "id": 17268913704,
+    "digest": "sha256:eecc6e272bd9c87b98c2c86e52927bdd4e2e6b07b43e315daae37bbbf502e8a7"
+  }
+}
