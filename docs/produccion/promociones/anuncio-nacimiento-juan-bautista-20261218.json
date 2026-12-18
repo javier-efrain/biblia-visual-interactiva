@@ -1,0 +1,11 @@
+{
+  "id": "anuncio-nacimiento-juan-bautista",
+  "solicitud": "anuncio-nacimiento-juan-bautista-20261218",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50342835657,
+  "artefacto": {
+    "id": 17246253719,
+    "digest": "sha256:fe05256b8cd5ad75c4aba3286d4cc46f6cd8eeb0bcb766a725f968761b03454f"
+  }
+}
