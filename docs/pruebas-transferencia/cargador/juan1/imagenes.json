@@ -1,0 +1,23 @@
+{
+  "id": "juan1",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan1/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 514758,
+      "sha256": "82e1aa1d351b1691ad73ea65d8271de6e46ffca29a1008a98109a1d84a3b378c"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan1/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 550336,
+      "sha256": "af898b6905810271823898e35ceabd226ab69e62ffae43e7e124b23fc16de73a"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/juan1/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 619520,
+      "sha256": "ae75341ebc1632c23db35fcde1a6e8631373a0a5e7cb0904159ee14d969dfb90"
+    }
+  ]
+}
