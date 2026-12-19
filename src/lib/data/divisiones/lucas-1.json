@@ -17,6 +17,14 @@
       "title": "Anuncio del nacimiento de Juan el Bautista",
       "estudioId": "anuncio-nacimiento-juan-bautista",
       "afterVerse": 15
+    },
+    {
+      "id": "luk-1-visita-maria-isabel-magnificat-39",
+      "startVerse": 39,
+      "endVerse": 56,
+      "title": "Visita de María a Isabel y el Magníficat",
+      "estudioId": "visita-maria-isabel-magnificat",
+      "afterVerse": 47
     }
   ]
 }
