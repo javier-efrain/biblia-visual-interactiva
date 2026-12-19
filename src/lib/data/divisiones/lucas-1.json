@@ -25,6 +25,14 @@
       "title": "La anunciación a María",
       "estudioId": "anunciacion-maria",
       "afterVerse": 32
+    },
+    {
+      "id": "luk-1-visita-maria-isabel-magnificat-39",
+      "startVerse": 39,
+      "endVerse": 56,
+      "title": "Visita de María a Isabel y el Magníficat",
+      "estudioId": "visita-maria-isabel-magnificat",
+      "afterVerse": 47
     }
   ]
 }

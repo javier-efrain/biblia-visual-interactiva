@@ -1,0 +1,25 @@
+{
+  "id": "visita-maria-isabel-magnificat",
+  "title": "Visita de María a Isabel y el Magníficat",
+  "contexto": [
+    {
+      "id": "visita-maria-isabel-magnificat-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "visita-maria-isabel-magnificat-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "visita-maria-isabel-magnificat-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

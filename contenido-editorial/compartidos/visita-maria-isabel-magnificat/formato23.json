@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "visita-maria-isabel-magnificat-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "979bf99e69b73304777b48ba8a612ecbfa4d18aeff3eb8bdebf98baa50042e38"
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "98462d1d2327c3070c0782e3a77fc51f8c5a0b74c3dcf358ef78fbed9dee3a95"
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "15774973b81dec74360b00734254ebcfc4d3803e6b29111e47897bbc495d8199"
+    }
+  ]
+}
