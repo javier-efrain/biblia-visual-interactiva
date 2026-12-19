@@ -6,6 +6,7 @@ on:
     paths-ignore:
       - 'docs/produccion/solicitudes/**'
       - 'docs/produccion/promociones/**'
+      - 'docs/produccion/lotes/**'
   workflow_dispatch:
 
 permissions:

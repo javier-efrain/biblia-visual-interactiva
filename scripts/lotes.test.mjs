@@ -1,0 +1,101 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync,spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {validarLote,prepararLote} from './preparar-lote.mjs';
+const root=fileURLToPath(new URL('..',import.meta.url));
+const hash=x=>createHash('sha256').update(x).digest('hex');
+const text=(role,body)=>{const markdown='# **Bloque 1: Apertura**\n\n'+body+'\n';return {role,markdown,sha256:hash(markdown)}};
+const alta=(id,a,b,roles=['contexto'])=>({versionPaquete:1,id,title:id,aprobado:true,soloTexto:true,formatoImagen:'webp95',pasajes:[{book:'LUK',chapter:1,startVerse:a,endVerse:b}],titulos:Object.fromEntries(roles.map(r=>[r,r])),textos:roles.map(r=>text(r,id+' '+r)),imagenes:[],rve:[]});
+const update=(id,old)=>({versionPaquete:1,id,aprobado:true,actualizarTexto:true,textos:[{...text(old.role,'Texto nuevo'),sha256Anterior:old.sha256}]});
+const lote=(entregas,destino='develop')=>({versionLote:1,id:'prueba-lote',destino,aprobado:true,entregas});
+function fixture(t){
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'bvi-lotes-test-')),repo=path.join(tmp,'repo'),destino=path.join(tmp,'candidato');
+  t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}));
+  fs.mkdirSync(repo);
+  fs.cpSync(path.join(root,'scripts'),path.join(repo,'scripts'),{recursive:true});
+  fs.mkdirSync(path.join(repo,'src/lib'),{recursive:true});
+  fs.cpSync(path.join(root,'src/lib/editorial'),path.join(repo,'src/lib/editorial'),{recursive:true});
+  fs.mkdirSync(path.join(repo,'contenido-editorial'),{recursive:true});
+  fs.writeFileSync(path.join(repo,'contenido-editorial','.gitkeep'),'');
+  const cmd=(c,a,cwd=repo)=>execFileSync(c,a,{cwd,encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
+  const git=(...a)=>cmd('git',a);
+  git('init','-b','develop');
+  git('config','user.name','Prueba BVI');git('config','user.email','prueba@example.invalid');
+  const p=alta('existente',1,2,['contexto','exegesis','ensenanza']);
+  const packet=path.join(tmp,'existente.json');fs.writeFileSync(packet,JSON.stringify(p));
+  cmd(process.execPath,['scripts/recibir-paquete.mjs',packet,'--aplicar']);
+  git('add','-A');git('commit','-m','base');
+  const base=git('rev-parse','HEAD');
+  const read=(f,where=destino)=>fs.readFileSync(path.join(where,f),'utf8');
+  return {repo,destino,base,p,git,read,tmp,cmd};
+}
+test('límite de cinco estudios y máximo dos entregas compatibles por estudio',()=>{
+  const five=Array.from({length:5},(_,i)=>alta('estudio-'+(i+1),i+1,i+1));
+  assert.equal(validarLote(lote(five)).estudios,5);
+  assert.throws(()=>validarLote(lote([...five,alta('sexto',6,6)])),/Máximo cinco/);
+  assert.throws(()=>validarLote(lote([])),/Lote inválido/);
+  assert.throws(()=>validarLote(lote([five[0],five[0]])),/duplicada/);
+  assert.throws(()=>validarLote(lote([{...five[0],aprobado:false}])),/aprobación/);
+  assert.throws(()=>validarLote(lote([{...five[0],soloVisual:true}])),/incompatibles/);
+  assert.throws(()=>validarLote(lote([{...five[0],id:'../otro'}])),/inválida/);
+  assert.throws(()=>validarLote(lote([{...five[0],textos:[{...five[0].textos[0],markdown:'otro'}]}])),/Integridad/);
+  assert.throws(()=>validarLote({...lote(five),destino:'otra-rama'}),/Lote inválido/);
+});
+for(const dest of ['develop','main'])test('candidato mixto de cinco estudios, preservación y un solo commit: '+dest,t=>{
+  const f=fixture(t);
+  const old=f.p.textos[0];
+  const batch=lote([alta('alta-uno',3,4),update('existente',old),alta('alta-dos',5,6,['contexto','exegesis','ensenanza']),alta('alta-tres',7,8,['ensenanza']),alta('alta-cuatro',9,10)],dest);
+  const r=prepararLote({lote:batch,...f});
+  assert.equal(r.estudios,5);
+  assert.equal(f.git('rev-parse','HEAD'),f.base);
+  assert.equal(f.cmd('git',['rev-list','--count',f.base+'..'+r.candidate],f.destino),'1');
+  assert.equal(f.read('contenido-editorial/compartidos/existente/exegesis.md'),f.p.textos[1].markdown);
+  assert.equal(f.read('contenido-editorial/compartidos/existente/contexto.md'),batch.entregas[1].textos[0].markdown);
+  assert.equal(f.read('contenido-editorial/compartidos/existente/contexto.md',f.repo),old.markdown);
+  assert.equal(JSON.parse(f.read('src/lib/data/divisiones/lucas-1.json')).sections.length,5);
+  assert.equal(fs.existsSync(path.join(f.destino,'contenido-editorial/compartidos/alta-uno/exegesis.md')),false);
+  assert.equal(f.read('src/lib/data/estudios-compartidos/existente.json'),f.read('src/lib/data/estudios-compartidos/existente.json',f.repo));
+  assert.equal(f.git('status','--porcelain'),'');
+  assert.equal(f.cmd('git',['status','--porcelain'],f.destino),'');
+  f.git('worktree','remove',f.destino);
+});
+test('fallo a mitad del lote no altera la base ni deja un candidato parcial',t=>{
+  const f=fixture(t), bad=update('existente',f.p.textos[0]);bad.textos[0].sha256Anterior='0'.repeat(64);
+  assert.throws(()=>prepararLote({lote:lote([alta('alta-valida',3,4),bad]),...f}),/Sello anterior/);
+  assert.equal(f.git('rev-parse','HEAD'),f.base);
+  assert.equal(f.git('status','--porcelain'),'');
+  assert.equal(fs.existsSync(f.destino),false);
+  assert.equal(fs.existsSync(path.join(f.repo,'contenido-editorial/compartidos/alta-valida')),false);
+});
+test('solapamiento posterior invalida el lote completo',t=>{
+  const f=fixture(t);
+  assert.throws(()=>prepararLote({lote:lote([alta('alta-valida',3,4),alta('alta-solapada',4,6)]),...f}),/recibir-paquete/);
+  assert.equal(f.git('rev-parse','HEAD'),f.base);assert.equal(fs.existsSync(f.destino),false);
+});
+
+const webp=Buffer.from('UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA','base64');
+test('alta y entrega visual del mismo estudio; transferencia sellada no llega al candidato',
+  {skip:spawnSync('webpinfo',['-version']).status!==0&&'requiere webpinfo'},t=>{
+  const f=fixture(t),role='rve-01',id='alta-visual',lot='imagenes-prueba';
+  const image={role,bytes:webp.length,sha256:hash(webp)},relative='docs/pruebas-transferencia/cargador/'+lot+'/';
+  f.git('checkout','-b','transferencia');
+  fs.mkdirSync(path.join(f.repo,relative),{recursive:true});
+  fs.writeFileSync(path.join(f.repo,relative+role+'.webp'),webp);
+  fs.writeFileSync(path.join(f.repo,relative+'imagenes.json'),JSON.stringify({id:lot,files:[{...image,path:relative+role+'.webp'}]}));
+  f.git('add','-A');f.git('commit','-m','transferencia');
+  const transferencia=f.git('rev-parse','HEAD');f.git('checkout','develop');
+  const visual={versionPaquete:1,id,aprobado:true,soloVisual:true,formatoImagen:'webp95',lote:lot,imagenes:[image],rve:[{role,title:'RVE',description:'Descripción aprobada',reference:'Lucas 1:3–4'}]};
+  const batch=lote([alta(id,3,4),visual]);
+  assert.equal(validarLote(batch).estudios,1);
+  assert.throws(()=>validarLote(lote([visual,batch.entregas[0]])),/desordenada/);
+  const r=prepararLote({lote:batch,...f,transferencia});
+  assert.equal(r.entregas,2);
+  assert.equal(hash(fs.readFileSync(path.join(f.destino,'static/images/estudios/'+id+'/'+role+'.webp'))),image.sha256);
+  assert.equal(fs.existsSync(path.join(f.destino,relative)),false);
+  f.git('worktree','remove',f.destino);
+});

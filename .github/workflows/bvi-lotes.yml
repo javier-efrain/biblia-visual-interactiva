@@ -1,0 +1,107 @@
+name: BVI lotes seguros
+on:
+  push:
+    branches: [develop, 'infra/lotes-bvi-*']
+    paths:
+      - 'docs/produccion/lotes/*.json'
+      - 'scripts/preparar-lote.mjs'
+      - 'scripts/lotes.test.mjs'
+      - 'scripts/ensayar-lote.mjs'
+      - '.github/workflows/bvi-lotes.yml'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  validar-infraestructura:
+    if: startsWith(github.ref, 'refs/heads/infra/lotes-bvi-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y webp
+      - run: |
+          npm ci
+          npm run check
+          npm test
+          npm run build
+      - name: Ensayar cinco estudios sobre bases reales, sin promover ni desplegar
+        run: |
+          set -euo pipefail
+          git fetch origin main develop
+          node scripts/ensayar-lote.mjs
+  lote:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Identificar solicitud única
+        id: solicitud
+        shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- docs/produccion/lotes/)
+          if [[ ${#requests[@]} = 0 ]]; then
+            echo "Sin nueva solicitud: solo cambios de infraestructura"
+            exit 0
+          fi
+          test "${#requests[@]}" = 1
+          [[ "${requests[0]}" =~ ^docs/produccion/lotes/[a-z0-9-]+\.json$ ]]
+          echo "manifest=${requests[0]}" >> "$GITHUB_OUTPUT"
+      - if: steps.solicitud.outputs.manifest != ''
+        run: sudo apt-get update && sudo apt-get install -y webp
+      - name: Construir un solo candidato sobre destino vigente
+        if: steps.solicitud.outputs.manifest != ''
+        id: candidato
+        shell: bash
+        env:
+          MANIFEST: ${{ steps.solicitud.outputs.manifest }}
+        run: |
+          set -euo pipefail
+          git fetch origin develop main infra/produccion-bvi
+          test "$(git rev-parse origin/develop)" = "$(git rev-parse HEAD)"
+          read -r id destino < <(node --input-type=module -e '
+            import fs from "node:fs";
+            import {validarLote} from "./scripts/preparar-lote.mjs";
+            const p=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));validarLote(p);
+            console.log(p.id,p.destino);
+          ' "$MANIFEST")
+          base=$(git rev-parse "origin/$destino")
+          transfer=$(git rev-parse origin/infra/produccion-bvi)
+          work="$RUNNER_TEMP/bvi-candidato-$GITHUB_RUN_ID"
+          node scripts/preparar-lote.mjs "$MANIFEST" "$base" "$work" "$transfer"
+          (
+            cd "$work"
+            npm ci
+            npm run check
+            npm test
+            npm run build
+            test -z "$(git status --porcelain --untracked-files=all)"
+          )
+          git fetch origin "$destino"
+          test "$(git rev-parse "origin/$destino")" = "$base"
+          if [[ "$destino" = develop ]]; then
+            git -C "$work" push origin HEAD:refs/heads/develop
+            echo "promovido=true" >> "$GITHUB_OUTPUT"
+          else
+            git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-$id-$GITHUB_RUN_ID"
+            echo "Candidato oficial: cotejar alcance y SHA antes de avanzar main; este workflow nunca escribe main."
+          fi
+      - name: Solicitar un único despliegue de laboratorio tras promoción exitosa
+        if: steps.candidato.outputs.promovido == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref develop
