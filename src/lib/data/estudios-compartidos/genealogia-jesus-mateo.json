@@ -1,0 +1,25 @@
+{
+  "id": "genealogia-jesus-mateo",
+  "title": "Genealogía de Jesús (línea de Mateo)",
+  "contexto": [
+    {
+      "id": "genealogia-jesus-mateo-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "genealogia-jesus-mateo-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "genealogia-jesus-mateo-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

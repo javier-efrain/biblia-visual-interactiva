@@ -1,0 +1,14 @@
+{
+  "book": "MAT",
+  "chapter": 1,
+  "sections": [
+    {
+      "id": "mat-1-genealogia-jesus-mateo-1",
+      "startVerse": 1,
+      "endVerse": 17,
+      "title": "Genealogía de Jesús (línea de Mateo)",
+      "estudioId": "genealogia-jesus-mateo",
+      "afterVerse": 9
+    }
+  ]
+}

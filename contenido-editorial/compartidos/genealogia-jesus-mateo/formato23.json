@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "genealogia-jesus-mateo-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "3916a5305e85de4714b25707d4072f496f3e4babb424063eded474dba734b1fc"
+    },
+    {
+      "id": "genealogia-jesus-mateo-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "102ddf238cadea49f7a803ccadf0617cc263e5745f2191f42bee6789b1f93b52"
+    },
+    {
+      "id": "genealogia-jesus-mateo-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "89d600d3fa036bb1b16c87f4856949a5efe96778fc1d273c42364d840e0c55b1"
+    }
+  ]
+}
