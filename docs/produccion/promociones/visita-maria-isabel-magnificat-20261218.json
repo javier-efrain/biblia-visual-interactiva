@@ -1,0 +1,11 @@
+{
+  "id": "visita-maria-isabel-magnificat",
+  "solicitud": "visita-maria-isabel-magnificat-20261218",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50425877176,
+  "artefacto": {
+    "id": 17283472241,
+    "digest": "sha256:4938770aeeb4bad06ef9c9e746f554cff2dc8381e5bcdf241b7c72eac37a8b0f"
+  }
+}
