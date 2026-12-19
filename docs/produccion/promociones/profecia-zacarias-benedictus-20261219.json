@@ -1,0 +1,11 @@
+{
+  "id": "profecia-zacarias-benedictus",
+  "solicitud": "profecia-zacarias-benedictus-20261219",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50495343798,
+  "artefacto": {
+    "id": 17313000442,
+    "digest": "sha256:05a520636eecaf61b448688f0454f6089f982115fd4a69d9d40dac6a46725ea2"
+  }
+}
