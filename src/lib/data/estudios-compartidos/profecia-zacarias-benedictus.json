@@ -1,0 +1,25 @@
+{
+  "id": "profecia-zacarias-benedictus",
+  "title": "Profecía de Zacarías (Benedictus) e infancia de Juan",
+  "contexto": [
+    {
+      "id": "profecia-zacarias-benedictus-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "profecia-zacarias-benedictus-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "profecia-zacarias-benedictus-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
