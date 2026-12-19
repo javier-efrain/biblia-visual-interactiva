@@ -33,6 +33,14 @@
       "title": "Visita de María a Isabel y el Magníficat",
       "estudioId": "visita-maria-isabel-magnificat",
       "afterVerse": 47
+    },
+    {
+      "id": "luk-1-nacimiento-circuncision-juan-bautista-57",
+      "startVerse": 57,
+      "endVerse": 66,
+      "title": "Nacimiento y circuncisión de Juan el Bautista",
+      "estudioId": "nacimiento-circuncision-juan-bautista",
+      "afterVerse": 61
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "nacimiento-circuncision-juan-bautista-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "20806cdefea55e0589b4686502893650eac93962c333e8e1f332e78e1916ece0"
+    },
+    {
+      "id": "nacimiento-circuncision-juan-bautista-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "1d39e495aa8e8dd175372b3d38e271f9b18d9cc289efc82d6de0d29ab61ff8d9"
+    },
+    {
+      "id": "nacimiento-circuncision-juan-bautista-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ad66ad775c8e9803a7832325f21d37c76ab2737f2cba0305e778dee168a615d3"
+    }
+  ]
+}
