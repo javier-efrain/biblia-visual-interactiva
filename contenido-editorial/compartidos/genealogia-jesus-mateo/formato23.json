@@ -9,7 +9,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "4ed3ddb1ef500e5cc57f956a44b04d291860d07ea8b03da9ad431a69076080e8"
+      "sha256": "3916a5305e85de4714b25707d4072f496f3e4babb424063eded474dba734b1fc"
     },
     {
       "id": "genealogia-jesus-mateo-exegesis",
@@ -25,7 +25,7 @@
       "navegacion": false,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "9bdb9cdfb38adcf0c2e75a71e869d0d88dc2bfa9010869ae620e35c037af6d45"
+      "sha256": "89d600d3fa036bb1b16c87f4856949a5efe96778fc1d273c42364d840e0c55b1"
     }
   ]
 }

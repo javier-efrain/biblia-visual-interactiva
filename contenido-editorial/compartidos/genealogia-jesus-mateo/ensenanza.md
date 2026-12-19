@@ -1,7 +1,5 @@
 # **Enseñanza (v1.0) — Genealogía de Jesús (línea de Mateo)**
 
-* **Pasaje base:** Mateo 1:1–17 (en diálogo genealógico con Lucas 3:23–38)
-
 # **1\. Punto de tensión**
 
 Cuando pensamos en un linaje digno de un rey o de alguien enviado por Dios, solemos imaginar una historia prolija, sin manchas ni desvíos, digna de enmarcarse en una sala de honor. Incluso al abrir Mateo 1:1–17, la tentación habitual es saltearse los nombres como si fueran un trámite burocrático antes de llegar al pesebre.

@@ -1,7 +1,6 @@
 # **Contexto (v1.0) — Genealogía de Jesús (línea de Mateo)**
 
 * **Pasaje base:** Mateo 1:1–17 (en diálogo genealógico con Lucas 3:23–38)  
-* **Insumo previo:** Investigación Profunda Independiente (v1.1) guardada en `08 - Genealogía de Jesús (línea de Mateo)`
 
 # **Propuesta de bloques temáticos (botones BVI)**
 
