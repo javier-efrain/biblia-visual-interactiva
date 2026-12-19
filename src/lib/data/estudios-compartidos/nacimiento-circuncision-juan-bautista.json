@@ -1,0 +1,25 @@
+{
+  "id": "nacimiento-circuncision-juan-bautista",
+  "title": "Nacimiento y circuncisión de Juan el Bautista",
+  "contexto": [
+    {
+      "id": "nacimiento-circuncision-juan-bautista-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "nacimiento-circuncision-juan-bautista-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "nacimiento-circuncision-juan-bautista-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
