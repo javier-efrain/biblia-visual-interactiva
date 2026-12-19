@@ -1,0 +1,11 @@
+{
+  "id": "genealogia-jesus-mateo",
+  "solicitud": "genealogia-jesus-mateo-20261219",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 50501803162,
+  "artefacto": {
+    "id": 17315287079,
+    "digest": "sha256:05da4d0f122fc2f113930b6caf1e38924730b5fc1446dda13b056c1143382064"
+  }
+}
