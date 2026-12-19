@@ -20,6 +20,54 @@
       "id": "anunciacion-maria-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "anunciacion-maria-rve-01",
+      "title": "El desposorio de María",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-01.webp",
+        "alt": "El desposorio de María. El compromiso matrimonial judío, la etapa anterior a la convivencia y las posibles consecuencias sociales de un embarazo inesperado.",
+        "description": "El compromiso matrimonial judío, la etapa anterior a la convivencia y las posibles consecuencias sociales de un embarazo inesperado.",
+        "reference": "Lucas 1:26–38; Mateo 1:18–19"
+      }
+    },
+    {
+      "id": "anunciacion-maria-rve-02",
+      "title": "El Rey prometido",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-02.webp",
+        "alt": "El Rey prometido. La promesa davídica y su relación con el anuncio de Gabriel sobre el reinado de Jesús.",
+        "description": "La promesa davídica y su relación con el anuncio de Gabriel sobre el reinado de Jesús.",
+        "reference": "Lucas 1:27,30–33; 2 Samuel 7:12–16"
+      }
+    },
+    {
+      "id": "anunciacion-maria-rve-03",
+      "title": "La sombra del Altísimo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-03.webp",
+        "alt": "La sombra del Altísimo. La concepción virginal, el eco de la presencia divina sobre el Tabernáculo y la distinción entre los embarazos de Isabel y María.",
+        "description": "La concepción virginal, el eco de la presencia divina sobre el Tabernáculo y la distinción entre los embarazos de Isabel y María.",
+        "reference": "Lucas 1:34–37; Éxodo 40:34–35"
+      }
+    },
+    {
+      "id": "anunciacion-maria-rve-04",
+      "title": "Un mismo mensajero, dos respuestas",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anunciacion-maria/rve-04.webp",
+        "alt": "Un mismo mensajero, dos respuestas. Comparación de los anuncios de Gabriel a Zacarías y María, sus preguntas y sus respuestas ante la promesa divina.",
+        "description": "Comparación de los anuncios de Gabriel a Zacarías y María, sus preguntas y sus respuestas ante la promesa divina.",
+        "reference": "Lucas 1:5–25; 1:26–38"
+      }
     }
   ]
 }
