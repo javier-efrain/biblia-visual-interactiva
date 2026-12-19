@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "profecia-zacarias-benedictus-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "93f8d448df7d5774a87614cc96a5e8016bd46603163c83fe37aa5dfd4bf979b0"
+    },
+    {
+      "id": "profecia-zacarias-benedictus-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "69f7d01c3dd95185341b9f30c4afe4cd5c038deaabd2ec7e077e346c1d2ace66"
+    },
+    {
+      "id": "profecia-zacarias-benedictus-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "7a9bf6faac2a0818f36b88e913b477c2f00a5123a3e90498fb3119759b4b0fec"
+    }
+  ]
+}
