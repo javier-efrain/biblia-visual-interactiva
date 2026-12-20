@@ -20,6 +20,54 @@
       "id": "visita-maria-isabel-magnificat-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-rve-01",
+      "title": "De Nazaret a las montañas de Judea",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-01.webp",
+        "alt": "De Nazaret a las montañas de Judea. Mapa experiencial del viaje de María: relieve, posibles caminos y desafíos del desplazamiento desde Galilea hacia Judea. La ruta y el destino exactos no están documentados.",
+        "description": "Mapa experiencial del viaje de María: relieve, posibles caminos y desafíos del desplazamiento desde Galilea hacia Judea. La ruta y el destino exactos no están documentados.",
+        "reference": "Lucas 1:26, 36, 39–40, 56"
+      }
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-rve-02",
+      "title": "Casa del siglo I: vivir y recibir",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-02.webp",
+        "alt": "Casa del siglo I: vivir y recibir. Reconstrucción ilustrativa de una vivienda judía de época romana temprana, sus espacios y labores domésticas, para comprender la hospitalidad. No identifica la casa de Zacarías.",
+        "description": "Reconstrucción ilustrativa de una vivienda judía de época romana temprana, sus espacios y labores domésticas, para comprender la hospitalidad. No identifica la casa de Zacarías.",
+        "reference": "Lucas 1:39–40, 56"
+      }
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-rve-03",
+      "title": "Dos cánticos, una esperanza",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-03.webp",
+        "alt": "Dos cánticos, una esperanza. Comparación de los motivos compartidos y los desenlaces del cántico de Ana y del Magníficat, con sus distintos contextos narrativos.",
+        "description": "Comparación de los motivos compartidos y los desenlaces del cántico de Ana y del Magníficat, con sus distintos contextos narrativos.",
+        "reference": "1 Samuel 1:24–28; 2:1–10; Lucas 1:39–55"
+      }
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-rve-04",
+      "title": "La promesa que María recuerda",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-04.webp",
+        "alt": "La promesa que María recuerda. Recorrido histórico-literario por las promesas a Abraham y sus ecos de fidelidad y misericordia en las Escrituras, conectados con el final del Magníficat mediante resaltado cromático.",
+        "description": "Recorrido histórico-literario por las promesas a Abraham y sus ecos de fidelidad y misericordia en las Escrituras, conectados con el final del Magníficat mediante resaltado cromático.",
+        "reference": "Génesis 12:2–3; 15:4–5; 17:7–8; Salmo 105:8–10; Isaías 41:8–10; Miqueas 7:18–20; Lucas 1:54–55"
+      }
     }
   ]
 }

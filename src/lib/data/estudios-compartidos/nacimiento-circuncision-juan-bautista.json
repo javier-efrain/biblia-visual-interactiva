@@ -20,6 +20,18 @@
       "id": "nacimiento-circuncision-juan-bautista-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "nacimiento-circuncision-juan-bautista-rve-01",
+      "title": "La tablilla de Zacarías",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-circuncision-juan-bautista/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-circuncision-juan-bautista/rve-01.webp",
+        "alt": "La tablilla de Zacarías. Reconstrucción ilustrativa de una pequeña tablilla de escritura del mundo romano: materiales, estilete, funcionamiento y escala de un ejemplar conservado. Lucas no identifica el material ni las dimensiones de la tablilla de Zacarías.",
+        "description": "Reconstrucción ilustrativa de una pequeña tablilla de escritura del mundo romano: materiales, estilete, funcionamiento y escala de un ejemplar conservado. Lucas no identifica el material ni las dimensiones de la tablilla de Zacarías.",
+        "reference": "Lucas 1:61–63"
+      }
     }
   ]
 }
