@@ -1,0 +1,31 @@
+{
+  "versionLote": 1,
+  "id": "lucas-1-57-66-rve-20261220",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "nacimiento-circuncision-juan-bautista",
+      "lote": "lucas-1-57-66",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 575648,
+          "sha256": "4b9bc91a96102c26d0d3fd1fb6a745cc6ced2641c1dce8a8375f0c95037efbb6"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "La tablilla de Zacarías",
+          "description": "Reconstrucción ilustrativa de una pequeña tablilla de escritura del mundo romano: materiales, estilete, funcionamiento y escala de un ejemplar conservado. Lucas no identifica el material ni las dimensiones de la tablilla de Zacarías.",
+          "reference": "Lucas 1:61–63"
+        }
+      ]
+    }
+  ]
+}
