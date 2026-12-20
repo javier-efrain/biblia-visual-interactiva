@@ -68,6 +68,18 @@
         "description": "Recorrido histórico-literario por las promesas a Abraham y sus ecos de fidelidad y misericordia en las Escrituras, conectados con el final del Magníficat mediante resaltado cromático.",
         "reference": "Génesis 12:2–3; 15:4–5; 17:7–8; Salmo 105:8–10; Isaías 41:8–10; Miqueas 7:18–20; Lucas 1:54–55"
       }
+    },
+    {
+      "id": "visita-maria-isabel-magnificat-rve-05",
+      "title": "El Magníficat: ¿qué celebra María de Dios?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-maria-isabel-magnificat/rve-05.webp",
+        "alt": "El Magníficat: ¿qué celebra María de Dios?. Seis temas del Magníficat: alegría y salvación, grandeza y poder, santidad, misericordia, justicia y fidelidad. Conecta su significado con ecos de las Escrituras de Israel y el ministerio de Jesús mediante paráfrasis y escenas ilustrativas.",
+        "description": "Seis temas del Magníficat: alegría y salvación, grandeza y poder, santidad, misericordia, justicia y fidelidad. Conecta su significado con ecos de las Escrituras de Israel y el ministerio de Jesús mediante paráfrasis y escenas ilustrativas.",
+        "reference": "Lucas 1:46–55; Habacuc 3:18; Deuteronomio 10:21; Salmos 111:9; 103:17; 113:7–8; 107:9; 98:3; Lucas 10:21; 7:22; 11:2; 6:36; 6:20–26; 19:9–10"
+      }
     }
   ]
 }
