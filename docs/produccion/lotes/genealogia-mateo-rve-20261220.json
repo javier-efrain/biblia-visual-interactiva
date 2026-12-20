@@ -1,0 +1,53 @@
+{
+  "versionLote": 1,
+  "id": "genealogia-mateo-rve-20261220",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "genealogia-jesus-mateo",
+      "lote": "mateo-1-1-17",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 460810,
+          "sha256": "245043766cf369620ae5e7395dde1fee638bcc98c06da367d5853c95f7335fef"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 647168,
+          "sha256": "189b1a679f75131ccd7acebaa141398ddcb3c698bf58f3bfd81aadfd95a41910"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 653158,
+          "sha256": "c8cca30e3b1caf8433d71cef2b4fa13734380fc35ecca816eadb8c6f973fbc30"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "La genealogía de Jesús en tres etapas",
+          "description": "Diagrama de las tres etapas de la genealogía de Mateo, sus hitos históricos, las mujeres mencionadas y los saltos generacionales.",
+          "reference": "Mateo 1:1–17; 1 Crónicas 3:11–16"
+        },
+        {
+          "role": "rve-02",
+          "title": "Las cinco mujeres de la genealogía de Jesús",
+          "description": "Comparación histórica de Tamar, Rahab, Rut, Betsabé y María, con escenas y objetos que explican sus distintos contextos.",
+          "reference": "Mateo 1:3–16; Génesis 38; Josué 2; Rut 4; 2 Samuel 11; 1 Reyes 1–2"
+        },
+        {
+          "role": "rve-03",
+          "title": "Jeconías: el rey que aparece en un registro babilónico",
+          "description": "Función de una tablilla de raciones, escritura cuneiforme, comparación de provisiones y cronología del exilio. Representaciones ilustrativas; objeto documentado VAT 16378.",
+          "reference": "Mateo 1:11–12; 2 Reyes 24–25"
+        }
+      ]
+    }
+  ]
+}
