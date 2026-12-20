@@ -1,0 +1,23 @@
+{
+  "id": "mateo-1-1-17",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/mateo-1-1-17/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 460810,
+      "sha256": "245043766cf369620ae5e7395dde1fee638bcc98c06da367d5853c95f7335fef"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mateo-1-1-17/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 647168,
+      "sha256": "189b1a679f75131ccd7acebaa141398ddcb3c698bf58f3bfd81aadfd95a41910"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/mateo-1-1-17/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 653158,
+      "sha256": "c8cca30e3b1caf8433d71cef2b4fa13734380fc35ecca816eadb8c6f973fbc30"
+    }
+  ]
+}
