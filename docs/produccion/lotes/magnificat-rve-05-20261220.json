@@ -1,0 +1,31 @@
+{
+  "versionLote": 1,
+  "id": "magnificat-rve-05-20261220",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "visita-maria-isabel-magnificat",
+      "lote": "lucas-1-39-56-rve-05",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-05",
+          "bytes": 624302,
+          "sha256": "1edd7a14e6f4f00657dbd307e00aa0a08c701085f4a3774766d5645c227db542"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-05",
+          "title": "El Magníficat: ¿qué celebra María de Dios?",
+          "description": "Seis temas del Magníficat: alegría y salvación, grandeza y poder, santidad, misericordia, justicia y fidelidad. Conecta su significado con ecos de las Escrituras de Israel y el ministerio de Jesús mediante paráfrasis y escenas ilustrativas.",
+          "reference": "Lucas 1:46–55; Habacuc 3:18; Deuteronomio 10:21; Salmos 111:9; 103:17; 113:7–8; 107:9; 98:3; Lucas 10:21; 7:22; 11:2; 6:36; 6:20–26; 19:9–10"
+        }
+      ]
+    }
+  ]
+}
