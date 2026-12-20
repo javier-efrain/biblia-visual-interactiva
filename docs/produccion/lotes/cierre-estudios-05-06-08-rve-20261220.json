@@ -1,0 +1,132 @@
+{
+  "versionLote": 1,
+  "id": "cierre-estudios-05-06-08-rve-20261220",
+  "destino": "main",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "visita-maria-isabel-magnificat",
+      "lote": "lucas-1-39-56",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 857434,
+          "sha256": "c1ee27548c667bf416c30d8b8b1be186abdfda68fb62c6a4e9806a0d47fb41c2"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 820630,
+          "sha256": "a69f08b1ae39153fc123ae536862c496152ae20a18bf9fc43d769a2995f6985c"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 689858,
+          "sha256": "ef7589455d5ca71067afa0f1d3b471078367f5abb8a7ffb77f5feee598befd4c"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 701394,
+          "sha256": "37953b5d18af321244f993ee4c67f4c8ab96a5e8ef317f8d00368356d8075c76"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "De Nazaret a las montañas de Judea",
+          "description": "Mapa experiencial del viaje de María: relieve, posibles caminos y desafíos del desplazamiento desde Galilea hacia Judea. La ruta y el destino exactos no están documentados.",
+          "reference": "Lucas 1:26, 36, 39–40, 56"
+        },
+        {
+          "role": "rve-02",
+          "title": "Casa del siglo I: vivir y recibir",
+          "description": "Reconstrucción ilustrativa de una vivienda judía de época romana temprana, sus espacios y labores domésticas, para comprender la hospitalidad. No identifica la casa de Zacarías.",
+          "reference": "Lucas 1:39–40, 56"
+        },
+        {
+          "role": "rve-03",
+          "title": "Dos cánticos, una esperanza",
+          "description": "Comparación de los motivos compartidos y los desenlaces del cántico de Ana y del Magníficat, con sus distintos contextos narrativos.",
+          "reference": "1 Samuel 1:24–28; 2:1–10; Lucas 1:39–55"
+        },
+        {
+          "role": "rve-04",
+          "title": "La promesa que María recuerda",
+          "description": "Recorrido histórico-literario por las promesas a Abraham y sus ecos de fidelidad y misericordia en las Escrituras, conectados con el final del Magníficat mediante resaltado cromático.",
+          "reference": "Génesis 12:2–3; 15:4–5; 17:7–8; Salmo 105:8–10; Isaías 41:8–10; Miqueas 7:18–20; Lucas 1:54–55"
+        }
+      ]
+    },
+    {
+      "versionPaquete": 1,
+      "id": "nacimiento-circuncision-juan-bautista",
+      "lote": "lucas-1-57-66",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 575648,
+          "sha256": "4b9bc91a96102c26d0d3fd1fb6a745cc6ced2641c1dce8a8375f0c95037efbb6"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "La tablilla de Zacarías",
+          "description": "Reconstrucción ilustrativa de una pequeña tablilla de escritura del mundo romano: materiales, estilete, funcionamiento y escala de un ejemplar conservado. Lucas no identifica el material ni las dimensiones de la tablilla de Zacarías.",
+          "reference": "Lucas 1:61–63"
+        }
+      ]
+    },
+    {
+      "versionPaquete": 1,
+      "id": "genealogia-jesus-mateo",
+      "lote": "mateo-1-1-17",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 460810,
+          "sha256": "245043766cf369620ae5e7395dde1fee638bcc98c06da367d5853c95f7335fef"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 647168,
+          "sha256": "189b1a679f75131ccd7acebaa141398ddcb3c698bf58f3bfd81aadfd95a41910"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 653158,
+          "sha256": "c8cca30e3b1caf8433d71cef2b4fa13734380fc35ecca816eadb8c6f973fbc30"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "La genealogía de Jesús en tres etapas",
+          "description": "Diagrama de las tres etapas de la genealogía de Mateo, sus hitos históricos, las mujeres mencionadas y los saltos generacionales.",
+          "reference": "Mateo 1:1–17; 1 Crónicas 3:11–16"
+        },
+        {
+          "role": "rve-02",
+          "title": "Las cinco mujeres de la genealogía de Jesús",
+          "description": "Comparación histórica de Tamar, Rahab, Rut, Betsabé y María, con escenas y objetos que explican sus distintos contextos.",
+          "reference": "Mateo 1:3–16; Génesis 38; Josué 2; Rut 4; 2 Samuel 11; 1 Reyes 1–2"
+        },
+        {
+          "role": "rve-03",
+          "title": "Jeconías: el rey que aparece en un registro babilónico",
+          "description": "Función de una tablilla de raciones, escritura cuneiforme, comparación de provisiones y cronología del exilio. Representaciones ilustrativas; objeto documentado VAT 16378.",
+          "reference": "Mateo 1:11–12; 2 Reyes 24–25"
+        }
+      ]
+    }
+  ]
+}
