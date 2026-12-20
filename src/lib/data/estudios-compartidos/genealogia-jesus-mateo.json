@@ -20,6 +20,42 @@
       "id": "genealogia-jesus-mateo-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "genealogia-jesus-mateo-rve-01",
+      "title": "La genealogía de Jesús en tres etapas",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-01.webp",
+        "alt": "La genealogía de Jesús en tres etapas. Diagrama de las tres etapas de la genealogía de Mateo, sus hitos históricos, las mujeres mencionadas y los saltos generacionales.",
+        "description": "Diagrama de las tres etapas de la genealogía de Mateo, sus hitos históricos, las mujeres mencionadas y los saltos generacionales.",
+        "reference": "Mateo 1:1–17; 1 Crónicas 3:11–16"
+      }
+    },
+    {
+      "id": "genealogia-jesus-mateo-rve-02",
+      "title": "Las cinco mujeres de la genealogía de Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-02.webp",
+        "alt": "Las cinco mujeres de la genealogía de Jesús. Comparación histórica de Tamar, Rahab, Rut, Betsabé y María, con escenas y objetos que explican sus distintos contextos.",
+        "description": "Comparación histórica de Tamar, Rahab, Rut, Betsabé y María, con escenas y objetos que explican sus distintos contextos.",
+        "reference": "Mateo 1:3–16; Génesis 38; Josué 2; Rut 4; 2 Samuel 11; 1 Reyes 1–2"
+      }
+    },
+    {
+      "id": "genealogia-jesus-mateo-rve-03",
+      "title": "Jeconías: el rey que aparece en un registro babilónico",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/genealogia-jesus-mateo/rve-03.webp",
+        "alt": "Jeconías: el rey que aparece en un registro babilónico. Función de una tablilla de raciones, escritura cuneiforme, comparación de provisiones y cronología del exilio. Representaciones ilustrativas; objeto documentado VAT 16378.",
+        "description": "Función de una tablilla de raciones, escritura cuneiforme, comparación de provisiones y cronología del exilio. Representaciones ilustrativas; objeto documentado VAT 16378.",
+        "reference": "Mateo 1:11–12; 2 Reyes 24–25"
+      }
     }
   ]
 }
