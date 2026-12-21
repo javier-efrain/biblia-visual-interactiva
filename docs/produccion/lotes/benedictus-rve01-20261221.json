@@ -1,0 +1,31 @@
+{
+  "versionLote": 1,
+  "id": "benedictus-rve01-20261221",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "profecia-zacarias-benedictus",
+      "lote": "lucas-1-67-80",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 703488,
+          "sha256": "85508f7a41ef42feecf86c9d786dac8b3d676b68f3feb431b641672ce00c2781"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Benedictus: de la promesa a la luz",
+          "description": "Infografía teológica de los seis conceptos del cántico de Zacarías: redención, Salvador davídico, pacto, libertad para servir, perdón y paz; antecedentes bíblicos y su conexión con Jesús. Distingue la misión precursora de Juan y la salvación que trae Jesús. Escenas de reconstrucción artística y paráfrasis bíblicas.",
+          "reference": "Lucas 1:68–79; Éxodo 6:6; Salmo 132:17; Génesis 22:16–18; Éxodo 3:12; Isaías 40:3; 9:2; Lucas 4:18; 1:32–33; Hechos 3:25–26; Lucas 10:27; 3:3; 2:32"
+        }
+      ]
+    }
+  ]
+}
