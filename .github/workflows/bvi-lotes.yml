@@ -1,22 +1,15 @@
-name: BVI lotes seguros
+name: BVI candidato oficial con compatibilidad editorial
 on:
   push:
-    branches: [develop, 'infra/lotes-bvi-*']
-    paths:
-      - 'docs/produccion/lotes/*.json'
-      - 'scripts/preparar-lote.mjs'
-      - 'scripts/lotes.test.mjs'
-      - 'scripts/ensayar-lote.mjs'
-      - '.github/workflows/bvi-lotes.yml'
+    branches: ['candidato-bvi/preparacion-editorial-20261222']
+    paths: ['.github/workflows/bvi-lotes.yml']
 permissions:
   contents: write
-  actions: write
 concurrency:
   group: github-pages
   cancel-in-progress: false
 jobs:
-  validar-infraestructura:
-    if: startsWith(github.ref, 'refs/heads/infra/lotes-bvi-')
+  candidato:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,63 +19,31 @@ jobs:
         with:
           node-version: '24'
       - run: sudo apt-get update && sudo apt-get install -y webp
-      - run: |
-          npm ci
-          npm run check
-          npm test
-          npm run build
-      - name: Ensayar cinco estudios sobre bases reales, sin promover ni desplegar
-        run: |
-          set -euo pipefail
-          git fetch origin main develop
-          node scripts/ensayar-lote.mjs
-  lote:
-    if: github.ref == 'refs/heads/develop'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-      - name: Identificar solicitud única
-        id: solicitud
+      - name: Reconstruir exclusivamente sobre main y aplicar compatibilidad aprobada
         shell: bash
-        env:
-          BEFORE: ${{ github.event.before }}
         run: |
           set -euo pipefail
-          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- docs/produccion/lotes/)
-          if [[ ${#requests[@]} = 0 ]]; then
-            echo "Sin nueva solicitud: solo cambios de infraestructura"
-            exit 0
-          fi
-          test "${#requests[@]}" = 1
-          [[ "${requests[0]}" =~ ^docs/produccion/lotes/[a-z0-9-]+\.json$ ]]
-          echo "manifest=${requests[0]}" >> "$GITHUB_OUTPUT"
-      - if: steps.solicitud.outputs.manifest != ''
-        run: sudo apt-get update && sudo apt-get install -y webp
-      - name: Construir un solo candidato sobre destino vigente
-        if: steps.solicitud.outputs.manifest != ''
-        id: candidato
-        shell: bash
-        env:
-          MANIFEST: ${{ steps.solicitud.outputs.manifest }}
-        run: |
-          set -euo pipefail
-          git fetch origin develop main infra/produccion-bvi
-          test "$(git rev-parse origin/develop)" = "$(git rev-parse HEAD)"
-          read -r id destino < <(node --input-type=module -e '
-            import fs from "node:fs";
-            import {validarLote} from "./scripts/preparar-lote.mjs";
-            const p=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));validarLote(p);
-            console.log(p.id,p.destino);
-          ' "$MANIFEST")
-          base=$(git rev-parse "origin/$destino")
+          git fetch origin main develop infra/produccion-bvi
+          base=$(git rev-parse origin/main)
+          test "$base" = "3c28e37e7790983ca8465d6be8abc68ff056ede1"
+          source=305871783311cde117fb12f5490506a80c7b9816
+          git merge-base --is-ancestor "$source" origin/develop
+          test "$(git rev-parse "$base:src/lib/editorial/formato.mjs")" = "696e63ffc1d9e59726e706841d445db56a54137b"
+          test "$(git rev-parse "$base:scripts/editorial.test.mjs")" = "cadab31ce6aae1f3007260af9b4007d49d5e73b9"
+          test "$(git rev-parse "$source:src/lib/editorial/formato.mjs")" = "0d6b52fd5dbf8a7d1deda86e4770259331815831"
+          test "$(git rev-parse "$source:scripts/editorial.test.mjs")" = "64712822dcf8218bee3344fe8d22f11a9eb35cd5"
+          compat="$RUNNER_TEMP/bvi-compat-$GITHUB_RUN_ID"
+          git worktree add --detach "$compat" "$base"
+          git -C "$compat" checkout "$source" -- src/lib/editorial/formato.mjs scripts/editorial.test.mjs
+          git -C "$compat" -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: compatibilidad editorial aprobada"
+          test "$(git -C "$compat" diff --name-only "$base" HEAD | wc -l)" -eq 2
+          compatsha=$(git -C "$compat" rev-parse HEAD)
           transfer=$(git rev-parse origin/infra/produccion-bvi)
           work="$RUNNER_TEMP/bvi-candidato-$GITHUB_RUN_ID"
-          node scripts/preparar-lote.mjs "$MANIFEST" "$base" "$work" "$transfer"
+          node scripts/preparar-lote.mjs "docs/produccion/lotes/oficial-estudios-09-a-15-rve-compat-20261222.json" "$compatsha" "$work" "$transfer"
+          git -C "$work" reset --soft "$base"
+          git -C "$work" -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: candidato oficial oficial-estudios-09-a-15-rve-compat-20261222"
+          test "$(git -C "$work" rev-parse HEAD^)" = "$base"
           (
             cd "$work"
             npm ci
@@ -91,17 +52,8 @@ jobs:
             npm run build
             test -z "$(git status --porcelain --untracked-files=all)"
           )
-          git fetch origin "$destino"
-          test "$(git rev-parse "origin/$destino")" = "$base"
-          if [[ "$destino" = develop ]]; then
-            git -C "$work" push origin HEAD:refs/heads/develop
-            echo "promovido=true" >> "$GITHUB_OUTPUT"
-          else
-            git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-$id-$GITHUB_RUN_ID"
-            echo "Candidato oficial: cotejar alcance y SHA antes de avanzar main; este workflow nunca escribe main."
-          fi
-      - name: Solicitar un único despliegue de laboratorio tras promoción exitosa
-        if: steps.candidato.outputs.promovido == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy.yml --ref develop
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$base"
+          git -C "$work" diff --name-status "$base" HEAD
+          echo "CANDIDATO_OFICIAL $(git -C "$work" rev-parse HEAD)"
+          git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-oficial-estudios-09-a-15-rve-compat-20261222-$GITHUB_RUN_ID"
