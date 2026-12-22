@@ -1,8 +1,6 @@
 # **Contexto (v1.0) — Nacimiento y circuncisión de Juan el Bautista**
 
-* **Estudio en cronología BVI:** N° 06 · Etapa 1 (Prólogo, nacimiento, infancia y vida oculta)  
 * **Pasaje base:** Lucas 1:57–66  
-* **Insumo previo:** Investigación Profunda Independiente (v1.1) guardada en 06 \- Nacimiento y circuncisión de Juan el Bautista
 
 # **Bloque 1: El cierre del díptico de Juan en Lucas 1 y su lugar en la Etapa 1**
 
