@@ -25,8 +25,11 @@ function apartadosNaturales(source){
  // Google Docs puede exportar bloques editoriales como H1 en negrita.
  const explicitos=Array.from(source.matchAll(/^# (\*\*)?(Bloque \d+: .*?)$/gm));
  const tematicos=Array.from(source.matchAll(/^# (\*\*)?(.+?\([^()\n]+\d+:\d+(?:[–-]\d+)?\)(?:\*\*)?)$/gm));
- const bloques=explicitos.length?explicitos:matches.length?matches:tematicos.length>1?tematicos:[];
- return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/^\*\*|\*\*$/g,'').replace(/\\([.)])/g,'$1'),start:m.index,end:bloques[i+1]?.index??source.length}));
+ // Docs también exporta los títulos de varios apartados temáticos como H1, sin numeración ni cita.
+ const h1=Array.from(source.matchAll(/^# (.+)$/gm));
+ const tematicosSinReferencia=h1.length>1&&!source.slice(0,h1[0].index).trim()&&h1.every(m=>!/^(?:Contexto|Exégesis|Enseñanza|Devocional|Autocontrol|Propuesta de bloques|\d+[\\.]?)/i.test(m[1].replace(/^\*\*|\*\*$/g,'')))?h1:[];
+ const bloques=explicitos.length?explicitos:matches.length?matches:tematicos.length>1?tematicos:tematicosSinReferencia;
+ return bloques.map((m,i)=>({id:'apartado-'+(i+1),label:(m[2]??m[1]).replace(/^\*\*|\*\*$/g,'').replace(/\\([.)#])/g,'$1'),start:m.index,end:bloques[i+1]?.index??source.length}));
 }
 export function seccionesEditorial(source){
  source=limpiarPresentacion(source);

@@ -5,7 +5,7 @@ test('HTML no ejecutable y etiquetas inválidas',()=>{assert.ok(!renderMarkdown(
 test('enlaces conservan URL y escapan atributos',()=>{const html=renderMarkdown('[**Fuente**](https://example.org/a*b*c?q=1&x=2)');assert.ok(html.includes('href="https://example.org/a*b*c?q=1&amp;x=2"'));assert.ok(html.includes('<strong>Fuente</strong>'));assert.ok(renderMarkdown('[x](https://example.org/"onclick="alert)').includes('&quot;onclick=&quot;'));});
 
 import {renderEditorial,seccionesEditorial} from '../src/lib/editorial/formato.mjs';
-test('formato 2.3 genérico y compatibilidad',()=>{const data=JSON.parse(readFileSync('src/lib/data/editorial-generado/revisiones.json','utf8'));for(const e of Object.values(data))assert.ok(renderEditorial(e.markdown,undefined,e.tablas).includes('<h3>'));for(const [id,e] of Object.entries(data)){if(!e.navegacion)continue;const sections=seccionesEditorial(e.markdown);assert.ok(sections.length,id);assert.equal(new Set(sections.map(s=>s.id)).size,sections.length,id);for(const s of sections)assert.ok(renderEditorial(e.markdown,s.id,e.tablas).trim(),id+' '+s.id);}assert.throws(()=>renderEditorial('Texto ⁹'));const otro='# Otro libro\n\n## 1. Primera sección\n\nTexto.\n\n## 2. Fuentes\n\n1. Fuente';assert.equal(seccionesEditorial(otro).length,2);assert.ok(renderEditorial(otro,'seccion-2').includes('Fuente'));});
+test('formato 2.3 genérico y compatibilidad',()=>{const data=JSON.parse(readFileSync('src/lib/data/editorial-generado/revisiones.json','utf8'));for(const e of Object.values(data))assert.ok(/<h[3-6]>/.test(renderEditorial(e.markdown,undefined,e.tablas)));for(const [id,e] of Object.entries(data)){if(!e.navegacion)continue;const sections=seccionesEditorial(e.markdown);assert.ok(sections.length,id);assert.equal(new Set(sections.map(s=>s.id)).size,sections.length,id);for(const s of sections)assert.ok(renderEditorial(e.markdown,s.id,e.tablas).trim(),id+' '+s.id);}assert.throws(()=>renderEditorial('Texto ⁹'));const otro='# Otro libro\n\n## 1. Primera sección\n\nTexto.\n\n## 2. Fuentes\n\n1. Fuente';assert.equal(seccionesEditorial(otro).length,2);assert.ok(renderEditorial(otro,'seccion-2').includes('Fuente'));});
 
 test('fuentes y apartados de otros libros sin posiciones fijas',()=>{const md='# Otro\n\n## 3. Pacto\n\nTexto ¹.\n\n## 7. Fuentes\n\n1. Fuente real';assert.ok(renderEditorial(md,'seccion-3').includes('popovertarget="bvi-fuente-1"'));assert.ok(renderEditorial(md,'seccion-7').includes('Fuente real'));assert.throws(()=>renderEditorial(md.replace('1. Fuente real','1. Fuente real\n1. Duplicada')));});
 
@@ -159,4 +159,15 @@ test('metadatos de cabecera: no mostrar pasaje base ni aprobación en contexto y
  assert.ok(!html.includes('Lucas 1'));
  const teaching=renderEditorial(md.replace('# Contexto','# Enseñanza'));
  assert.ok(teaching.includes('Lucas 1'));
+});
+
+
+test('apartados temáticos H1 sin numerar y encabezados H2 exportados por Docs',()=>{
+ const md='# **Primer marco histórico**\n\nPrimer contenido.\n\n# **Segundo marco social**\n\nSegundo contenido.\n\n# **Tercer marco literario**\n\nTercer contenido.';
+ const sections=seccionesEditorial(md);
+ assert.deepEqual(sections.map(s=>s.label),['Primer marco histórico','Segundo marco social','Tercer marco literario']);
+ for(const [i,s] of sections.entries()) assert.ok(renderEditorial(md,s.id).includes(['Primer','Segundo','Tercer'][i]+' contenido.'));
+ assert.ok(!renderEditorial(md,sections[0].id).includes('Segundo contenido.'));
+ assert.equal(seccionesEditorial('# **1\\. Punto de tensión**\n\nTexto.\n\n# **2\\. Verdad central**\n\nTexto.').length,0);
+ assert.ok(/<h[3-6]>/.test(renderEditorial('## Bloque temático\n\nContenido.')));
 });
