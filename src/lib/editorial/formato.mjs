@@ -3,6 +3,15 @@ import {renderMarkdown} from './markdown.mjs';
 // Formato editorial 2.3; compatible con documentos aprobados de cualquier libro.
 // BVI 3.0: encabezados naturales, sin modificar los originales sellados.
 function limpiarPresentacion(source){
+ // Un documento versionado de Drive contiene una cabecera de producción, no contenido del lector.
+ if(/^# (?:\*\*)?(?:Contexto|Exégesis|Enseñanza|Devocional)\b[^\n]*\(v\d+(?:\.\d+)*\)/i.test(source)){
+  const end=source.indexOf('\n'), tail=source.slice(end+1), boundary=tail.search(/^#{1,6} /m);
+  const header=boundary<0?tail:tail.slice(0,boundary), body=boundary<0?'':tail.slice(boundary);
+  source=source.slice(0,end+1)+header.replace(/^(?:[-+*]\s+)?(?:\*{1,2})?(?:Estudio en cronología BVI|Pasaje base|Columna vertebral narrativa|Relatos? paralelos?(?: (?:en diálogo|integrado))?|Insumo previo|Archivo(?: proyectado en Drive| en Drive| de referencia)?|Flujo aplicado|Estado(?: de aprobación)?):(?:\*{1,2})?[^\r\n]*(?:\r?\n|$)/gmi,'')+body;
+ }
+ // El checklist editorial terminal se conserva en el archivo sellado, pero no se publica como contenido.
+ const checklist=source.match(/^#{1,6} (?:\*\*)?Autocontrol del manual\b[^\n]*\n/m);
+ if(checklist&&!/^#{1,6} /m.test(source.slice(checklist.index+checklist[0].length)))source=source.slice(0,checklist.index);
  // Solo metadatos explícitos de exportaciones editoriales; no altera el original.
  // Metadatos de recepción de Contexto y Exégesis: ocultar solo líneas
  // independientes de la cabecera, jamás el contenido de los apartados.

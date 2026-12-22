@@ -171,3 +171,16 @@ test('apartados temáticos H1 sin numerar y encabezados H2 exportados por Docs',
  assert.equal(seccionesEditorial('# **1\\. Punto de tensión**\n\nTexto.\n\n# **2\\. Verdad central**\n\nTexto.').length,0);
  assert.ok(/<h[3-6]>/.test(renderEditorial('## Bloque temático\n\nContenido.')));
 });
+
+
+test('cabecera versionada y autocontrol terminal ocultos sin modificar el original',()=>{
+ const md='# **Contexto (v1.0) — Prueba**\n\n* Estudio en cronología BVI: 09\n* **Insumo previo:** investigación\n* Archivo: fuente.md\n\n# **Bloque 1: Lectura**\n\nContenido real.\n\n# **Bloque 2: Historia**\n\nOtro contenido.\n\n# **Autocontrol del manual (Contexto v1.0)**\n\n* Guardado en Drive.';
+ const sections=seccionesEditorial(md);
+ assert.equal(sections.length,2);
+ for(const selected of [undefined,...sections.map(s=>s.id)]){
+  const html=renderEditorial(md,selected);
+  assert.ok(!/Estudio en cronología BVI|Insumo previo|fuente\.md|Autocontrol del manual|Guardado en Drive/.test(html));
+ }
+ assert.ok(renderEditorial(md).includes('Contenido real.'));
+ assert.ok(md.includes('Autocontrol del manual'));
+});
