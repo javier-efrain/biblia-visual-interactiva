@@ -1,0 +1,25 @@
+{
+  "id": "anuncio-angeles-pastores",
+  "title": "Anuncio de los ángeles y adoración de los pastores",
+  "contexto": [
+    {
+      "id": "anuncio-angeles-pastores-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "anuncio-angeles-pastores-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "anuncio-angeles-pastores-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

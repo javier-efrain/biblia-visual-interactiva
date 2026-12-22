@@ -9,6 +9,22 @@
       "title": "Genealogía de Jesús (línea de Mateo)",
       "estudioId": "genealogia-jesus-mateo",
       "afterVerse": 9
+    },
+    {
+      "id": "mat-1-anuncio-angel-jose-18",
+      "startVerse": 18,
+      "endVerse": 24,
+      "title": "Anuncio del ángel a José en sueños",
+      "estudioId": "anuncio-angel-jose",
+      "afterVerse": 21
+    },
+    {
+      "id": "mat-1-nacimiento-jesus-belen-25",
+      "startVerse": 25,
+      "endVerse": 25,
+      "title": "Nacimiento de Jesús en Belén",
+      "estudioId": "nacimiento-jesus-belen",
+      "afterVerse": 25
     }
   ]
 }

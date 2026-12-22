@@ -5,7 +5,7 @@ test('HTML no ejecutable y etiquetas inválidas',()=>{assert.ok(!renderMarkdown(
 test('enlaces conservan URL y escapan atributos',()=>{const html=renderMarkdown('[**Fuente**](https://example.org/a*b*c?q=1&x=2)');assert.ok(html.includes('href="https://example.org/a*b*c?q=1&amp;x=2"'));assert.ok(html.includes('<strong>Fuente</strong>'));assert.ok(renderMarkdown('[x](https://example.org/"onclick="alert)').includes('&quot;onclick=&quot;'));});
 
 import {renderEditorial,seccionesEditorial} from '../src/lib/editorial/formato.mjs';
-test('formato 2.3 genérico y compatibilidad',()=>{const data=JSON.parse(readFileSync('src/lib/data/editorial-generado/revisiones.json','utf8'));for(const e of Object.values(data))assert.ok(renderEditorial(e.markdown,undefined,e.tablas).includes('<h3>'));for(const [id,e] of Object.entries(data)){if(!e.navegacion)continue;const sections=seccionesEditorial(e.markdown);assert.ok(sections.length,id);assert.equal(new Set(sections.map(s=>s.id)).size,sections.length,id);for(const sec of sections)assert.ok(renderEditorial(e.markdown,sec.id,e.tablas).trim(),id+' '+sec.id);}assert.throws(()=>renderEditorial('Texto ⁹'));const otro='# Otro libro\n\n## 1. Primera sección\n\nTexto.\n\n## 2. Fuentes\n\n1. Fuente';assert.equal(seccionesEditorial(otro).length,2);assert.ok(renderEditorial(otro,'seccion-2').includes('Fuente'));});
+test('formato 2.3 genérico y compatibilidad',()=>{const data=JSON.parse(readFileSync('src/lib/data/editorial-generado/revisiones.json','utf8'));for(const e of Object.values(data))assert.ok(/<h[3-6]>/.test(renderEditorial(e.markdown,undefined,e.tablas)));for(const [id,e] of Object.entries(data)){if(!e.navegacion)continue;const sections=seccionesEditorial(e.markdown);assert.ok(sections.length,id);assert.equal(new Set(sections.map(s=>s.id)).size,sections.length,id);for(const s of sections)assert.ok(renderEditorial(e.markdown,s.id,e.tablas).trim(),id+' '+s.id);}assert.throws(()=>renderEditorial('Texto ⁹'));const otro='# Otro libro\n\n## 1. Primera sección\n\nTexto.\n\n## 2. Fuentes\n\n1. Fuente';assert.equal(seccionesEditorial(otro).length,2);assert.ok(renderEditorial(otro,'seccion-2').includes('Fuente'));});
 
 test('fuentes y apartados de otros libros sin posiciones fijas',()=>{const md='# Otro\n\n## 3. Pacto\n\nTexto ¹.\n\n## 7. Fuentes\n\n1. Fuente real';assert.ok(renderEditorial(md,'seccion-3').includes('popovertarget="bvi-fuente-1"'));assert.ok(renderEditorial(md,'seccion-7').includes('Fuente real'));assert.throws(()=>renderEditorial(md.replace('1. Fuente real','1. Fuente real\n1. Duplicada')));});
 
@@ -18,6 +18,87 @@ test('todos los originales históricos siguen siendo renderizables',()=>{const d
 
 test('cita bíblica con línea vacía y referencia en un único bloque',()=>{const html=renderMarkdown('> Hace parar la tempestad.\n>\n> — Salmo 107:29');assert.equal((html.match(/<blockquote>/g)||[]).length,1);assert.ok(html.includes('<p>— Salmo 107:29</p>'));assert.ok(!html.includes('&gt;'));});
 test('metadatos internos no visibles',()=>{const html=renderMarkdown('BVI · Experimental 3.0 · Versión 2\n\nTexto aprobado.\n\n<!-- Cotejo pendiente -->\n### Referencias académicas para el cotejo');assert.ok(html.includes('Texto aprobado.'));assert.ok(html.includes('Referencias académicas'));assert.ok(!/Experimental|pendiente|para el cotejo/.test(html));});
+
+import fs from 'node:fs';
+import os from 'node:os';
+import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
+test('paquete textual: preparación, recepción, sellos y protección de originales',()=>{
+ const root=fs.mkdtempSync(join(os.tmpdir(),'bvi-texto-'));
+ const run=(script,...args)=>execFileSync(process.execPath,[resolve('scripts',script),...args],{cwd:root,stdio:'pipe'});
+ try{
+  const roles=['contexto','exegesis','ensenanza','devocional'];
+  const hash=x=>createHash('sha256').update(x).digest('hex');
+  fs.mkdirSync(join(root,'originales'));
+  fs.cpSync(resolve('scripts'),join(root,'scripts'),{recursive:true});
+  fs.cpSync(resolve('src/lib/editorial'),join(root,'src/lib/editorial'),{recursive:true});
+  const md='# Prueba\n\n## 1. Texto\n\nContenido aprobado.\n';
+  for(const role of roles)fs.writeFileSync(join(root,'originales',role+'.md'),md);
+  const p={id:'prueba-textual',title:'Prueba',aprobado:true,soloTexto:true,rve:[],pasajes:[{book:'JHN',chapter:1,startVerse:1,endVerse:5}],titulos:Object.fromEntries(roles.map(x=>[x,x])),textos:roles.map(role=>({role,sha256:hash(md)}))};
+  fs.writeFileSync(join(root,'meta.json'),JSON.stringify(p));
+  run('preparar-paquete.mjs','meta.json','originales','salida');
+  const paquete=JSON.parse(fs.readFileSync(join(root,'salida/paquete.json'),'utf8'));
+  assert.deepEqual(paquete.imagenes,[]);
+  assert.ok(!fs.existsSync(join(root,'salida/imagenes.zip')));
+  run('recibir-paquete.mjs','salida/paquete.json');
+  assert.ok(!fs.existsSync(join(root,'contenido-editorial/compartidos/prueba-textual')));
+  run('recibir-paquete.mjs','salida/paquete.json','--aplicar');
+  const descriptor=JSON.parse(fs.readFileSync(join(root,'src/lib/data/estudios-compartidos/prueba-textual.json'),'utf8'));
+  assert.equal(descriptor.bannerImage,undefined);
+  assert.equal(descriptor.central.length,1);
+  assert.equal(descriptor.central[0].image,undefined);
+  assert.ok(!fs.existsSync(join(root,'static/images/estudios/prueba-textual')));
+  const manifest=JSON.parse(fs.readFileSync(join(root,'contenido-editorial/compartidos/prueba-textual/formato23.json'),'utf8'));
+  assert.equal(manifest.recursos.length,4);
+  for(const e of manifest.recursos)assert.equal(e.sha256,hash(md));
+  assert.throws(()=>run('recibir-paquete.mjs','salida/paquete.json','--aplicar'));
+  const descriptorPath=join(root,'src/lib/data/estudios-compartidos/prueba-textual.json');
+  const editorialDir=join(root,'contenido-editorial/compartidos/prueba-textual');
+  const seals=Object.fromEntries(fs.readdirSync(editorialDir).map(f=>[f,hash(fs.readFileSync(join(editorialDir,f)))]));
+  // PNG de prueba generado por el propio codificador a partir de un PPM.
+  fs.writeFileSync(join(root,'pixel.ppm'),Buffer.concat([Buffer.from('P6\n2 2\n255\n'),Buffer.from([255,0,0,255,0,0,255,0,0,255,0,0])]));
+  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8'}).trim();
+  git('init');git('config','user.name','BVI test');git('config','user.email','test@example.invalid');
+  git('add','contenido-editorial','src/lib/data');git('commit','-m','Estudio textual integrado');
+  const deliver=(role,seq)=>{
+   const lote='visual-'+seq,base='docs/pruebas-transferencia/cargador/'+lote+'/';
+   fs.mkdirSync(join(root,base),{recursive:true});
+   const target=join(root,base,role+'.webp');
+   execFileSync('cwebp',['-quiet','-q','95',join(root,'pixel.ppm'),'-o',target]);
+   const a=fs.readFileSync(target),entry={role,bytes:a.length,sha256:hash(a)};
+   fs.writeFileSync(join(root,base,'imagenes.json'),JSON.stringify({id:lote,files:[{...entry,path:base+role+'.webp'}]}));
+   const visual={id:'prueba-textual',lote,soloVisual:true,aprobado:true,versionPaquete:1,formatoImagen:'webp95',imagenes:[entry],rve:role.startsWith('rve-')?[{role,title:'Mapa',description:'Descripción',reference:'Juan 1'}]:[]};
+   const file=lote+'.json';fs.writeFileSync(join(root,file),JSON.stringify(visual));
+   const solicitud='prueba-textual-visual-'+seq,request='docs/produccion/solicitudes/'+solicitud+'.json';
+   fs.mkdirSync(join(root,'docs/produccion/solicitudes'),{recursive:true});
+   fs.copyFileSync(join(root,file),join(root,request));
+   git('add',request);git('commit','-m','Solicitud visual');
+   const before=git('rev-parse','HEAD');
+   run('recibir-paquete.mjs',file);
+   run('recibir-paquete.mjs',file,'--aplicar');
+   git('add','static/images/estudios','src/lib/data/estudios-compartidos');
+   git('commit','-m','Promoción visual');
+   run('verificar-promocion.mjs',before,git('rev-parse','HEAD'),'prueba-textual',solicitud);
+   assert.throws(()=>run('recibir-paquete.mjs',file,'--aplicar'));
+   return file;
+  };
+  deliver('banner',1);deliver('rve-03',2);deliver('contexto',3);
+  const visualDescriptor=JSON.parse(fs.readFileSync(descriptorPath,'utf8'));
+  assert.ok(visualDescriptor.bannerImage.endsWith('banner.webp'));
+  assert.ok(visualDescriptor.contexto[0].image.endsWith('contexto.webp'));
+  assert.ok(visualDescriptor.central[1].visual.src.endsWith('rve-03.webp'));
+  for(const [f,sha] of Object.entries(seals))assert.equal(hash(fs.readFileSync(join(editorialDir,f))),sha);
+  paquete.id='prueba-alterada';
+  paquete.textos[0].markdown+='alterado';
+  fs.writeFileSync(join(root,'alterado.json'),JSON.stringify(paquete));
+  assert.throws(()=>run('recibir-paquete.mjs','alterado.json'));
+  delete p.soloTexto;
+  fs.writeFileSync(join(root,'meta.json'),JSON.stringify(p));
+  assert.throws(()=>run('preparar-paquete.mjs','meta.json','originales','otro'));
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
+});
+
+ test('actualización parcial: simulación, sellos y conservación del descriptor',()=>{const root=fs.mkdtempSync(join(os.tmpdir(),'bvi-update-'));try{const dir=join(root,'contenido-editorial/compartidos/demo/piloto');fs.mkdirSync(dir,{recursive:true});fs.mkdirSync(join(root,'src/lib/data/estudios-compartidos'),{recursive:true});fs.cpSync(resolve('scripts'),join(root,'scripts'),{recursive:true});fs.cpSync(resolve('src/lib/editorial'),join(root,'src/lib/editorial'),{recursive:true});const old='# Demo\n\n## Uno\n\nAnterior.\n',next='# Demo\n\n## Uno\n\nNuevo.\n\n## Dos\n\nOtro.\n',hash=x=>createHash('sha256').update(x).digest('hex');const descriptor=join(root,'src/lib/data/estudios-compartidos/demo.json'),original=join(dir,'contexto.md');const d=JSON.stringify({id:'demo',contexto:[{id:'ctx-demo',type:'contexto',image:'original.webp'}],central:[{id:'rve',type:'rve'}]});fs.writeFileSync(descriptor,d);fs.writeFileSync(original,old);fs.writeFileSync(join(dir,'formato23.json'),JSON.stringify({version:'2.3',recursos:[{id:'ctx-demo',archivo:'contexto.md',estado:'aprobado',navegacion:true,tablas:'tabla',sha256:hash(old)}]}));const p={id:'demo',versionPaquete:1,aprobado:true,actualizarTexto:true,textos:[{role:'contexto',markdown:next,sha256:hash(next),sha256Anterior:hash(old)}]};fs.writeFileSync(join(root,'p.json'),JSON.stringify(p));const run=(...args)=>execFileSync(process.execPath,['scripts/actualizar-textos.mjs','p.json',...args],{cwd:root,stdio:'pipe'});run();assert.equal(fs.readFileSync(original,'utf8'),old);run('--aplicar');assert.equal(fs.readFileSync(original,'utf8'),next);assert.equal(fs.readFileSync(descriptor,'utf8'),d);assert.equal(readFileSync(join(root,'src/lib/data/editorial-generado/revisiones.json'),'utf8').includes('Nuevo.'),true);assert.throws(()=>run('--aplicar'));}finally{fs.rmSync(root,{recursive:true,force:true})}});
 
 test('Markdown de Google Docs: listas con asterisco, énfasis y escapes',()=>{
  const md='# **4\\. Aplicación**\n\nTexto *en cursiva* y **en negrita**.\n* **Primer punto:** contenido\n* Segundo con _cursiva_ y __negrita__\n+ Tercero\n\n3. Número tres\n4. Número cuatro\n\n***\n\n\\*literal\\* y archivo\\_original.md';
@@ -78,4 +159,42 @@ test('metadatos de cabecera: no mostrar pasaje base ni aprobación en contexto y
  assert.ok(!html.includes('Lucas 1'));
  const teaching=renderEditorial(md.replace('# Contexto','# Enseñanza'));
  assert.ok(teaching.includes('Lucas 1'));
+});
+
+
+test('apartados temáticos H1 sin numerar y encabezados H2 exportados por Docs',()=>{
+ const md='# **Primer marco histórico**\n\nPrimer contenido.\n\n# **Segundo marco social**\n\nSegundo contenido.\n\n# **Tercer marco literario**\n\nTercer contenido.';
+ const sections=seccionesEditorial(md);
+ assert.deepEqual(sections.map(s=>s.label),['Primer marco histórico','Segundo marco social','Tercer marco literario']);
+ for(const [i,s] of sections.entries()) assert.ok(renderEditorial(md,s.id).includes(['Primer','Segundo','Tercer'][i]+' contenido.'));
+ assert.ok(!renderEditorial(md,sections[0].id).includes('Segundo contenido.'));
+ assert.equal(seccionesEditorial('# **1\\. Punto de tensión**\n\nTexto.\n\n# **2\\. Verdad central**\n\nTexto.').length,0);
+ assert.ok(/<h[3-6]>/.test(renderEditorial('## Bloque temático\n\nContenido.')));
+});
+
+
+test('cabecera versionada y autocontrol terminal ocultos sin modificar el original',()=>{
+ const md='# **Contexto (v1.0) — Prueba**\n\n* Estudio en cronología BVI: 09\n* **Insumo previo:** investigación\n* Archivo: fuente.md\n\n# **Bloque 1: Lectura**\n\nContenido real.\n\n# **Bloque 2: Historia**\n\nOtro contenido.\n\n# **Autocontrol del manual (Contexto v1.0)**\n\n* Guardado en Drive.';
+ const sections=seccionesEditorial(md);
+ assert.equal(sections.length,2);
+ for(const selected of [undefined,...sections.map(s=>s.id)]){
+  const html=renderEditorial(md,selected);
+  assert.ok(!/Estudio en cronología BVI|Insumo previo|fuente\.md|Autocontrol del manual|Guardado en Drive/.test(html));
+ }
+ assert.ok(renderEditorial(md).includes('Contenido real.'));
+ assert.ok(md.includes('Autocontrol del manual'));
+});
+
+
+test('bloques explícitos exportados como H3 y metadatos H2',()=>{
+ const md='## **Contexto (v1.0) — Prueba**\n\n* **Estudio en cronología BVI:** N° 17\n* **Pasaje base:** Mateo 2:13–15\n\n### **Propuesta de bloques temáticos (botones BVI)**\n\n1. Primera propuesta\n\n### **Bloque 1: Primer tema**\n\nContenido primero.\n\n### **Bloque 2: Segundo tema**\n\nContenido segundo.';
+ const sections=seccionesEditorial(md);
+ assert.deepEqual(sections.map(x=>x.label),['Bloque 1: Primer tema','Bloque 2: Segundo tema']);
+ const first=renderEditorial(md,sections[0].id), second=renderEditorial(md,sections[1].id);
+ assert.ok(first.includes('Contenido primero.')&&!first.includes('Contenido segundo.'));
+ assert.ok(second.includes('Contenido segundo.')&&!second.includes('Contenido primero.'));
+ assert.ok(!first.includes('Pasaje base')&&!first.includes('Propuesta de bloques')&&!first.includes('Primera propuesta'));
+ const sinCabecera='### **Bloque 1: Uno**\n\nTexto uno.\n\n### **Bloque 2: Dos**\n\nTexto dos.';
+ assert.equal(seccionesEditorial(sinCabecera).length,2);
+ assert.ok(renderEditorial(sinCabecera,'apartado-2').includes('Texto dos.'));
 });

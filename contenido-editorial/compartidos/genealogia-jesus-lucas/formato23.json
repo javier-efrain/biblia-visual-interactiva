@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "genealogia-jesus-lucas-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ce0fc60781711707438f1419cfd84e8bc9f6b5392a5a2e271638a668c028abaf"
+    },
+    {
+      "id": "genealogia-jesus-lucas-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "f524bfe48075ace17dcd449a8c492584b80aedacbe267165318aa4a89829e173"
+    },
+    {
+      "id": "genealogia-jesus-lucas-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "18073a994c4ff22fbd463425718f8e905e75039265289d9a44ceb1bd645e2278"
+    }
+  ]
+}

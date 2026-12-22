@@ -1,0 +1,25 @@
+{
+  "id": "nacimiento-jesus-belen",
+  "title": "Nacimiento de Jesús en Belén",
+  "contexto": [
+    {
+      "id": "nacimiento-jesus-belen-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "nacimiento-jesus-belen-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "nacimiento-jesus-belen-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "book": "LUK",
+  "chapter": 3,
+  "sections": [
+    {
+      "id": "luk-3-genealogia-jesus-lucas-23",
+      "startVerse": 23,
+      "endVerse": 38,
+      "title": "Genealogía de Jesús (línea de Lucas)",
+      "estudioId": "genealogia-jesus-lucas",
+      "afterVerse": 30
+    }
+  ]
+}

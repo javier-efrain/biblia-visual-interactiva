@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "circuncision-presentacion-simeon-ana-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "f887dd4823277c2753a9d3aaae6c2ec3fbbaf917acafcc046b4c9f0b6710447f"
+    },
+    {
+      "id": "circuncision-presentacion-simeon-ana-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "e59cd675a80b8dead0406ac305b72d2ed2d9291a94dc3bf2d5a6d8cd2bc879c8"
+    },
+    {
+      "id": "circuncision-presentacion-simeon-ana-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "41621732bf448936d0965e36feedaaee195d4b37a41b04d918e098c9361f2570"
+    }
+  ]
+}

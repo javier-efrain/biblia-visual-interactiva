@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "anuncio-angel-jose-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ccb08cf623e90521f8b3fc6768914965ce36afb873700c2e3c793c5d95a4406e"
+    },
+    {
+      "id": "anuncio-angel-jose-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "61acd4e5be46b802ebeaa086d4d40a7fa0cd351ad257e44ee0a2f396c15e30ed"
+    },
+    {
+      "id": "anuncio-angel-jose-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "2ede6e5e9763212b24977254c7427a0b1a110e87fb168110c4ae9d6631d52eae"
+    }
+  ]
+}
