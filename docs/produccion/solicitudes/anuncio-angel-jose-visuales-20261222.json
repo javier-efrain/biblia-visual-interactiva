@@ -1,0 +1,50 @@
+{
+  "versionPaquete": 1,
+  "id": "anuncio-angel-jose",
+  "lote": "mateo-1-18-24",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "imagenes": [
+    {
+      "role": "banner",
+      "bytes": 171198,
+      "sha256": "64ccf4fbbdd7513cadac81202a0e9b1552146f7d91870dba215001d9f788a2fe"
+    },
+    {
+      "role": "rve-01",
+      "bytes": 581278,
+      "sha256": "d4c3af424213a017470260d6bda59016e7f854e4a7f394c28817d7fdc8d1fba6"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 559794,
+      "sha256": "64cf7198e8b3d7e39d0cbc5d2b0dbc3481bed05fc175c1afb9b7df6afe9e3009"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 588316,
+      "sha256": "fa98c3f1fb7bd051d68baaecbb21924e64fef8af21b2998e9638379a7523cb5a"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "Más que un compromiso",
+      "description": "Explicación histórica y visual de las dos etapas del matrimonio y el dilema de José ante el embarazo de María.",
+      "reference": "Mateo 1:18–24; Deuteronomio 24:1"
+    },
+    {
+      "role": "rve-02",
+      "title": "José: del dilema a la obediencia",
+      "description": "Versión ampliada: promesa davídica, origen del embarazo, nombre Jesús, redención, responsabilidad paterna y relación entre revelación y obediencia.",
+      "reference": "Mateo 1:19–25; Mateo 1:1,16; 2 Samuel 7:12–16; Salmo 130:8; Ezequiel 36:25–29"
+    },
+    {
+      "role": "rve-03",
+      "title": "Emanuel: Dios con nosotros",
+      "description": "Reconstrucción histórica de la crisis de Acaz, señal de Isaías, comparación hebreo-griego y lectura de Mateo; misión e identidad de Jesús y la presencia divina.",
+      "reference": "Mateo 1:22–23; Isaías 7:1–16; 2 Reyes 16:7–9; Mateo 1:21; 18:20; 28:20"
+    }
+  ]
+}
