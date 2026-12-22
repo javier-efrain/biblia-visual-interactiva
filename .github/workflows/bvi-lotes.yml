@@ -32,17 +32,19 @@ jobs:
           test "$(git rev-parse "$base:scripts/editorial.test.mjs")" = "cadab31ce6aae1f3007260af9b4007d49d5e73b9"
           test "$(git rev-parse "$source:src/lib/editorial/formato.mjs")" = "0d6b52fd5dbf8a7d1deda86e4770259331815831"
           test "$(git rev-parse "$source:scripts/editorial.test.mjs")" = "64712822dcf8218bee3344fe8d22f11a9eb35cd5"
+          test "$(git rev-parse "$base:scripts/verificar-promocion.mjs")" = "1b3ffd707686ff6bf9b59e96f1735da047ac225a"
+          test "$(git rev-parse "$source:scripts/verificar-promocion.mjs")" = "d67e63b42a159c1036375a6629a5c4eb92abb093"
           compat="$RUNNER_TEMP/bvi-compat-$GITHUB_RUN_ID"
           git worktree add --detach "$compat" "$base"
-          git -C "$compat" checkout "$source" -- src/lib/editorial/formato.mjs scripts/editorial.test.mjs
+          git -C "$compat" checkout "$source" -- src/lib/editorial/formato.mjs scripts/editorial.test.mjs scripts/verificar-promocion.mjs
           git -C "$compat" -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: compatibilidad editorial aprobada"
-          test "$(git -C "$compat" diff --name-only "$base" HEAD | wc -l)" -eq 2
+          test "$(git -C "$compat" diff --name-only "$base" HEAD | wc -l)" -eq 3
           compatsha=$(git -C "$compat" rev-parse HEAD)
           transfer=$(git rev-parse origin/infra/produccion-bvi)
           work="$RUNNER_TEMP/bvi-candidato-$GITHUB_RUN_ID"
-          node scripts/preparar-lote.mjs "docs/produccion/lotes/oficial-estudios-09-a-15-rve-compat-20261222.json" "$compatsha" "$work" "$transfer"
+          node scripts/preparar-lote.mjs "docs/produccion/lotes/oficial-estudios-09-a-15-rve-compat-v2-20261222.json" "$compatsha" "$work" "$transfer"
           git -C "$work" reset --soft "$base"
-          git -C "$work" -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: candidato oficial oficial-estudios-09-a-15-rve-compat-20261222"
+          git -C "$work" -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: candidato oficial oficial-estudios-09-a-15-rve-compat-v2-20261222"
           test "$(git -C "$work" rev-parse HEAD^)" = "$base"
           (
             cd "$work"
@@ -56,4 +58,4 @@ jobs:
           test "$(git rev-parse origin/main)" = "$base"
           git -C "$work" diff --name-status "$base" HEAD
           echo "CANDIDATO_OFICIAL $(git -C "$work" rev-parse HEAD)"
-          git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-oficial-estudios-09-a-15-rve-compat-20261222-$GITHUB_RUN_ID"
+          git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-oficial-estudios-09-a-15-rve-compat-v2-20261222-$GITHUB_RUN_ID"
