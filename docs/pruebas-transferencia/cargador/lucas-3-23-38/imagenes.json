@@ -1,0 +1,23 @@
+{
+  "id": "lucas-3-23-38",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/lucas-3-23-38/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 381226,
+      "sha256": "463989f9ef93b85482537d797f378703959070bc17d28dfd0f3194596987fa7b"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/lucas-3-23-38/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 500648,
+      "sha256": "23d8b21745f18955c24fbe1508b91e562bf71599fdf44d91366df864f090a297"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/lucas-3-23-38/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 459144,
+      "sha256": "07d61c0f75945905691810c746934fb644da4da845a58aa342355c35f8e0d72f"
+    }
+  ]
+}
