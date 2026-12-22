@@ -1,0 +1,11 @@
+{
+  "id": "anuncio-angel-jose",
+  "solicitud": "anuncio-angel-jose-visuales-20261222",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 51113891103,
+  "artefacto": {
+    "id": 17570302249,
+    "digest": "sha256:aa22a5641c56b1b94dadd396317212add85e185d83465f3ee9cb51865cb7e572"
+  }
+}
