@@ -1,0 +1,53 @@
+{
+  "versionLote": 1,
+  "id": "genealogia-jesus-lucas-rve-20261222",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "genealogia-jesus-lucas",
+      "lote": "lucas-3-23-38",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 381226,
+          "sha256": "463989f9ef93b85482537d797f378703959070bc17d28dfd0f3194596987fa7b"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 500648,
+          "sha256": "23d8b21745f18955c24fbe1508b91e562bf71599fdf44d91366df864f090a297"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 459144,
+          "sha256": "07d61c0f75945905691810c746934fb644da4da845a58aa342355c35f8e0d72f"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Dos genealogías, dos perspectivas",
+          "description": "Comparación de las líneas de Mateo y Lucas: coincidencias, divergencias y distinción entre datos textuales e hipótesis de armonización.",
+          "reference": "Mateo 1:1–17; Lucas 3:23–38"
+        },
+        {
+          "role": "rve-02",
+          "title": "De Jesús a Adán: una genealogía universal",
+          "description": "Recorrido por una selección de nombres desde Jesús hasta Adán y Dios para explicar el alcance universal de la genealogía.",
+          "reference": "Lucas 3:23–38"
+        },
+        {
+          "role": "rve-03",
+          "title": "Entre el bautismo y las tentaciones",
+          "description": "La identidad y fidelidad del Hijo conectan el bautismo, la genealogía y las tentaciones; contraste canónico entre Adán y Cristo.",
+          "reference": "Lucas 3:21–4:13"
+        }
+      ]
+    }
+  ]
+}
