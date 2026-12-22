@@ -1,0 +1,25 @@
+{
+  "id": "circuncision-presentacion-simeon-ana",
+  "title": "Circuncisión, presentación en el templo y testimonios de Simeón y Ana",
+  "contexto": [
+    {
+      "id": "circuncision-presentacion-simeon-ana-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "circuncision-presentacion-simeon-ana-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "circuncision-presentacion-simeon-ana-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

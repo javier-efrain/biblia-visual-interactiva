@@ -1,0 +1,25 @@
+{
+  "id": "anuncio-angel-jose",
+  "title": "Anuncio del ángel a José en sueños",
+  "contexto": [
+    {
+      "id": "anuncio-angel-jose-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "anuncio-angel-jose-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "anuncio-angel-jose-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

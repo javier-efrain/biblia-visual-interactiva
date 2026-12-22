@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "nacimiento-jesus-belen-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "c9213666a90f589219a9f90facc526f1757049e6f48da141494fa6c5f640fe24"
+    },
+    {
+      "id": "nacimiento-jesus-belen-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "451ee61445673735b4b5a961a7d2ff49ecd3e0e7af4d95ae42926f790d0cc202"
+    },
+    {
+      "id": "nacimiento-jesus-belen-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "d86d079801395ed229a0a4a12a1a68e694e05a7e833c0c0df1bb98290b24aedc"
+    }
+  ]
+}

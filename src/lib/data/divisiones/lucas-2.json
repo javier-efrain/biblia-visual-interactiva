@@ -1,0 +1,30 @@
+{
+  "book": "LUK",
+  "chapter": 2,
+  "sections": [
+    {
+      "id": "luk-2-nacimiento-jesus-belen-1",
+      "startVerse": 1,
+      "endVerse": 7,
+      "title": "Nacimiento de Jesús en Belén",
+      "estudioId": "nacimiento-jesus-belen",
+      "afterVerse": 4
+    },
+    {
+      "id": "luk-2-anuncio-angeles-pastores-8",
+      "startVerse": 8,
+      "endVerse": 20,
+      "title": "Anuncio de los ángeles y adoración de los pastores",
+      "estudioId": "anuncio-angeles-pastores",
+      "afterVerse": 14
+    },
+    {
+      "id": "luk-2-circuncision-presentacion-simeon-ana-21",
+      "startVerse": 21,
+      "endVerse": 38,
+      "title": "Circuncisión, presentación en el templo y testimonios de Simeón y Ana",
+      "estudioId": "circuncision-presentacion-simeon-ana",
+      "afterVerse": 29
+    }
+  ]
+}

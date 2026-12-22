@@ -1,0 +1,25 @@
+{
+  "id": "genealogia-jesus-lucas",
+  "title": "Genealogía de Jesús (línea de Lucas)",
+  "contexto": [
+    {
+      "id": "genealogia-jesus-lucas-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "genealogia-jesus-lucas-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "genealogia-jesus-lucas-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

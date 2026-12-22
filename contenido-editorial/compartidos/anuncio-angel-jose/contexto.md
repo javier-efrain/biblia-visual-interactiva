@@ -1,0 +1,25 @@
+# **Contexto Histórico y Literario**
+
+# **Bloque 1: El cierre de Mateo 1 y su lugar en la Etapa 1**
+
+En la cronología de Biblia Visual Interactiva (BVI), este episodio ocupa el décimo lugar de la Etapa 1, inmediatamente después de las genealogías de Mateo y Lucas y justo antes del nacimiento de Jesús en Belén. Dentro de la arquitectura del primer Evangelio, Mateo 1:18–25 funciona como la bisagra indispensable que une la lista de generaciones (1:1–17) con los relatos de la infancia del capítulo 2: la genealogía presenta a Jesús como heredero de la promesa hecha a Abraham y a David, pero deja abierta la pregunta de cómo se articula esa pertenencia familiar cuando el nacimiento no sigue el curso ordinario.
+
+A la vez, este pasaje inaugura un motivo que recorre todo el inicio de Mateo: la orientación divina mediante sueños dirigidos a José, quien aparece como el custodio silencioso encargado de proteger al niño y de integrarlo legalmente en la casa de David. En vez de competir con el relato de Lucas sobre la anunciación a María, el enfoque de Mateo ilumina la otra cara de la misma historia —la del varón comprometido que debe decidir qué hacer frente a una noticia que desborda su vida y las reglas de su comunidad.
+
+# **Bloque 2: Nazaret, Judea y el peso del linaje davídico**
+
+Aunque los versículos de Mateo 1:18–25 no nombran explícitamente una ciudad, el marco general de la tradición evangélica sitúa el compromiso de José y María en Nazaret de Galilea, una aldea rural pequeña y apartada en la periferia de centros urbanos más grandes como Séforis. En ese tipo de comunidad agraria, las familias vivían cerca unas de otras, los vínculos de parentesco eran estrechos y la reputación de cada casa estaba constantemente expuesta a la mirada de vecinos y parientes.
+
+Al mismo tiempo, el relato respira el horizonte político y religioso de Judea y de la casa de David. Hacía siglos que el pueblo no tenía un rey independiente sentado en el trono davídico, y en tiempos de dominación romana y reyes clientes como Herodes, recordar esa descendencia no era una simple curiosidad genealógica sino una señal cargada de memoria nacional y esperanza mesiánica. Para el oído de un lector judío del siglo I, nombrar la herencia davídica junto a una crisis familiar en una aldea galilea creaba un contraste poderoso: las grandes promesas del pacto comenzaban a abrirse paso lejos de los palacios.
+
+# **Bloque 3: El desposorio judío antiguo (erusin), honor y repudio privado**
+
+Para comprender la gravedad real del dilema de José, es indispensable dejar atrás la idea moderna de un noviazgo informal. En el judaísmo del siglo I, el matrimonio se desarrollaba en dos etapas bien diferenciadas. Primero ocurría el desposorio o compromiso formal (conocido en la tradición posterior como erusin y expresado en griego con el verbo mnēsteúomai), que ya tenía validez jurídica plena y obligaba a las dos familias. Solo meses después se realizaba el traslado definitivo de la novia a la casa del esposo y comenzaba la convivencia conyugal.
+
+Durante ese período intermedio, la pareja ya era considerada legalmente unida, de modo que romper el compromiso no se resolvía con una charla privada ni con una despedida informal: exigía un acto legal de divorcio o repudio (apolýsai). En una cultura estructurada en torno al honor y la vergüenza pública, un embarazo previo a la cohabitación exponía a la mujer y a ambas familias al escrutinio severo de toda la aldea. Sin embargo, las costumbres y la práctica jurídica del siglo I permitían tramitar el repudio de manera discreta ante un número mínimo de testigos, evitando el escándalo público y la humillación innecesaria, sin que el texto exija imaginar una condena penal automática bajo la administración romana.
+
+# **Bloque 4: Los sueños en la memoria bíblica y el horizonte de Isaías 7**
+
+El mundo bíblico no veía los sueños reveladores como simples fantasías nocturnas, sino como un canal reconocido mediante el cual Dios podía irrumpir en momentos críticos para advertir, corregir o confirmar una misión. En las Escrituras de Israel, la figura del patriarca José —soñador, protector de su familia y custodio del futuro de la descendencia en tiempos de peligro— resonaba en el trasfondo cultural de cualquier lector judío, preparando la sensibilidad para aceptar que Dios volviera a hablarle en sueños a otro José encargado de resguardar una promesa mayor.
+
+A ese eco patriarcal se suma la memoria profética de Isaías 7, pronunciada siglos antes en medio de una crisis política y dinástica en la corte de Judá, cuando la continuidad del trono de David parecía amenazada. En la tradición griega de las Escrituras conocida en el siglo I (la Septuaginta), la señal anunciada hablaba de una joven o virgen (parthénos) que concebiría un hijo llamado Emmanuel, «Dios con nosotros». Ese telón de fondo explica por qué el lector antiguo no leía el episodio como un caso aislado de ética familiar, sino como la reactivación de la promesa de un Dios que decide hacerse presente en medio de la historia humana sin adelantar todavía el desarrollo de cada versículo ni el desenlace de la escena.
