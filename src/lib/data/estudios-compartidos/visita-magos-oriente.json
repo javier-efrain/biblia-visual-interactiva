@@ -1,0 +1,18 @@
+{
+  "id": "visita-magos-oriente",
+  "title": "Visita de los magos de Oriente",
+  "contexto": [
+    {
+      "id": "visita-magos-oriente-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "central": [
+    {
+      "id": "visita-magos-oriente-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

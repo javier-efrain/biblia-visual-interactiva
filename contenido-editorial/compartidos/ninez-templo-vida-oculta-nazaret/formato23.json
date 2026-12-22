@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9714533f5883ba01d0c6fe3dc0cbabec2d1eac37024bde77a6d887a54bd57758"
+    },
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "a5de45caf4999aa20d4d5ad2045e8991decae5d7ec3cebb641e63fae78ecd564"
+    },
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "79c275e97f31336510620e1ecb15bf8d58c2f620a624b134d352a922b5876660"
+    }
+  ]
+}

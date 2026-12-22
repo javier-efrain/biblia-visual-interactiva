@@ -1,0 +1,38 @@
+{
+  "book": "MAT",
+  "chapter": 2,
+  "sections": [
+    {
+      "id": "mat-2-visita-magos-oriente-1",
+      "startVerse": 1,
+      "endVerse": 12,
+      "title": "Visita de los magos de Oriente",
+      "estudioId": "visita-magos-oriente",
+      "afterVerse": 6
+    },
+    {
+      "id": "mat-2-huida-a-egipto-13",
+      "startVerse": 13,
+      "endVerse": 15,
+      "title": "Huida de José, María y Jesús a Egipto",
+      "estudioId": "huida-a-egipto",
+      "afterVerse": 14
+    },
+    {
+      "id": "mat-2-matanza-inocentes-belen-16",
+      "startVerse": 16,
+      "endVerse": 18,
+      "title": "Matanza de los niños inocentes en Belén",
+      "estudioId": "matanza-inocentes-belen",
+      "afterVerse": 17
+    },
+    {
+      "id": "mat-2-regreso-egipto-nazaret-19",
+      "startVerse": 19,
+      "endVerse": 23,
+      "title": "Regreso de Egipto y establecimiento en Nazaret",
+      "estudioId": "regreso-egipto-nazaret",
+      "afterVerse": 21
+    }
+  ]
+}

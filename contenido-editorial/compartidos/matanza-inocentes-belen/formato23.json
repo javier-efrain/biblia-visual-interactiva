@@ -1,0 +1,23 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "matanza-inocentes-belen-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "6859f80ef5ba226a7e9551e34e6bb67922f6084a7357409f9abed9a6fb244d3e"
+    },
+    {
+      "id": "matanza-inocentes-belen-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ea62ddfa4dcf8000f5378ff63357e8dec4170f1b5921ee0084b4c51171d45f64"
+    }
+  ]
+}

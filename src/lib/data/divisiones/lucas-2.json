@@ -25,6 +25,22 @@
       "title": "Circuncisión, presentación en el templo y testimonios de Simeón y Ana",
       "estudioId": "circuncision-presentacion-simeon-ana",
       "afterVerse": 29
+    },
+    {
+      "id": "luk-2-regreso-egipto-nazaret-39",
+      "startVerse": 39,
+      "endVerse": 39,
+      "title": "Regreso de Egipto y establecimiento en Nazaret",
+      "estudioId": "regreso-egipto-nazaret",
+      "afterVerse": 39
+    },
+    {
+      "id": "luk-2-ninez-templo-vida-oculta-nazaret-40",
+      "startVerse": 40,
+      "endVerse": 52,
+      "title": "Niñez en el templo y vida oculta en Nazaret",
+      "estudioId": "ninez-templo-vida-oculta-nazaret",
+      "afterVerse": 46
     }
   ]
 }

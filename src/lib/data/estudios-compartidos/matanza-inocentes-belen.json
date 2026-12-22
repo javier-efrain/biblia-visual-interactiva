@@ -1,0 +1,18 @@
+{
+  "id": "matanza-inocentes-belen",
+  "title": "Matanza de los niños inocentes en Belén",
+  "contexto": [
+    {
+      "id": "matanza-inocentes-belen-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "central": [
+    {
+      "id": "matanza-inocentes-belen-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
