@@ -71,3 +71,20 @@ Revisiones recuperadas de Drive:
 - Candidata «Entre el bautismo y las tentaciones», PNG RGB 1024×1536, 2.339.623 bytes, SHA-256 `a0c8532dd6c785887efef457b38d8d448e1650615f4795869a7d7e838dc25df6`, ruta verificada `generated_images/exec-5d59b578-0fe5-4ff8-8f87-142ba83221f2.png`. Presentada en conversación; guardado automático en Library al completar turno, sin ID verificado todavía.
 - Auditoría: tres episodios en orden literario y conectores claros; citas y referencias Lc 3:22, 3:38, 4:3, 9, Gn 3:6 y Ro 5:19 cotejadas; la palabra «Hijo» se destaca en las tres citas y muestra mayúscula gráfica en «hijo de Dios» de Lc 3:38, cuya RVR1960 original tiene minúscula (énfasis tipográfico, palabras intactas). Comparación inferior identificada como diálogo con Pablo, no como afirmación literal de Lucas. Títulos, explicaciones, conclusión y traducción presentes, correctos y legibles; imágenes conceptuales señaladas como artísticas. Continuidad visual coherente. Pequeña irregularidad decorativa en borde superior de la banda final, sin afectar texto ni significado. No probado en visor móvil BVI.
 - Pendiente aprobación del tercer recurso y su conservación WebP95; después podrá prepararse paquete según manual operativo. No se ha integrado ningún recurso de este estudio ni publicado en main.
+
+
+## RVE 03 aprobado · ZIP parcial listo para recepción — 22/12/2026
+
+- Usuario aprobó generar el ZIP con los tres RVE; se conserva el PNG 03 aprobado, «Del bautismo a la fidelidad del Hijo.png», guardado en Library (`libfile_82567a8fe01c8191b869ec576864294d`). Copia de trabajo `rve-staging/genealogia-jesus-lucas/maestros/rve-03.png`, 2.339.623 bytes, SHA-256 `a0c8532dd6c785887efef457b38d8d448e1650615f4795869a7d7e838dc25df6`; maestro intacto.
+- Los tres PNG maestros están comprobados byte por byte por SHA-256, y derivados WebP 95 1024×1536 mediante codificador Pillow/libwebp, método 6, inspección visual y decodificación comprobadas. Se conserva el énfasis tipográfico del RVE 03 aprobado. Manifiesto separado `rve-staging/genealogia-jesus-lucas/sellos.json`.
+- ZIP plano `lucas-3-23-38-rve-webp95.zip`, 1.341.334 bytes, SHA-256 `d834035d5ee307d5507b7f6665ffd7ebf7a46925a7b906a339fb7d60b06136e0`. Archivo validado mediante reapertura, CRC, roles exactos y cotejo SHA-256 de cada entrada; sin manifiesto ni PNG internos. Guardado en Library (`libfile_a9a633fb7a5481919ad8694a35323655`).
+- Lote propuesto único: `genealogia-jesus-lucas-rve-20261222`. Cargar en modo entrega parcial en el [cargador de laboratorio](https://javier-efrain.github.io/biblia-visual-interactiva/pruebas/cargador-pruebas/index.html). No compartir token en chat. Tras carga comprobar manifiesto y blobs en infra/produccion-bvi antes de solicitud. Entrega soloVisual; sin banner, miniaturas ni textos.
+
+| Rol | Título | Referencia | Bytes WebP | SHA-256 WebP |
+|---|---|---|---:|---|
+| rve-01 | Dos genealogías, dos perspectivas | Mt 1:1–17; Lc 3:23–38 | 381226 | `463989f9ef93b85482537d797f378703959070bc17d28dfd0f3194596987fa7b` |
+| rve-02 | De Jesús a Adán: una genealogía universal | Lc 3:23–38 | 500648 | `23d8b21745f18955c24fbe1508b91e562bf71599fdf44d91366df864f090a297` |
+| rve-03 | Entre el bautismo y las tentaciones | Lc 3:21–4:13 | 459144 | `07d61c0f75945905691810c746934fb644da4da845a58aa342355c35f8e0d72f` |
+
+- Descripciones previstas: 01 compara las líneas de Mateo y Lucas y distingue datos de hipótesis de armonización. 02 recorre una selección de nombres desde Jesús hasta Adán y Dios para explicar el alcance universal de la genealogía. 03 conecta bautismo, genealogía y tentaciones a través de la identidad y fidelidad del Hijo, con contraste canónico entre Adán y Cristo.
+- Pendiente carga del usuario, recepción, integración y verificación en laboratorio. No se han creado solicitudes de integración ni modificado descriptores, originales textuales o main. Publicación oficial conjunta únicamente después de revisar laboratorio y autorizar expresamente.
