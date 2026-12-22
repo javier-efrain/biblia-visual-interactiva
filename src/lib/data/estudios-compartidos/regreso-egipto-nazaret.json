@@ -1,0 +1,25 @@
+{
+  "id": "regreso-egipto-nazaret",
+  "title": "Regreso de Egipto y establecimiento en Nazaret",
+  "contexto": [
+    {
+      "id": "regreso-egipto-nazaret-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "regreso-egipto-nazaret-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "regreso-egipto-nazaret-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

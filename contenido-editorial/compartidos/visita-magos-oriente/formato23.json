@@ -1,0 +1,23 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "visita-magos-oriente-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "1c463b3aef6bd4ab3cd2ce7bd5de7e32186af1691b91980ba506e8aebd2f3a5f"
+    },
+    {
+      "id": "visita-magos-oriente-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "5ca78035c87323f0314706ea196f3a5e636d2245da0f8f6771e49ad01458f814"
+    }
+  ]
+}

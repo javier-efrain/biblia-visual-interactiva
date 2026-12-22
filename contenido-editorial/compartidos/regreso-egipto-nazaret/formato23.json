@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "regreso-egipto-nazaret-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "23bd2676143efddf86e16b0d56e844b3dc5dfc3b99a82cecda36206603b20ba8"
+    },
+    {
+      "id": "regreso-egipto-nazaret-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "b9be17b57d97fc8d8f3cd33ace191fb4bfba4b93d787065de19e88d0a75a6421"
+    },
+    {
+      "id": "regreso-egipto-nazaret-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "37f9a6c57f47c9fe8ff47e53e86a9496dd0c9c66bd191f8b10123042d07a262a"
+    }
+  ]
+}

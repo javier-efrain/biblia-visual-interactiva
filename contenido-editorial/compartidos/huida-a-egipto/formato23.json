@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "huida-a-egipto-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "dd769805ebe167733647153377b2ca29d2393c0c6c173fb95670e86aa7baa54c"
+    },
+    {
+      "id": "huida-a-egipto-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "990fe8159bd68ce005ebf4d433808ce42b7f4647d1819aefe22f546077d89700"
+    },
+    {
+      "id": "huida-a-egipto-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "e9fb472e8be9498c2690cb6deec0721a080c21082b3bf29b1847440d0c641abe"
+    }
+  ]
+}

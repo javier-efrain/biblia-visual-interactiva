@@ -1,0 +1,25 @@
+{
+  "id": "huida-a-egipto",
+  "title": "Huida de José, María y Jesús a Egipto",
+  "contexto": [
+    {
+      "id": "huida-a-egipto-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "huida-a-egipto-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "huida-a-egipto-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

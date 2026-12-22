@@ -1,0 +1,25 @@
+{
+  "id": "ninez-templo-vida-oculta-nazaret",
+  "title": "Niñez en el templo y vida oculta en Nazaret",
+  "contexto": [
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "ninez-templo-vida-oculta-nazaret-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
