@@ -6,7 +6,7 @@
     {
       "id": "regreso-egipto-nazaret-contexto",
       "archivo": "contexto.md",
-      "navegacion": false,
+      "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
       "sha256": "23bd2676143efddf86e16b0d56e844b3dc5dfc3b99a82cecda36206603b20ba8"
@@ -14,7 +14,7 @@
     {
       "id": "regreso-egipto-nazaret-exegesis",
       "archivo": "exegesis.md",
-      "navegacion": false,
+      "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
       "sha256": "b9be17b57d97fc8d8f3cd33ace191fb4bfba4b93d787065de19e88d0a75a6421"

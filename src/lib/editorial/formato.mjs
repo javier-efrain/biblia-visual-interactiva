@@ -3,11 +3,18 @@ import {renderMarkdown} from './markdown.mjs';
 // Formato editorial 2.3; compatible con documentos aprobados de cualquier libro.
 // BVI 3.0: encabezados naturales, sin modificar los originales sellados.
 function limpiarPresentacion(source){
+ // Las exportaciones de Docs pueden desplazar la jerarquía completa. Normalizar
+ // únicamente cabeceras de producción y bloques explícitos para la presentación.
+ source=source.replace(/^#{2,6} ((?:\*\*)?(?:Contexto|Exégesis|Enseñanza|Devocional)\b[^\n]*\(v\d+(?:\.\d+)*\)[^\n]*)$/m,'# $1');
+ if(/^#{3,6} (?:\*\*)?Bloque \d+:/m.test(source)){
+  source=source.replace(/^#{3,6} ((?:\*\*)?Bloque \d+:[^\n]*)$/gm,'# $1');
+  source=source.replace(/^#{2,6} (\*\*Propuesta de bloques temáticos \(botones BVI\)\*\*[^\n]*)$/gm,'# $1');
+ }
  // Un documento versionado de Drive contiene una cabecera de producción, no contenido del lector.
  if(/^# (?:\*\*)?(?:Contexto|Exégesis|Enseñanza|Devocional)\b[^\n]*\(v\d+(?:\.\d+)*\)/i.test(source)){
   const end=source.indexOf('\n'), tail=source.slice(end+1), boundary=tail.search(/^#{1,6} /m);
   const header=boundary<0?tail:tail.slice(0,boundary), body=boundary<0?'':tail.slice(boundary);
-  source=source.slice(0,end+1)+header.replace(/^(?:[-+*]\s+)?(?:\*{1,2})?(?:Estudio en cronología BVI|Pasaje base|Columna vertebral narrativa|Relatos? paralelos?(?: (?:en diálogo|integrado))?|Insumo previo|Archivo(?: proyectado en Drive| en Drive| de referencia)?|Flujo aplicado|Estado(?: de aprobación)?):(?:\*{1,2})?[^\r\n]*(?:\r?\n|$)/gmi,'')+body;
+  source=source.slice(0,end+1)+header.replace(/^(?:[-+*]\s+)?(?:\*{1,2})?(?:Estudios? (?:consolidados )?en cronología BVI|Pasaje base|Columna vertebral narrativa|Relatos? paralelos?(?: (?:en diálogo|integrado))?|Insumo previo|Archivo(?: proyectado en Drive| en Drive| de referencia)?|Flujo aplicado|Estado(?: de aprobación)?):(?:\*{1,2})?[^\r\n]*(?:\r?\n|$)/gmi,'')+body;
  }
  // El checklist editorial terminal se conserva en el archivo sellado, pero no se publica como contenido.
  const checklist=source.match(/^#{1,6} (?:\*\*)?Autocontrol del manual\b[^\n]*\n/m);

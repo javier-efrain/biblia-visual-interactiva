@@ -184,3 +184,17 @@ test('cabecera versionada y autocontrol terminal ocultos sin modificar el origin
  assert.ok(renderEditorial(md).includes('Contenido real.'));
  assert.ok(md.includes('Autocontrol del manual'));
 });
+
+
+test('bloques explícitos exportados como H3 y metadatos H2',()=>{
+ const md='## **Contexto (v1.0) — Prueba**\n\n* **Estudio en cronología BVI:** N° 17\n* **Pasaje base:** Mateo 2:13–15\n\n### **Propuesta de bloques temáticos (botones BVI)**\n\n1. Primera propuesta\n\n### **Bloque 1: Primer tema**\n\nContenido primero.\n\n### **Bloque 2: Segundo tema**\n\nContenido segundo.';
+ const sections=seccionesEditorial(md);
+ assert.deepEqual(sections.map(x=>x.label),['Bloque 1: Primer tema','Bloque 2: Segundo tema']);
+ const first=renderEditorial(md,sections[0].id), second=renderEditorial(md,sections[1].id);
+ assert.ok(first.includes('Contenido primero.')&&!first.includes('Contenido segundo.'));
+ assert.ok(second.includes('Contenido segundo.')&&!second.includes('Contenido primero.'));
+ assert.ok(!first.includes('Pasaje base')&&!first.includes('Propuesta de bloques')&&!first.includes('Primera propuesta'));
+ const sinCabecera='### **Bloque 1: Uno**\n\nTexto uno.\n\n### **Bloque 2: Dos**\n\nTexto dos.';
+ assert.equal(seccionesEditorial(sinCabecera).length,2);
+ assert.ok(renderEditorial(sinCabecera,'apartado-2').includes('Texto dos.'));
+});
