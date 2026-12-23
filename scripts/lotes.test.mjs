@@ -82,20 +82,26 @@ const webp=Buffer.from('UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA
 test('alta y entrega visual del mismo estudio; transferencia sellada no llega al candidato',
   {skip:spawnSync('webpinfo',['-version']).status!==0&&'requiere webpinfo'},t=>{
   const f=fixture(t),role='rve-01',id='alta-visual',lot='imagenes-prueba';
-  const image={role,bytes:webp.length,sha256:hash(webp)},relative='docs/pruebas-transferencia/cargador/'+lot+'/';
+  const image={role,bytes:webp.length,sha256:hash(webp)},banner={...image,role:'banner'},relative='docs/pruebas-transferencia/cargador/'+lot+'/';
   f.git('checkout','-b','transferencia');
   fs.mkdirSync(path.join(f.repo,relative),{recursive:true});
   fs.writeFileSync(path.join(f.repo,relative+role+'.webp'),webp);
-  fs.writeFileSync(path.join(f.repo,relative+'imagenes.json'),JSON.stringify({id:lot,files:[{...image,path:relative+role+'.webp'}]}));
+  fs.writeFileSync(path.join(f.repo,relative+'banner.webp'),webp);
+  fs.writeFileSync(path.join(f.repo,relative+'imagenes.json'),JSON.stringify({id:lot,files:[{...image,path:relative+role+'.webp'},{...banner,path:relative+'banner.webp'}]}));
   f.git('add','-A');f.git('commit','-m','transferencia');
   const transferencia=f.git('rev-parse','HEAD');f.git('checkout','develop');
-  const visual={versionPaquete:1,id,aprobado:true,soloVisual:true,formatoImagen:'webp95',lote:lot,imagenes:[image],rve:[{role,title:'RVE',description:'Descripción aprobada',reference:'Lucas 1:3–4'}]};
+  const visual={versionPaquete:1,id,aprobado:true,soloVisual:true,formatoImagen:'webp95',lote:lot,bannerConTitulo:true,imagenes:[image,banner],rve:[{role,title:'RVE',description:'Descripción aprobada',reference:'Lucas 1:3–4'}]};
   const batch=lote([alta(id,3,4),visual]);
   assert.equal(validarLote(batch).estudios,1);
+  assert.throws(()=>validarLote(lote([{...visual,imagenes:[image]}])),/Título incrustado/);
   assert.throws(()=>validarLote(lote([visual,batch.entregas[0]])),/desordenada/);
   const r=prepararLote({lote:batch,...f,transferencia});
   assert.equal(r.entregas,2);
   assert.equal(hash(fs.readFileSync(path.join(f.destino,'static/images/estudios/'+id+'/'+role+'.webp'))),image.sha256);
+  const desc=JSON.parse(f.read('src/lib/data/estudios-compartidos/'+id+'.json'));
+  assert.equal(desc.bannerConTitulo,true);
+  assert.equal(desc.bannerImage,'images/estudios/'+id+'/banner.webp');
+  assert.equal(hash(fs.readFileSync(path.join(f.destino,'static/images/estudios/'+id+'/banner.webp'))),banner.sha256);
   assert.equal(fs.existsSync(path.join(f.destino,relative)),false);
   f.git('worktree','remove',f.destino);
 });

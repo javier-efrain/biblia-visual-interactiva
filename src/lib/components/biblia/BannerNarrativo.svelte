@@ -5,7 +5,9 @@
   let fondo = $derived(imagen ? `${resolve('/').replace(/\/+$/, '')}/${imagen.replace(/^\/+/, '')}` : undefined);
 </script>
 
-{#if estilo === 'Banner CSS' || estilo === 'Banner imagen'}
+{#if estilo === 'Banner imagen' && fondo && division.bannerConTitulo === true}
+  <h3 class="banner-arte"><img src={fondo} alt={division.title} /></h3>
+{:else if estilo === 'Banner CSS' || estilo === 'Banner imagen'}
   <div class="banner-estudio" class:banner-imagen={estilo === 'Banner imagen' && !!fondo} aria-label={division.title}>
     {#if estilo === 'Banner imagen' && fondo}<img class="banner-fondo" src={fondo} alt="" aria-hidden="true" />{/if}
     
@@ -23,6 +25,9 @@
   :global(.oscuro) .titulo-division { color: #8ac5ad; }
   :global(.oscuro) .titulo-division.editorial { color: #d6dfd6; }
   :global(.oscuro) .titulo-division.minimalista { color: #e4e8e2; }
+  .banner-arte { margin: 30px 0 22px; padding: 0; border: 0; line-height: 0; }
+  .banner-arte img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  @media (max-width: 600px) { .banner-arte { margin: 24px 0 18px; } }
   .banner-estudio { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 28px; margin: 30px 0 22px; padding: 5px 14px; border-radius: 12px; border-left: 4px solid #397b70; background: linear-gradient(115deg, #e5f0e9, #f5f5ed); color: #264b42; }
   .banner-estudio::after { content: '✦'; position: absolute; right: 23px; top: 6px; font-size: 26px; color: #397b7020; pointer-events: none; }
   .banner-estudio h3 { position: relative; z-index: 1; font: 700 clamp(14px, 2.5vw, 17px)/1.15 Georgia, 'Times New Roman', serif; margin: 0; max-width: 96%; }

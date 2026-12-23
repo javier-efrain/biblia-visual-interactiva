@@ -28,6 +28,7 @@ export function validarLote(lote) {
     if (flags.some(k => p[k] !== undefined && typeof p[k] !== 'boolean') ||
         flags.filter(k => p[k] === true).length > 1) fail('Modalidades incompatibles');
     const visual = p.soloVisual === true, update = p.actualizarTexto === true;
+    if(p.bannerConTitulo!==undefined&&(p.bannerConTitulo!==true||!visual||!Array.isArray(p.imagenes)||!p.imagenes.some(i=>i?.role==='banner')))fail('Título incrustado requiere banner visual');
     const mode = visual ? 'visual' : update ? 'actualizacion' : 'alta';
     const previous = ids.get(p.id);
     if (previous && (previous.length !== 1 || previous[0] === 'visual' || !visual)) fail('Entrega duplicada o desordenada: '+p.id);
@@ -132,7 +133,9 @@ export function prepararLote({lote,base,destino,transferencia,repo=process.cwd()
       if(transferDir)fs.rmSync(file(transferDir),{recursive:true});
       if(update){
         for(const [f,m] of edits)if(!same(afterJson(f),m))fail('Manifiesto ajeno modificado');
-      } else if(!visual){
+      } else if(visual){
+        if(p.bannerConTitulo===true){const d=afterJson(desc);if(d.bannerConTitulo!==true||d.bannerImage!=='images/estudios/'+id+'/banner.webp')fail('Banner con título no configurado');}
+      } else {
         const m=afterJson(dir+'formato23.json');
         if(m.recursos.length!==p.textos.length)fail('Alcance editorial distinto');
         for(const t of p.textos){
