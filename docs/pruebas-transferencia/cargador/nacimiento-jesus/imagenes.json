@@ -1,0 +1,35 @@
+{
+  "id": "nacimiento-jesus",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/nacimiento-jesus/banner.webp",
+      "original": "banner.webp",
+      "bytes": 368286,
+      "sha256": "5513fa89939e0fa9a0935eeb513d37fdc70150e90a12f2d46d5b861259f6a786"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/nacimiento-jesus/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 653018,
+      "sha256": "2fe204c6da58fb25223ef18f23299325cb7bf47fbc57497bf6e19da072c3d3bd"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/nacimiento-jesus/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 905042,
+      "sha256": "027142eb686ce86187886ec935d7217c5caa93797f5136924882bce1fcb9e900"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/nacimiento-jesus/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 683936,
+      "sha256": "1221130147690a1b606488214499433a1ca8f28e02f64c5a4a804dc1d5175dd4"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/nacimiento-jesus/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 592598,
+      "sha256": "e1d176957a0ded76c27002d494cec3451e57145d58c3db11e604cfc0ffd49d01"
+    }
+  ]
+}
