@@ -54,3 +54,19 @@ Revisiones recuperadas de Drive:
 
 - RVE 04 «Un Rey sin palacio» aprobado expresamente por Javier el 23/12/2026. PNG maestro conservado sin cambios (1024×1536, 2727100 bytes, SHA-256 `61c1da8236d7466b3bfc0f1195eec6a3494e6df96856822bf57ff956686ea897` cotejado); [Un rey sin palacio.png](https://chatgpt.com/library?file_id=libfile_3b406e1e90a88191aebe25245f43e076&account_id=personal). Moneda e inscripción identificadas como ilustraciones; prueba móvil pendiente. Los cuatro RVE quedan aprobados y conservados, aún no integrados.
 - Banner: propuesta pendiente de aprobación. Siguiendo el banner ilustrado B de Mateo 1:18–24: solo objetos, primer plano de comedero de piedra caliza con lienzos de lino crudo, luz ámbar cálida, degradado oscuro azul petróleo hacia marrón/ámbar. Sin personas, animales, astros ni texto incrustado. Formato panorámico 3:1 (referencia 2172×724 del banner anterior), espacio izquierdo oscuro (~60%) para título HTML, motivo en tercio derecho y centro vertical. Prueba de recorte móvil/escritorio antes de entregar; altura mínima de banner con imagen 38 px. Simulaciones estáticas anteriores 286×59 y 720×42, no mediciones reales. No generado aún ni modificado CSS/main. Pendiente preparar WebP 95 y ZIP al aprobar.
+
+### Cierre de producción visual y preparación de entrega — 23/12/2026
+
+- Banner C «Nacimiento de Jesús en Belén» aprobado por Javier condicionado a medidas/proporción, verificadas: PNG maestro 2172×724 px (3:1), 2394675 bytes, SHA-256 `35ed70c72796212ccad9a81de45a7183ac23282920fee95a56cd2cf83c173ee2`. [Original aprobado](https://chatgpt.com/library?file_id=libfile_0f99374627c08191bc68b1770a7bfc23&account_id=personal). Sustituye la propuesta anterior de título HTML por un título incrustado, bicolor, de mayor tamaño y alineado a la izquierda (aprox. mitad de imagen); pesebre y lino a la derecha; sin versículos para reutilizarlo en relatos paralelos. Pruebas estáticas de visualización: la proporción del original es conforme, pero el recorte compacto de escritorio de 720×42 simulado no permite ver el título completo; la simulación 720×116 sí lo permite. En la futura integración, adaptar de manera optativa y localizada el visor para banners con título incrustado, sin duplicarlo en HTML y sin recortar texto, preservando accesibilidad y los demás banners. Validación responsive en BVI real pendiente.
+- Maestros PNG de los cuatro RVE y banner conservados sin cambios. RVE 03 exclusivamente versión B aprobada. Conversión WebP calidad 95, sin modificar dimensiones. ZIP plano con los cinco roles; integridad CRC, formato y dimensiones comprobados. Sin miniaturas nuevas ni variantes descartadas.
+- Paquete: [nacimiento-jesus-belen-rve-banner-webp95.zip](https://chatgpt.com/library?file_id=libfile_976af57b7d988191ba825328356b640d&account_id=personal), 3203392 bytes, SHA-256 `479e40c81ec84d79c39f4edce776e2f337004e255e0131253229493d4fcf586a`.
+
+| Rol | Bytes WebP | SHA-256 |
+|---|---:|---|
+| banner.webp | 368286 | `5513fa89939e0fa9a0935eeb513d37fdc70150e90a12f2d46d5b861259f6a786` |
+| rve-01.webp | 653018 | `2fe204c6da58fb25223ef18f23299325cb7bf47fbc57497bf6e19da072c3d3bd` |
+| rve-02.webp | 905042 | `027142eb686ce86187886ec935d7217c5caa93797f5136924882bce1fcb9e900` |
+| rve-03.webp | 683936 | `1221130147690a1b606488214499433a1ca8f28e02f64c5a4a804dc1d5175dd4` |
+| rve-04.webp | 592598 | `e1d176957a0ded76c27002d494cec3451e57145d58c3db11e604cfc0ffd49d01` |
+
+- Pendiente carga por Javier mediante entrega parcial (lote propuesto `nacimiento-jesus-belen`), verificación de recepción y autorización de integración en laboratorio. No se modifica el descriptor, los textos aprobados, el visor ni main.
