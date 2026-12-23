@@ -1,0 +1,70 @@
+{
+  "versionLote": 1,
+  "id": "nacimiento-jesus-belen-visuales-20261223",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "nacimiento-jesus-belen",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "lote": "nacimiento-jesus",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "banner",
+          "bytes": 368286,
+          "sha256": "5513fa89939e0fa9a0935eeb513d37fdc70150e90a12f2d46d5b861259f6a786"
+        },
+        {
+          "role": "rve-01",
+          "bytes": 653018,
+          "sha256": "2fe204c6da58fb25223ef18f23299325cb7bf47fbc57497bf6e19da072c3d3bd"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 905042,
+          "sha256": "027142eb686ce86187886ec935d7217c5caa93797f5136924882bce1fcb9e900"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 683936,
+          "sha256": "1221130147690a1b606488214499433a1ca8f28e02f64c5a4a804dc1d5175dd4"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 592598,
+          "sha256": "e1d176957a0ded76c27002d494cec3451e57145d58c3db11e604cfc0ffd49d01"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "El decreto que movió a una familia",
+          "description": "Contextualización histórica del censo de Augusto, cronología de Herodes y Quirinio, paralelo egipcio y posturas interpretativas. El relato de Lucas enmarca el cumplimiento de la promesa davídica.",
+          "reference": "Lucas 2:1–5; Mateo 2:1; Hechos 5:37"
+        },
+        {
+          "role": "rve-02",
+          "title": "De Nazaret a Belén: un viaje exigente",
+          "description": "Mapa experiencial de Lucas 2:4–7: relieve orientativo, corredores central y oriental ilustrativos, comparación de distancia y altitud, cuatro acercamientos geográficos y escenas de abastecimiento, camino, descanso y embarazo.",
+          "reference": "Lucas 2:4–7"
+        },
+        {
+          "role": "rve-03",
+          "title": "¿Dónde nació Jesús realmente?",
+          "description": "Secuencia del relato, reconstrucción hipotética de vivienda de Judea, distinción entre falta de lugar y rechazo, comparación filológica, tres interpretaciones del alojamiento y Biblia/tradición.",
+          "reference": "Lucas 2:6–7, 12, 16; 10:34; 22:11"
+        },
+        {
+          "role": "rve-04",
+          "title": "Un Rey sin palacio",
+          "description": "Contraste histórico-teológico entre Augusto y Jesús, reforma del calendario en la inscripción de Priene de 9 a. C., áureo de Augusto, anuncio lucano y secuencia de la promesa davídica al nacimiento.",
+          "reference": "Lucas 2:1–7, 10–12; Mateo 1:25; 2 Samuel 7:12–16; Miqueas 5:2; Lucas 1:32–33"
+        }
+      ]
+    }
+  ]
+}
