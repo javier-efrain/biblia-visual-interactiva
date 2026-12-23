@@ -20,6 +20,56 @@
       "id": "nacimiento-jesus-belen-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "nacimiento-jesus-belen-rve-01",
+      "title": "El decreto que movió a una familia",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-01.webp",
+        "alt": "El decreto que movió a una familia. Contextualización histórica del censo de Augusto, cronología de Herodes y Quirinio, paralelo egipcio y posturas interpretativas. El relato de Lucas enmarca el cumplimiento de la promesa davídica.",
+        "description": "Contextualización histórica del censo de Augusto, cronología de Herodes y Quirinio, paralelo egipcio y posturas interpretativas. El relato de Lucas enmarca el cumplimiento de la promesa davídica.",
+        "reference": "Lucas 2:1–5; Mateo 2:1; Hechos 5:37"
+      }
+    },
+    {
+      "id": "nacimiento-jesus-belen-rve-02",
+      "title": "De Nazaret a Belén: un viaje exigente",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-02.webp",
+        "alt": "De Nazaret a Belén: un viaje exigente. Mapa experiencial de Lucas 2:4–7: relieve orientativo, corredores central y oriental ilustrativos, comparación de distancia y altitud, cuatro acercamientos geográficos y escenas de abastecimiento, camino, descanso y embarazo.",
+        "description": "Mapa experiencial de Lucas 2:4–7: relieve orientativo, corredores central y oriental ilustrativos, comparación de distancia y altitud, cuatro acercamientos geográficos y escenas de abastecimiento, camino, descanso y embarazo.",
+        "reference": "Lucas 2:4–7"
+      }
+    },
+    {
+      "id": "nacimiento-jesus-belen-rve-03",
+      "title": "¿Dónde nació Jesús realmente?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-03.webp",
+        "alt": "¿Dónde nació Jesús realmente?. Secuencia del relato, reconstrucción hipotética de vivienda de Judea, distinción entre falta de lugar y rechazo, comparación filológica, tres interpretaciones del alojamiento y Biblia/tradición.",
+        "description": "Secuencia del relato, reconstrucción hipotética de vivienda de Judea, distinción entre falta de lugar y rechazo, comparación filológica, tres interpretaciones del alojamiento y Biblia/tradición.",
+        "reference": "Lucas 2:6–7, 12, 16; 10:34; 22:11"
+      }
+    },
+    {
+      "id": "nacimiento-jesus-belen-rve-04",
+      "title": "Un Rey sin palacio",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-04.webp",
+        "alt": "Un Rey sin palacio. Contraste histórico-teológico entre Augusto y Jesús, reforma del calendario en la inscripción de Priene de 9 a. C., áureo de Augusto, anuncio lucano y secuencia de la promesa davídica al nacimiento.",
+        "description": "Contraste histórico-teológico entre Augusto y Jesús, reforma del calendario en la inscripción de Priene de 9 a. C., áureo de Augusto, anuncio lucano y secuencia de la promesa davídica al nacimiento.",
+        "reference": "Lucas 2:1–7, 10–12; Mateo 1:25; 2 Samuel 7:12–16; Miqueas 5:2; Lucas 1:32–33"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/nacimiento-jesus-belen/banner.webp",
+  "bannerConTitulo": true
 }
