@@ -22,18 +22,6 @@
       "type": "exegesis"
     },
     {
-      "id": "nacimiento-jesus-belen-rve-01",
-      "title": "El decreto que movió a una familia",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-01.webp",
-      "visual": {
-        "src": "/biblia-visual-interactiva/images/estudios/nacimiento-jesus-belen/rve-01.webp",
-        "alt": "El decreto que movió a una familia. Contextualización histórica del censo de Augusto, cronología de Herodes y Quirinio, paralelo egipcio y posturas interpretativas. El relato de Lucas enmarca el cumplimiento de la promesa davídica.",
-        "description": "Contextualización histórica del censo de Augusto, cronología de Herodes y Quirinio, paralelo egipcio y posturas interpretativas. El relato de Lucas enmarca el cumplimiento de la promesa davídica.",
-        "reference": "Lucas 2:1–5; Mateo 2:1; Hechos 5:37"
-      }
-    },
-    {
       "id": "nacimiento-jesus-belen-rve-02",
       "title": "De Nazaret a Belén: un viaje exigente",
       "type": "rve",
