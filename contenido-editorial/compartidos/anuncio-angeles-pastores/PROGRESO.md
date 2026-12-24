@@ -153,3 +153,6 @@ Estado: investigación complementaria y propuesta RVE 02 preparadas. Pendiente a
 - [Lucas 1](https://bible.usccb.org/bible/luke/1), [Lucas 24](https://bible.usccb.org/bible/luke/24), [Hechos 4](https://bible.usccb.org/bible/acts/4). 
 
 Estado: investigación y propuesta RVE 04 preparadas; se solicita autorización para generar únicamente este recurso. Si se aprueba, el conjunto de cuatro RVE cubre los movimientos del estudio 12, pendiente banner separado. No se alteran textos, descriptores, imágenes aprobadas ni main.
+
+
+- RVE 04 generado por autorización expresa de Javier. Candidato «De pastores a testigos», PNG 1024×1536, 2775799 bytes, SHA-256 `68ee550299430b8f63048766b50ac18df59495d065438d918ecbbac054a6b38c`, copia `rve-staging/anuncio-angeles-pastores/candidatos/rve-04.png` cotejada byte por byte con original. Inspección visual completa: secuencia numerada 1–4 legible, roles y referencias correctos, comparación gnōrízō, reacciones de oyentes/María/pastores y término de ponderación, conexiones Lc 24/Hch 4, aclaración de representaciones artísticas. No se identificaron errores sustantivos; sin estrella prominente, magos o invento de ruta. Maestros 01–03 verificados intactos. Pendiente aprobación expresa y prueba de legibilidad en visor móvil; sin WebP, integración ni publicación. Tras aprobación, próximo paso propuesta de banner separado.
