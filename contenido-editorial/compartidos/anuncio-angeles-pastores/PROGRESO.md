@@ -86,3 +86,6 @@ Estado: propuesta e investigación RVE 01 preparadas, pendiente autorización de
 - Jacopo Bassano, [The Annunciation to the Shepherds, National Gallery of Art](https://www.nga.gov/artworks/267-annunciation-shepherds) (probablemente 1555–1560; ejemplo iconográfico, no fuente histórica para el hecho narrado).
 
 Estado: investigación complementaria y propuesta RVE 02 preparadas. Pendiente autorización de Javier para generar exclusivamente este RVE. Sin integración, conversión ni publicación.
+
+
+- RVE 02 generado por autorización expresa de Javier. Candidato «¿Qué vieron realmente los pastores?», PNG 1024×1536, 2745950 bytes, SHA-256 `a2b89bd9acb8b0a6014654e5197f525d9dddf1d4fdb2353de9dc2393999a0a51`, copia de trabajo `rve-staging/anuncio-angeles-pastores/candidatos/rve-02.png` comparada byte por byte con original. Imagen real inspeccionada: títulos, referencias bíblicas, cuatro módulos, significado de stratiá, comparación y nota sobre querubines/serafines legibles, sin errores sustantivos detectados. Escena interpretativa de figuras luminosas sin alas explícitas; rótulo final aclara que aspecto y cantidad no se especifican. No se verificó aún en el visor móvil BVI. Pendiente aprobación expresa; no convertido a WebP, integrado ni publicado; RVE 01 maestro conservado sin cambios.
