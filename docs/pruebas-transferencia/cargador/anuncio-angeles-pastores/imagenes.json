@@ -1,0 +1,35 @@
+{
+  "id": "anuncio-angeles-pastores",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/anuncio-angeles-pastores/banner.webp",
+      "original": "banner.webp",
+      "bytes": 365632,
+      "sha256": "a070d766add77a6763ac7c3c2f7551346990a78f16b4058f5fe9e197e485f207"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/anuncio-angeles-pastores/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 622068,
+      "sha256": "39ea3579124aa2f00a2185969d1a18bbdb5e201256d3eeb2ac322664c7660ade"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/anuncio-angeles-pastores/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 607088,
+      "sha256": "e8673cc4ec9dae81663eb9c0cd53a3950e0122c2e651585526000a88cf433e4e"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/anuncio-angeles-pastores/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 533402,
+      "sha256": "e3551489d19472a65bcc25fb8acded9de9d27f293d500c06d2e32b44646f2d22"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/anuncio-angeles-pastores/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 608568,
+      "sha256": "a61850b6521a7454d22765ec5e3844fb416a5c167803123e3134ff2fce0bc99c"
+    }
+  ]
+}
