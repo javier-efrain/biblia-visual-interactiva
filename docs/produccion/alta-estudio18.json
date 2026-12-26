@@ -1,0 +1,64 @@
+{
+  "id": "matanza-inocentes-belen",
+  "base": "67660ab4de0191482cad765475870f19b97b39d9",
+  "transferencia": "8440ded7f22a276113daa100242f5a1ada5b10c2",
+  "texto": {
+    "role": "ensenanza",
+    "markdown": "# **Enseñanza (v1.2) — Matanza de los niños inocentes en Belén**\n\n**Estudio en cronología BVI:** N° 18 · Etapa 1 (*Prólogo, nacimiento, infancia y vida oculta*)  \n**Pasaje base:** Mateo 2:16–18\n\n# **1\\. Verdad teológica central**\n\nLa soberanía de Dios no niega el horror real de la historia ni depende de la violencia de los tronos, sino que asume el duelo de su pueblo y abre un camino de redención que no queda atrapado en la última palabra de los opresores.\n\n**Ideas / enseñanzas centrales del relato:**\n\n* El poder humano que se siente amenazado responde a la llegada del Mesías con violencia desproporcionada para blindar su control.  \n* La protección divina preserva al Hijo prometido sin borrar el costo real del mal que golpea a los inocentes en la historia.  \n* Mateo incorpora el llanto de Jeremías 31:15 para honrar el duelo materno sin fabricar un consuelo rápido ni ocultar la herida.  \n* La respuesta definitiva de Dios frente a la injusticia de los imperios no se impone por decretos violentos, sino a través de una promesa redentora más honda.\n\n# **2\\. Devocional**\n\nTendemos a esperar que el comienzo de una historia de salvación venga acompañado de calma, consensos amables o alivio inmediato. Mateo 2:16–18 rompe esa expectativa de frente: en el umbral mismo del relato de Jesús, un rey humillado responde con un decreto homicida contra los niños de Belén, y el evangelista no maquilla la escena con un consuelo apresurado.\n\nHay días en que leer el Evangelio duele porque se parece demasiado a la realidad que nos rodea. Cuesta pronunciar palabras de esperanza cuando conocemos familias que atraviesan pérdidas injustas, duelos profundos o heridas que llevan años sin cerrarse. Sin embargo, este pasaje nos da permiso para no fingir una alegría forzada ante el sufrimiento. El llanto de Raquel no es un defecto de fe ni falta de confianza; es la señal de que el amor humano toma en serio la fractura del mundo. Y al mismo tiempo, el relato nos recuerda que la furia de Herodes es ruidosa pero breve: quien se acerca a Jesús no encuentra un Dios indiferente a las lágrimas, sino un Rey que entra en una historia herida para transformarla desde adentro.\n\n# **3\\. Preguntas de confrontación**\n\n* Cuando mi prestigio, mi control o mis planes se ven amenazados, ¿qué formas sutiles de dureza, ira o defensividad aparecen en mí?  \n* ¿Con qué facilidad intento «resolver» el dolor ajeno con frases rápidas para no permanecer en el duelo real de la otra persona?  \n* ¿Mido la fidelidad de Dios por la ausencia de crisis visibles en mi entorno, o por su presencia sostenida a lo largo de la historia?  \n* ¿Qué heridas de mi familia o comunidad me cuesta nombrar con honestidad delante de Dios?\n\n# **4\\. Aplicación**\n\n* **Acompañar sin apresurar el duelo:** Priorizá la escucha sobria y la presencia constante antes que ofrecer explicaciones cerradas a quien sufre.  \n* **Frenar la reactividad:** Ante conflictos donde te sientas cuestionado o expuesto, detené el impulso de imponer autoridad o herir con palabras.  \n* **Interceder con lucidez:** Incorporá en tu oración a madres, niños y comunidades expuestas a la violencia o al desplazamiento.\n\n# **5\\. Desafío**\n\nEsta semana, leé Mateo 2:16–18 junto con Jeremías 31:15–17, escribí una breve oración de intercesión por una situación real de injusticia o duelo que conozcas —sin minimizar el dolor— y realizá un gesto concreto de cuidado hacia alguien que hoy esté cargando una carga pesada.",
+    "sha256": "b50da8f9d0324663e30cff01e82960602a0d9877f25045021faa918103086e7e",
+    "bytes": 3524,
+    "driveId": "1KFuud4UMpSC6NyeZYsmEnm7cM9Ok-veZX0PjWFhtPKk",
+    "version": "1.2"
+  },
+  "visuales": {
+    "versionPaquete": 1,
+    "id": "matanza-inocentes-belen",
+    "lote": "matanza-ninos",
+    "aprobado": true,
+    "soloVisual": true,
+    "formatoImagen": "webp95",
+    "bannerConTitulo": true,
+    "imagenes": [
+      {
+        "role": "banner",
+        "bytes": 497160,
+        "sha256": "2c33b1477f251d2551459837dd5446aae63543b28470230b2a50b168c7347041"
+      },
+      {
+        "role": "rve-01",
+        "bytes": 743452,
+        "sha256": "cf90640135bb9b8e4a2b215652cf7804b36a01a0a270d7ea58bc8f136a742852"
+      },
+      {
+        "role": "rve-02",
+        "bytes": 767020,
+        "sha256": "b41d75b6e63d7b1d4d03cfc1405c764499a06207dbe0b64ee57097ad5e3622ae"
+      },
+      {
+        "role": "rve-03",
+        "bytes": 705432,
+        "sha256": "ab4be60d76249d97080452477c71e522a810cfb5908d2c93d7c09a182c85ff5a"
+      }
+    ],
+    "rve": [
+      {
+        "role": "rve-01",
+        "title": "Herodes el Grande: poder y tiranía",
+        "description": "Perfil histórico de Herodes, relación política con Roma y estimaciones demográficas no confirmadas.",
+        "reference": "Mateo 2:16–18"
+      },
+      {
+        "role": "rve-02",
+        "title": "Belén y la evidencia histórica",
+        "description": "Reconstrucción artística, demografía debatida y límites de la corroboración histórica.",
+        "reference": "Mateo 2:16–18"
+      },
+      {
+        "role": "rve-03",
+        "title": "Raquel llora por sus hijos",
+        "description": "Comparación intertextual del lamento de Jeremías y Mateo y de la esperanza de restauración.",
+        "reference": "Mateo 2:17–18; Jeremías 31:15–17"
+      }
+    ]
+  }
+}
