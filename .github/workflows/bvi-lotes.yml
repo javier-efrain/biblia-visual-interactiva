@@ -1,88 +1,71 @@
-name: BVI lotes seguros
+name: BVI verificar despliegue candidato
 on:
   push:
     branches: ['infra/lotes-bvi-oficial-20261226']
-    paths:
-      - 'docs/produccion/lotes/*.json'
-      - 'scripts/preparar-lote.mjs'
-      - 'scripts/lotes.test.mjs'
-      - 'scripts/ensayar-lote.mjs'
-      - '.github/workflows/bvi-lotes.yml'
+    paths: ['.github/workflows/bvi-lotes.yml']
 permissions:
-  contents: write
-  actions: write
-concurrency:
-  group: github-pages
-  cancel-in-progress: false
+  contents: read
 jobs:
-  lote:
-    if: github.ref == 'refs/heads/infra/lotes-bvi-oficial-20261226'
+  verificar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 'e22c4a8b11cadc4dbdbd6fb64be57d093c89d7e3'
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Identificar solicitud única
-        id: solicitud
+      - name: Verificar candidato y sellos antes y después del optimizador
         shell: bash
-        env:
-          BEFORE: ${{ github.event.before }}
         run: |
           set -euo pipefail
-          if [[ "$BEFORE" = 0000000000000000000000000000000000000000 ]]; then BEFORE=$(git rev-parse HEAD^); fi
-          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- docs/produccion/lotes/)
-          if [[ ${#requests[@]} = 0 ]]; then
-            echo "Sin nueva solicitud: solo cambios de infraestructura"
-            exit 0
-          fi
-          test "${#requests[@]}" = 1
-          [[ "${requests[0]}" =~ ^docs/produccion/lotes/[a-z0-9-]+\.json$ ]]
-          echo "manifest=${requests[0]}" >> "$GITHUB_OUTPUT"
-      - if: steps.solicitud.outputs.manifest != ''
-        run: sudo apt-get update && sudo apt-get install -y webp
-      - name: Construir un solo candidato sobre destino vigente
-        if: steps.solicitud.outputs.manifest != ''
-        id: candidato
-        shell: bash
-        env:
-          MANIFEST: ${{ steps.solicitud.outputs.manifest }}
+          test "$(git rev-parse HEAD)" = "e22c4a8b11cadc4dbdbd6fb64be57d093c89d7e3"
+          sudo apt-get update
+          sudo apt-get install -y webp
+          cat > "$RUNNER_TEMP/visuales-aprobados.sha256" <<'EOF'
+          a070d766add77a6763ac7c3c2f7551346990a78f16b4058f5fe9e197e485f207  static/images/estudios/anuncio-angeles-pastores/banner.webp
+          39ea3579124aa2f00a2185969d1a18bbdb5e201256d3eeb2ac322664c7660ade  static/images/estudios/anuncio-angeles-pastores/rve-01.webp
+          e8673cc4ec9dae81663eb9c0cd53a3950e0122c2e651585526000a88cf433e4e  static/images/estudios/anuncio-angeles-pastores/rve-02.webp
+          e3551489d19472a65bcc25fb8acded9de9d27f293d500c06d2e32b44646f2d22  static/images/estudios/anuncio-angeles-pastores/rve-03.webp
+          a61850b6521a7454d22765ec5e3844fb416a5c167803123e3134ff2fce0bc99c  static/images/estudios/anuncio-angeles-pastores/rve-04.webp
+          0fae5e09c52868f90fc6564d778e2e5d25e264f2dc4a0e0abe58a6dfe724ac12  static/images/estudios/circuncision-presentacion-simeon-ana/banner.webp
+          f2b32b1fcc49e32b5cc3c82fb006e02430dc23f979820b49675b94c204d20bd5  static/images/estudios/circuncision-presentacion-simeon-ana/rve-01.webp
+          39cd1c14b25c5f74e2a064437755970d52c6d334de09f30b019813dc64a75955  static/images/estudios/circuncision-presentacion-simeon-ana/rve-03.webp
+          e4ea431ee372fa28bf83fd8c302ac895353e50b5494576b526d5c7338879fcd7  static/images/estudios/visita-magos-oriente/rve-01.webp
+          203e410ddd94b6f230a349978b44c759af2c9d99d83c97888679ac505061b8bb  static/images/estudios/visita-magos-oriente/rve-02.webp
+          dde62484833e49fb316a804b0d8debca328f0243173f9be022681470d5d842fe  static/images/estudios/visita-magos-oriente/rve-03.webp
+          305620c0f99f0d2eae51e7e949a35a18e19bdb3b9f5eab92ac2686e24e032a60  static/images/estudios/visita-magos-oriente/rve-04.webp
+          d42cbf958cb4d95d2bf0d13728cd2763220dd0da3414760bd7c132a65ab342a8  static/images/estudios/visita-magos-oriente/banner.webp
+          4c96df541d24b247a0df773f16e3456ad027f516a514e8b26c8b2d58406e73c3  static/images/estudios/huida-a-egipto/rve-01.webp
+          f87961ab83796a3c979f27932cc2ba74e5709773b2b822e681706288ca408195  static/images/estudios/huida-a-egipto/rve-02.webp
+          ca775c75d3ac5ab2eeea240cd4a8884ddaf800a71827e971c386eed503e7f60d  static/images/estudios/huida-a-egipto/rve-03.webp
+          22e2586668de0f1d255ba519a71a33d31b038c7970f485ed093cb49f3d8b89cd  static/images/estudios/huida-a-egipto/banner.webp
+          EOF
+          sha256sum -c "$RUNNER_TEMP/visuales-aprobados.sha256"
+          bash scripts/optimizar-imagenes.sh
+          sha256sum -c "$RUNNER_TEMP/visuales-aprobados.sha256"
+      - name: Incorporar imágenes aprobadas de introducciones
         run: |
           set -euo pipefail
-          git fetch origin develop main infra/produccion-bvi infra/lotes-bvi-oficial-20261226
-          test "$(git rev-parse origin/infra/lotes-bvi-oficial-20261226)" = "$(git rev-parse HEAD)"
-          read -r id destino < <(node --input-type=module -e '
-            import fs from "node:fs";
-            import {validarLote} from "./scripts/preparar-lote.mjs";
-            const p=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));validarLote(p);
-            console.log(p.id,p.destino);
-          ' "$MANIFEST")
-          test "$destino" = main
-          base=$(git rev-parse "origin/$destino")
-          transfer=$(git rev-parse origin/infra/produccion-bvi)
-          work="$RUNNER_TEMP/bvi-candidato-$GITHUB_RUN_ID"
-          node scripts/preparar-lote.mjs "$MANIFEST" "$base" "$work" "$transfer"
-          (
-            cd "$work"
-            npm ci
-            npm run check
-            npm test
-            npm run build
-            test -z "$(git status --porcelain --untracked-files=all)"
-          )
-          git fetch origin "$destino"
-          test "$(git rev-parse "origin/$destino")" = "$base"
-          if [[ "$destino" = develop ]]; then
-            git -C "$work" push origin HEAD:refs/heads/develop
-            echo "promovido=true" >> "$GITHUB_OUTPUT"
-          else
-            git -C "$work" push origin "HEAD:refs/heads/candidato-bvi/lote-$id-$GITHUB_RUN_ID"
-            echo "Candidato oficial: cotejar alcance y SHA antes de avanzar main; este workflow nunca escribe main."
-          fi
-      - name: Solicitar un único despliegue de laboratorio tras promoción exitosa
-        if: steps.candidato.outputs.promovido == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy.yml --ref develop
+          git fetch origin 9df17ab5304301e2f5eac9b4b3f2caccb8507606
+          mkdir -p static/imagenes/introducciones/mateo
+          for n in 01 02 03 04 05; do
+            git show "9df17ab5304301e2f5eac9b4b3f2caccb8507606:docs/pruebas-transferencia/cargador/mate-intro/rve-$n.webp" > "static/imagenes/introducciones/mateo/rve-$n.webp"
+            webpinfo "static/imagenes/introducciones/mateo/rve-$n.webp"
+          done
+          cd static/imagenes/introducciones/mateo
+          sha256sum -c <<'EOF'
+          6611c70569da8f2ca36c16af5f00b35b7e13116012f5353273abe83b0ad36b53  rve-01.webp
+          83acf99fbcb9997091ad3524127f5e5db7fda36881d89cb7334ef34fa0dc3c91  rve-02.webp
+          5dd685944f59fc0102b05e9c8005db92cda4560f5c63435dab9d6623d0ffefaa  rve-03.webp
+          25e6df575fff51aa85334afc9aa2d337689df5e6f3861ccff5a12d03d0c89771  rve-04.webp
+          73a0723b0f91bc0a371f949d775309fd6be41946512bb6f10b4bc6269415ffa6  rve-05.webp
+          EOF
+      - name: Verificar compilación oficial
+        run: |
+          npm ci
+          npm run check
+          npm test
+          npm run build
+          test -f build/404.html
