@@ -1,0 +1,114 @@
+name: BVI alta aislada de Enseñanza y visuales - estudio 18
+on:
+  push:
+    branches: ['infra/alta-ensenanza-estudio-18']
+    paths: ['.github/workflows/bvi-alta-estudio18.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  integrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y webp
+      - name: Alta de un rol ausente y recepción visual sellada
+        shell: bash
+        run: |
+          set -euo pipefail
+          payload="$GITHUB_WORKSPACE/docs/produccion/alta-estudio18.json"
+          base=67660ab4de0191482cad765475870f19b97b39d9
+          transfer=8440ded7f22a276113daa100242f5a1ada5b10c2
+          git fetch origin develop infra/produccion-bvi
+          test "$(git rev-parse origin/develop)" = "$base"
+          git cat-file -e "$transfer^{commit}"
+          work="$RUNNER_TEMP/bvi-estudio18"
+          git worktree add --detach "$work" "$base"
+          cd "$work"
+          export PAYLOAD="$payload" BASE="$base" TRANSFER="$transfer"
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {createHash} from 'node:crypto';
+          import {execFileSync as exec} from 'node:child_process';
+          const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
+          const write=(f,x)=>fs.writeFileSync(f,JSON.stringify(x,null,2)+'\n');
+          const hash=x=>createHash('sha256').update(x).digest('hex');
+          const git=(...x)=>exec('git',x,{maxBuffer:64*1024*1024});
+          const p=read(process.env.PAYLOAD), id=p.id;
+          assert.equal(id,'matanza-inocentes-belen');
+          assert.equal(p.base,process.env.BASE); assert.equal(p.transferencia,process.env.TRANSFER);
+          const dir='contenido-editorial/compartidos/'+id+'/', desc='src/lib/data/estudios-compartidos/'+id+'.json';
+          const index='src/lib/data/editorial-generado/revisiones.json', oldIndex=read(index);
+          const d=read(desc), m=read(dir+'formato23.json');
+          assert.equal(d.id,id); assert.equal(m.versionEditorial,'3.0');
+          assert.deepEqual(m.recursos.map(x=>x.id),[id+'-contexto',id+'-exegesis']);
+          assert.equal(d.ensenanza,undefined); assert.equal(d.bannerImage,undefined);
+          assert.equal(d.central.length,1); assert.equal(d.central[0].type,'exegesis');
+          for(const e of m.recursos) assert.equal(hash(fs.readFileSync(dir+e.archivo)),e.sha256);
+          const t=p.texto, key=id+'-ensenanza';
+          assert.equal(t.role,'ensenanza'); assert.equal(hash(t.markdown),t.sha256); assert.equal(Buffer.byteLength(t.markdown),t.bytes);
+          assert.equal(t.sha256,'b50da8f9d0324663e30cff01e82960602a0d9877f25045021faa918103086e7e');
+          assert.equal(oldIndex[key],undefined);
+          fs.writeFileSync(dir+'ensenanza.md',t.markdown,{flag:'wx'});
+          m.recursos.push({id:key,archivo:'ensenanza.md',navegacion:false,tablas:'tabla',estado:'aprobado',sha256:t.sha256});
+          write(dir+'formato23.json',m);
+          d.ensenanza=[{id:key,title:'Enseñanza',type:'ensenanza'}];
+          write(desc,d);
+          exec(process.execPath,['scripts/editorial.mjs'],{stdio:'inherit'});
+          const newIndex=read(index);
+          assert.deepEqual(newIndex[key],{markdown:t.markdown,navegacion:false,tablas:'tabla'});
+          delete newIndex[key]; assert.deepEqual(newIndex,oldIndex);
+          const v=p.visuales, src='docs/pruebas-transferencia/cargador/'+v.lote+'/';
+          assert.equal(v.lote,'matanza-ninos');
+          assert.deepEqual(v.imagenes.map(i=>i.role),['banner','rve-01','rve-02','rve-03']);
+          assert.ok(!fs.existsSync(src)); fs.mkdirSync(src,{recursive:true});
+          for(const n of ['imagenes.json',...v.imagenes.map(i=>i.role+'.webp')]){
+            fs.writeFileSync(src+n,git('show',p.transferencia+':'+src+n),{flag:'wx'});
+          }
+          const packet=process.env.RUNNER_TEMP+'/bvi-estudio18-visuales.json';
+          write(packet,v);
+          exec(process.execPath,['scripts/integrar-visuales.mjs',packet,'--aplicar'],{stdio:'inherit'});
+          fs.rmSync(src,{recursive:true});
+          const final=read(desc);
+          assert.deepEqual(final.ensenanza,d.ensenanza);
+          assert.deepEqual(final.contexto,d.contexto);
+          assert.deepEqual(final.central[0],d.central[0]);
+          assert.equal(final.bannerConTitulo,true);
+          assert.equal(final.central.length,4);
+          for(const e of m.recursos) assert.equal(hash(fs.readFileSync(dir+e.archivo)),e.sha256);
+          for(const i of v.imagenes){
+            const a=fs.readFileSync('static/images/estudios/'+id+'/'+i.role+'.webp');
+            assert.equal(a.length,i.bytes); assert.equal(hash(a),i.sha256);
+            console.log('SHA-256 correcto:',i.role,i.sha256);
+          }
+          console.log('Enseñanza sellada:',t.sha256,'; contexto y exégesis intactos');
+          git('add','-A');
+          const expected=[['A',dir+'ensenanza.md'],['M',dir+'formato23.json'],['M',desc],['M',index],...v.imagenes.map(i=>['A','static/images/estudios/'+id+'/'+i.role+'.webp'])].map(x=>x.join('\t')).sort();
+          const actual=git('diff','--cached','--name-status','--no-renames').toString().trim().split('\n').sort();
+          assert.deepEqual(actual,expected);
+          console.log('Alcance exacto:',actual.join('; '));
+          NODE
+          git -c user.name="bvi-bot" -c user.email="bvi-bot@users.noreply.github.com" commit -m "BVI: incorporar Enseñanza v1.2 y visuales aprobados de Mateo 2:16–18"
+          npm ci
+          npm run check
+          npm test
+          npm run build
+          test -z "$(git status --porcelain --untracked-files=all)"
+          test "$(git rev-parse HEAD^)" = "$base"
+          git fetch origin develop
+          test "$(git rev-parse origin/develop)" = "$base"
+          git push origin HEAD:refs/heads/develop
+          echo "CANDIDATO_PROMOVIDO $(git rev-parse HEAD)"
+      - name: Solicitar despliegue exclusivo de la nueva revisión del laboratorio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref develop
