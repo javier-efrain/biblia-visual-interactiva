@@ -1,0 +1,35 @@
+{
+  "id": "magos-oriente",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/magos-oriente/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 759874,
+      "sha256": "e4ea431ee372fa28bf83fd8c302ac895353e50b5494576b526d5c7338879fcd7"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/magos-oriente/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 545282,
+      "sha256": "203e410ddd94b6f230a349978b44c759af2c9d99d83c97888679ac505061b8bb"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/magos-oriente/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 500260,
+      "sha256": "dde62484833e49fb316a804b0d8debca328f0243173f9be022681470d5d842fe"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/magos-oriente/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 564606,
+      "sha256": "305620c0f99f0d2eae51e7e949a35a18e19bdb3b9f5eab92ac2686e24e032a60"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/magos-oriente/banner.webp",
+      "original": "banner.webp",
+      "bytes": 516952,
+      "sha256": "d42cbf958cb4d95d2bf0d13728cd2763220dd0da3414760bd7c132a65ab342a8"
+    }
+  ]
+}
