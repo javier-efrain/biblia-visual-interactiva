@@ -1,0 +1,23 @@
+{
+  "id": "circuncision-jesus-2",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/circuncision-jesus-2/banner.webp",
+      "original": "banner.webp",
+      "bytes": 408018,
+      "sha256": "0fae5e09c52868f90fc6564d778e2e5d25e264f2dc4a0e0abe58a6dfe724ac12"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/circuncision-jesus-2/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 583132,
+      "sha256": "f2b32b1fcc49e32b5cc3c82fb006e02430dc23f979820b49675b94c204d20bd5"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/circuncision-jesus-2/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 517938,
+      "sha256": "39cd1c14b25c5f74e2a064437755970d52c6d334de09f30b019813dc64a75955"
+    }
+  ]
+}
