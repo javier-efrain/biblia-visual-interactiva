@@ -1,0 +1,29 @@
+{
+  "id": "matanza-ninos",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/matanza-ninos/banner.webp",
+      "original": "banner.webp",
+      "bytes": 497160,
+      "sha256": "2c33b1477f251d2551459837dd5446aae63543b28470230b2a50b168c7347041"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/matanza-ninos/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 743452,
+      "sha256": "cf90640135bb9b8e4a2b215652cf7804b36a01a0a270d7ea58bc8f136a742852"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/matanza-ninos/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 767020,
+      "sha256": "b41d75b6e63d7b1d4d03cfc1405c764499a06207dbe0b64ee57097ad5e3622ae"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/matanza-ninos/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 705432,
+      "sha256": "ab4be60d76249d97080452477c71e522a810cfb5908d2c93d7c09a182c85ff5a"
+    }
+  ]
+}
