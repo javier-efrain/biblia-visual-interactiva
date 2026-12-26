@@ -1,5 +1,5 @@
 /** Registro de capítulos: importar JSON nuevos sin editar el lector ni este archivo. */
-export type Division = { id: string; startVerse: number; endVerse: number; title: string; bannerImage?: string; estudioId?: string; afterVerse?: number };
+export type Division = { id: string; startVerse: number; endVerse: number; title: string; bannerImage?: string; bannerConTitulo?: boolean; estudioId?: string; afterVerse?: number };
 export type SeccionRecurso = { id: string; label: string; reference?: string; paragraphs: string[]; editorialId?: string };
 export type RecursoVisual = { src: string; alt: string; description?: string; reference?: string; infoHtml?: string; labelMode?: boolean; hotspots?: { x: number; y: number; title: string; description: string; reference?: string }[] };
 export type TarjetaRecurso = { id: string; title: string; type: string; image?: string; visual?: RecursoVisual; paragraphs?: string[]; editorialId?: string; sections?: SeccionRecurso[] };
@@ -14,7 +14,7 @@ type DevocionalesJSON = { book: string; chapter: number; blocks: BloqueDevociona
 const divisiones = import.meta.glob<DivisionesJSON>('../divisiones/*.json', { eager: true, import: 'default' });
 const estudios = import.meta.glob<RecursosJSON>('../recursos/*.json', { eager: true, import: 'default' });
 const devocionales = import.meta.glob<DevocionalesJSON>('../recursos/devocionales-*.json', { eager: true, import: 'default' });
-export type EstudioCompartido = { id: string; title: string; bannerImage?: string; contexto?: TarjetaRecurso[]; central?: TarjetaRecurso[]; ensenanza?: TarjetaRecurso[]; devocional?: TarjetaRecurso[] };
+export type EstudioCompartido = { id: string; title: string; bannerImage?: string; bannerConTitulo?: boolean; contexto?: TarjetaRecurso[]; central?: TarjetaRecurso[]; ensenanza?: TarjetaRecurso[]; devocional?: TarjetaRecurso[] };
 const compartidos = import.meta.glob<EstudioCompartido>('../estudios-compartidos/*.json', { eager: true, import: 'default' });
 const registro = new Map<string, CapituloBVI>();
 const clave = (book: string, chapter: number) => `${book}:${chapter}`;
@@ -53,7 +53,10 @@ export function integrarCompartidos(capitulos: Iterable<CapituloBVI>, fuentes: I
       const afterVerse = division.afterVerse ?? division.startVerse;
       if (!Number.isInteger(afterVerse) || afterVerse < division.startVerse || afterVerse > division.endVerse) throw new Error('Posición inválida: ' + division.id);
       if (capitulo.blocks.some(b => b.divisionId === division.id) || capitulo.devotionals.some(b => b.divisionId === division.id)) throw new Error('Recursos duplicados: ' + division.id);
-      division.bannerImage ??= estudio.bannerImage;
+      if (!division.bannerImage) {
+        division.bannerImage = estudio.bannerImage;
+        if (estudio.bannerImage && estudio.bannerConTitulo === true) division.bannerConTitulo = true;
+      }
       if (estudio.contexto?.length || estudio.central?.length || estudio.ensenanza?.length) capitulo.blocks.push({ divisionId: division.id, afterVerse, contexto: estudio.contexto, central: estudio.central, ensenanza: estudio.ensenanza });
       if (estudio.devocional?.length) capitulo.devotionals.push({ divisionId: division.id, devocional: estudio.devocional });
     }

@@ -32,6 +32,29 @@ describe('Estudios compartidos', () => {
     expect([b.contexto?.[0].type,b.central?.[0].type,b.ensenanza?.[0].type]).toEqual(['contexto','exegesis','ensenanza']);
     expect(c.devotionals.some(x=>x.divisionId===d.id)).toBe(false);
   });
+  it('propaga solo banners explícitamente aprobados con título incrustado, también en paralelos', () => {
+    const mk = (book: string, override = false): CapituloBVI => ({
+      book, chapter: 1, sections: [
+        {id:'x',startVerse:1,endVerse:1,title:'x',estudioId:'con-titulo',...(override?{bannerImage:'local.webp'}:{})},
+        {id:'y',startVerse:2,endVerse:2,title:'y',estudioId:'normal'},
+        {id:'z',startVerse:3,endVerse:3,title:'z',estudioId:'sin-imagen'}
+      ],blocks:[],devotionals:[]
+    });
+    const cs=[mk('LUK'),mk('MAT'),mk('MRK',true)];
+    integrarCompartidos(cs,[
+      {id:'con-titulo',title:'x',bannerImage:'arte.webp',bannerConTitulo:true},
+      {id:'normal',title:'y',bannerImage:'normal.webp'},
+      {id:'sin-imagen',title:'z'}
+    ]);
+    for (const c of cs.slice(0,2)) {
+      expect(c.sections[0].bannerImage).toBe('arte.webp');
+      expect(c.sections[0].bannerConTitulo).toBe(true);
+      expect(c.sections[1].bannerConTitulo).toBeUndefined();
+      expect(c.sections[2].bannerConTitulo).toBeUndefined();
+    }
+    expect(cs[2].sections[0].bannerImage).toBe('local.webp');
+    expect(cs[2].sections[0].bannerConTitulo).toBeUndefined();
+  });
   it('rechaza referencias inexistentes y duplicados', () => {
     const c: CapituloBVI={book:'MAT',chapter:4,sections:[{id:'x',title:'x',startVerse:1,endVerse:2,estudioId:'x'}],blocks:[],devotionals:[]};
     expect(()=>integrarCompartidos([c],[])).toThrow('Estudio inexistente');

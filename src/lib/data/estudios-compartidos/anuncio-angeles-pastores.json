@@ -20,6 +20,56 @@
       "id": "anuncio-angeles-pastores-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "anuncio-angeles-pastores-rve-01",
+      "title": "Una noche en los campos de Belén",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-01.webp",
+        "alt": "Una noche en los campos de Belén. Reconstrucción histórica ilustrativa de la vigilia pastoril, equipo, economía rural y cautelas sobre la condición social y los rebaños del Templo; vínculo davídico.",
+        "description": "Reconstrucción histórica ilustrativa de la vigilia pastoril, equipo, economía rural y cautelas sobre la condición social y los rebaños del Templo; vínculo davídico.",
+        "reference": "Lucas 2:8–11; 1 Samuel 16:11–13"
+      }
+    },
+    {
+      "id": "anuncio-angeles-pastores-rve-02",
+      "title": "¿Qué vieron realmente los pastores?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-02.webp",
+        "alt": "¿Qué vieron realmente los pastores?. La gloria del Señor, el miedo y la alegría, el ejército celestial y la señal del pesebre; contraste entre el texto de Lucas y detalles que no especifica.",
+        "description": "La gloria del Señor, el miedo y la alegría, el ejército celestial y la señal del pesebre; contraste entre el texto de Lucas y detalles que no especifica.",
+        "reference": "Lucas 2:9–15; Éxodo 25:20; Isaías 6:2"
+      }
+    },
+    {
+      "id": "anuncio-angeles-pastores-rve-03",
+      "title": "Gloria a Dios y paz en la tierra",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-03.webp",
+        "alt": "Gloria a Dios y paz en la tierra. Contraste histórico Augusto–Jesús, inscripción de Priene, los títulos Salvador, Cristo y Señor, variantes de Lucas 2:14 y significado de la paz divina.",
+        "description": "Contraste histórico Augusto–Jesús, inscripción de Priene, los títulos Salvador, Cristo y Señor, variantes de Lucas 2:14 y significado de la paz divina.",
+        "reference": "Lucas 2:10–14; 1:77–79; 12:51; 19:38; Hechos 2:36"
+      }
+    },
+    {
+      "id": "anuncio-angeles-pastores-rve-04",
+      "title": "De pastores a testigos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/anuncio-angeles-pastores/rve-04.webp",
+        "alt": "De pastores a testigos. Secuencia del anuncio al testimonio, reacción de los oyentes, reflexión de María y alabanza de los pastores; conexiones con Lucas–Hechos.",
+        "description": "Secuencia del anuncio al testimonio, reacción de los oyentes, reflexión de María y alabanza de los pastores; conexiones con Lucas–Hechos.",
+        "reference": "Lucas 2:15–20, 51; 24:48, 52–53; Hechos 4:20"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/anuncio-angeles-pastores/banner.webp",
+  "bannerConTitulo": true
 }

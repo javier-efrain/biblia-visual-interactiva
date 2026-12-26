@@ -13,6 +13,56 @@
       "id": "visita-magos-oriente-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "visita-magos-oriente-rve-01",
+      "title": "¿Quiénes eran los magos de Oriente?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-01.webp",
+        "alt": "¿Quiénes eran los magos de Oriente?. Identidad de los magos, procedencias plausibles, cielo como señal y distinción entre relato bíblico y tradición.",
+        "description": "Identidad de los magos, procedencias plausibles, cielo como señal y distinción entre relato bíblico y tradición.",
+        "reference": "Mateo 2:1–12"
+      }
+    },
+    {
+      "id": "visita-magos-oriente-rve-02",
+      "title": "Tres respuestas ante el nacimiento de Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-02.webp",
+        "alt": "Tres respuestas ante el nacimiento de Jesús. Comparación de la búsqueda y adoración de los magos, la resistencia de Herodes y el conocimiento profético de los líderes religiosos.",
+        "description": "Comparación de la búsqueda y adoración de los magos, la resistencia de Herodes y el conocimiento profético de los líderes religiosos.",
+        "reference": "Mateo 2:1–12"
+      }
+    },
+    {
+      "id": "visita-magos-oriente-rve-03",
+      "title": "Oro, incienso y mirra",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-03.webp",
+        "alt": "Oro, incienso y mirra. Naturaleza, procedencia, usos y valor histórico de los regalos; ecos bíblicos e interpretación cristiana antigua.",
+        "description": "Naturaleza, procedencia, usos y valor histórico de los regalos; ecos bíblicos e interpretación cristiana antigua.",
+        "reference": "Mateo 2:11"
+      }
+    },
+    {
+      "id": "visita-magos-oriente-rve-04",
+      "title": "El misterio de la estrella de Belén",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/visita-magos-oriente/rve-04.webp",
+        "alt": "El misterio de la estrella de Belén. Comparación de cuatro hipótesis astronómicas, límites de la evidencia, posible eco profético y sentido narrativo.",
+        "description": "Comparación de cuatro hipótesis astronómicas, límites de la evidencia, posible eco profético y sentido narrativo.",
+        "reference": "Mateo 2:1–12"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/visita-magos-oriente/banner.webp",
+  "bannerConTitulo": true
 }
