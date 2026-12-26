@@ -20,6 +20,31 @@
       "id": "circuncision-presentacion-simeon-ana-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "circuncision-presentacion-simeon-ana-rve-01",
+      "title": "Tres observancias, tres significados",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/circuncision-presentacion-simeon-ana/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/circuncision-presentacion-simeon-ana/rve-01.webp",
+        "alt": "Tres observancias, tres significados. Distingue la circuncisión y el nombre de Jesús, el rescate del primogénito y la purificación de María, y explica la presentación en Jerusalén.",
+        "description": "Distingue la circuncisión y el nombre de Jesús, el rescate del primogénito y la purificación de María, y explica la presentación en Jerusalén.",
+        "reference": "Lucas 2:21–24; Génesis 17:10–12; Éxodo 13:11–16; Números 18:15–16; Levítico 12:2–8"
+      }
+    },
+    {
+      "id": "circuncision-presentacion-simeon-ana-rve-03",
+      "title": "Simeón: una espera cumplida",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/circuncision-presentacion-simeon-ana/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/circuncision-presentacion-simeon-ana/rve-03.webp",
+        "alt": "Simeón: una espera cumplida. El Espíritu guía a Simeón al encuentro con Jesús; su cántico reconoce el cumplimiento de la promesa y la luz para las naciones.",
+        "description": "El Espíritu guía a Simeón al encuentro con Jesús; su cántico reconoce el cumplimiento de la promesa y la luz para las naciones.",
+        "reference": "Lucas 2:25–32; Isaías 40:1; 42:6; 49:6; 52:10"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/circuncision-presentacion-simeon-ana/banner.webp"
 }
