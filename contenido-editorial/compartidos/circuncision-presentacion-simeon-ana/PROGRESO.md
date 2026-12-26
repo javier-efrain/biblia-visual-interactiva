@@ -90,3 +90,19 @@ Estado: investigación y composición propuestas, pendientes autorización expl�
 - [University of Michigan, modelo del Templo](https://image-database.nes.lsa.umich.edu/items/show/297) y [Israel Museum, maqueta de Jerusalén hacia 66 d.C.](https://www.imj.org.il/ar/node/104), referentes de reconstrucción, no imagen contemporánea de Lucas.
 
 Estado: investigación complementaria y propuesta RVE 02 registradas, pendientes autorización expresa antes de generar imagen. No se modifica el RVE 01 aprobado, originales, manifiesto, visuales integrados ni main.
+
+## Entrega visual parcial aprobada e integrada — 25/12/2026 (Argentina)
+
+- Javier autorizó exclusivamente banner ilustrado, RVE 01 «Tres observancias, tres significados» y RVE 03 «Simeón: una espera cumplida». RVE 02, 04 y 05 no forman parte de esta entrega; se mantiene la numeración aprobada, sin relleno ni renumeración. Sin miniaturas adicionales. Se conserva la navegación Lucas 2:21–38.
+- ZIP WebP 95 definitivo: `circuncision-presentacion-simeon-ana-rve-banner-webp95.zip` (Library `libfile_0483dcde46b481919e7e1a137e49e1b0`); manifiesto de integridad `libfile_5c43f1ca28648191bf56d19c7325e4f9`. Lote `circuncision-jesus-2`, commit de transferencia `9965780a27630ad586c79012dec2599f928048a8` en infra/produccion-bvi. Manifiesto del lote cotejado con el manifiesto de entrega; SHA-256 recalculados sobre bytes de los tres blobs recuperados del commit y cotejados de nuevo byte por byte contra los WebP integrados.
+
+| Recurso | Bytes | SHA-256 |
+|---|---:|---|
+| `banner.webp` | 408018 | `0fae5e09c52868f90fc6564d778e2e5d25e264f2dc4a0e0abe58a6dfe724ac12` |
+| `rve-01.webp` | 583132 | `f2b32b1fcc49e32b5cc3c82fb006e02430dc23f979820b49675b94c204d20bd5` |
+| `rve-03.webp` | 517938 | `39cd1c14b25c5f74e2a064437755970d52c6d334de09f30b019813dc64a75955` |
+
+- La evidencia definitiva de esta integración es el ZIP/manifiesto aprobado y sus WebP. El registro anterior de PNG candidato 01B tiene otra huella que la consignada como original en el manifiesto definitivo de conversión; no se recalcularon huellas de PNG maestros en esta integración ni se alteró su conservación.
+- Solicitud `circuncision-presentacion-simeon-ana-visuales-20261225`, commit `21f0ae624d79a03f2b35d2e91354d2dcf72dc489`; recepción [51884437381](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51884437381) exitosa. Artefacto candidato-bvi `17886958467` de esa ejecución, no expirado; digest registrado por GitHub y cotejado con logs `sha256:ce8aff5209b4ec662c087b19503723b43bf9fac60986db278fe91dfd61ab0ea5` (no descarga ni recálculo del ZIP del artefacto).
+- Promoción selectiva [51884562379](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51884562379) exitosa; commit `187b1bee177d30be498949fd30c33f309c3ef84d`. Diff confirmado: solo descriptor compartido y tres imágenes nuevas en static/images/estudios/circuncision-presentacion-simeon-ana; formato23.json idéntico, originales, investigación y divisiones intactos. Check Svelte 0 errores/0 advertencias, 31 pruebas técnicas/editoriales + 5 Vitest aprobadas, compilación exitosa. Advertencia de tamaño de chunk Vite y deprecaciones de Node en Actions no bloqueantes.
+- Despliegue [51884636428](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51884636428) exitoso (build + deploy, SHA de integración comprobado). Prueba en navegador del laboratorio: Lucas 2, banner cargado 2172×724, RVE 01 1024×1536 y RVE 03 1536×1024 cargados; apertura de ambos visores constatada. Pendiente comprobación por Javier en su dispositivo móvil. Descriptor de main comprobado sin estos visuales. No se promovió main; pendiente autorización expresa para publicación oficial de los tres nuevos recursos.
