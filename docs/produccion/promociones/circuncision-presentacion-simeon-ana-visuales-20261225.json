@@ -1,0 +1,11 @@
+{
+  "id": "circuncision-presentacion-simeon-ana",
+  "solicitud": "circuncision-presentacion-simeon-ana-visuales-20261225",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 51884437381,
+  "artefacto": {
+    "id": 17886958467,
+    "digest": "sha256:ce8aff5209b4ec662c087b19503723b43bf9fac60986db278fe91dfd61ab0ea5"
+  }
+}
