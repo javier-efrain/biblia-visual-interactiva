@@ -1,0 +1,70 @@
+{
+  "versionLote": 1,
+  "id": "visita-magos-oriente-visual-20261226",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "visita-magos-oriente",
+      "lote": "magos-oriente",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 759874,
+          "sha256": "e4ea431ee372fa28bf83fd8c302ac895353e50b5494576b526d5c7338879fcd7"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 545282,
+          "sha256": "203e410ddd94b6f230a349978b44c759af2c9d99d83c97888679ac505061b8bb"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 500260,
+          "sha256": "dde62484833e49fb316a804b0d8debca328f0243173f9be022681470d5d842fe"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 564606,
+          "sha256": "305620c0f99f0d2eae51e7e949a35a18e19bdb3b9f5eab92ac2686e24e032a60"
+        },
+        {
+          "role": "banner",
+          "bytes": 516952,
+          "sha256": "d42cbf958cb4d95d2bf0d13728cd2763220dd0da3414760bd7c132a65ab342a8"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "¿Quiénes eran los magos de Oriente?",
+          "description": "Identidad de los magos, procedencias plausibles, cielo como señal y distinción entre relato bíblico y tradición.",
+          "reference": "Mateo 2:1–12"
+        },
+        {
+          "role": "rve-02",
+          "title": "Tres respuestas ante el nacimiento de Jesús",
+          "description": "Comparación de la búsqueda y adoración de los magos, la resistencia de Herodes y el conocimiento profético de los líderes religiosos.",
+          "reference": "Mateo 2:1–12"
+        },
+        {
+          "role": "rve-03",
+          "title": "Oro, incienso y mirra",
+          "description": "Naturaleza, procedencia, usos y valor histórico de los regalos; ecos bíblicos e interpretación cristiana antigua.",
+          "reference": "Mateo 2:11"
+        },
+        {
+          "role": "rve-04",
+          "title": "El misterio de la estrella de Belén",
+          "description": "Comparación de cuatro hipótesis astronómicas, límites de la evidencia, posible eco profético y sentido narrativo.",
+          "reference": "Mateo 2:1–12"
+        }
+      ]
+    }
+  ]
+}
