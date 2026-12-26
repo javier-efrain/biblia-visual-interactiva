@@ -1,0 +1,29 @@
+{
+  "id": "huida-egipto",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/huida-egipto/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 698206,
+      "sha256": "4c96df541d24b247a0df773f16e3456ad027f516a514e8b26c8b2d58406e73c3"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/huida-egipto/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 666404,
+      "sha256": "f87961ab83796a3c979f27932cc2ba74e5709773b2b822e681706288ca408195"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/huida-egipto/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 561952,
+      "sha256": "ca775c75d3ac5ab2eeea240cd4a8884ddaf800a71827e971c386eed503e7f60d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/huida-egipto/banner.webp",
+      "original": "banner.webp",
+      "bytes": 448450,
+      "sha256": "22e2586668de0f1d255ba519a71a33d31b038c7970f485ed093cb49f3d8b89cd"
+    }
+  ]
+}
