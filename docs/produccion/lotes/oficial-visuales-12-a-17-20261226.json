@@ -1,0 +1,249 @@
+{
+  "versionLote": 1,
+  "id": "oficial-visuales-12-a-17-20261226",
+  "destino": "main",
+  "aprobado": true,
+  "infraestructuraBanner": {
+    "base": "bbf0e8ed21ef4a2d0f566fe140ee904f7e2e3af2",
+    "fuente": "11ed45b0a918220f4a19a7582aba48164e48cf29",
+    "archivos": [
+      {
+        "ruta": "scripts/integrar-visuales.mjs",
+        "anterior": "ef5464d7a0537c2ced67170a48e4efa19aebbf6c",
+        "fuente": "f3adf983e4150f5d55adc96d7eaf0dc1af45ef43"
+      },
+      {
+        "ruta": "src/lib/data/biblia/registro-capitulos.ts",
+        "anterior": "6d78a2ff1b7d00b47a66a757139d29d39aed52a8",
+        "fuente": "cc3d62948a54ac40bc9ee6950e9e8e10ae4e8c4c"
+      },
+      {
+        "ruta": "src/lib/components/biblia/BannerNarrativo.svelte",
+        "anterior": "84682c12398054878ee5d03a53515eb6480c4259",
+        "fuente": "2d66b82660d8272566254724826e206a375414ad"
+      },
+      {
+        "ruta": "src/lib/data/biblia/registro-capitulos.spec.ts",
+        "anterior": "70bc566eb09fd75459c9ffb19e9f74680b5fed0c",
+        "fuente": "10dc36d724a1b84685cdc450ab80924b2b6eb640"
+      }
+    ]
+  },
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "anuncio-angeles-pastores",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "lote": "anuncio-angeles-pastores",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "banner",
+          "bytes": 365632,
+          "sha256": "a070d766add77a6763ac7c3c2f7551346990a78f16b4058f5fe9e197e485f207"
+        },
+        {
+          "role": "rve-01",
+          "bytes": 622068,
+          "sha256": "39ea3579124aa2f00a2185969d1a18bbdb5e201256d3eeb2ac322664c7660ade"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 607088,
+          "sha256": "e8673cc4ec9dae81663eb9c0cd53a3950e0122c2e651585526000a88cf433e4e"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 533402,
+          "sha256": "e3551489d19472a65bcc25fb8acded9de9d27f293d500c06d2e32b44646f2d22"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 608568,
+          "sha256": "a61850b6521a7454d22765ec5e3844fb416a5c167803123e3134ff2fce0bc99c"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Una noche en los campos de Belén",
+          "description": "Reconstrucción histórica ilustrativa de la vigilia pastoril, equipo, economía rural y cautelas sobre la condición social y los rebaños del Templo; vínculo davídico.",
+          "reference": "Lucas 2:8–11; 1 Samuel 16:11–13"
+        },
+        {
+          "role": "rve-02",
+          "title": "¿Qué vieron realmente los pastores?",
+          "description": "La gloria del Señor, el miedo y la alegría, el ejército celestial y la señal del pesebre; contraste entre el texto de Lucas y detalles que no especifica.",
+          "reference": "Lucas 2:9–15; Éxodo 25:20; Isaías 6:2"
+        },
+        {
+          "role": "rve-03",
+          "title": "Gloria a Dios y paz en la tierra",
+          "description": "Contraste histórico Augusto–Jesús, inscripción de Priene, los títulos Salvador, Cristo y Señor, variantes de Lucas 2:14 y significado de la paz divina.",
+          "reference": "Lucas 2:10–14; 1:77–79; 12:51; 19:38; Hechos 2:36"
+        },
+        {
+          "role": "rve-04",
+          "title": "De pastores a testigos",
+          "description": "Secuencia del anuncio al testimonio, reacción de los oyentes, reflexión de María y alabanza de los pastores; conexiones con Lucas–Hechos.",
+          "reference": "Lucas 2:15–20, 51; 24:48, 52–53; Hechos 4:20"
+        }
+      ]
+    },
+    {
+      "versionPaquete": 1,
+      "id": "circuncision-presentacion-simeon-ana",
+      "lote": "circuncision-jesus-2",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "banner",
+          "bytes": 408018,
+          "sha256": "0fae5e09c52868f90fc6564d778e2e5d25e264f2dc4a0e0abe58a6dfe724ac12"
+        },
+        {
+          "role": "rve-01",
+          "bytes": 583132,
+          "sha256": "f2b32b1fcc49e32b5cc3c82fb006e02430dc23f979820b49675b94c204d20bd5"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 517938,
+          "sha256": "39cd1c14b25c5f74e2a064437755970d52c6d334de09f30b019813dc64a75955"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Tres observancias, tres significados",
+          "description": "Distingue la circuncisión y el nombre de Jesús, el rescate del primogénito y la purificación de María, y explica la presentación en Jerusalén.",
+          "reference": "Lucas 2:21–24; Génesis 17:10–12; Éxodo 13:11–16; Números 18:15–16; Levítico 12:2–8"
+        },
+        {
+          "role": "rve-03",
+          "title": "Simeón: una espera cumplida",
+          "description": "El Espíritu guía a Simeón al encuentro con Jesús; su cántico reconoce el cumplimiento de la promesa y la luz para las naciones.",
+          "reference": "Lucas 2:25–32; Isaías 40:1; 42:6; 49:6; 52:10"
+        }
+      ],
+      "bannerConTitulo": true
+    },
+    {
+      "versionPaquete": 1,
+      "id": "visita-magos-oriente",
+      "lote": "magos-oriente",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 759874,
+          "sha256": "e4ea431ee372fa28bf83fd8c302ac895353e50b5494576b526d5c7338879fcd7"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 545282,
+          "sha256": "203e410ddd94b6f230a349978b44c759af2c9d99d83c97888679ac505061b8bb"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 500260,
+          "sha256": "dde62484833e49fb316a804b0d8debca328f0243173f9be022681470d5d842fe"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 564606,
+          "sha256": "305620c0f99f0d2eae51e7e949a35a18e19bdb3b9f5eab92ac2686e24e032a60"
+        },
+        {
+          "role": "banner",
+          "bytes": 516952,
+          "sha256": "d42cbf958cb4d95d2bf0d13728cd2763220dd0da3414760bd7c132a65ab342a8"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "¿Quiénes eran los magos de Oriente?",
+          "description": "Identidad de los magos, procedencias plausibles, cielo como señal y distinción entre relato bíblico y tradición.",
+          "reference": "Mateo 2:1–12"
+        },
+        {
+          "role": "rve-02",
+          "title": "Tres respuestas ante el nacimiento de Jesús",
+          "description": "Comparación de la búsqueda y adoración de los magos, la resistencia de Herodes y el conocimiento profético de los líderes religiosos.",
+          "reference": "Mateo 2:1–12"
+        },
+        {
+          "role": "rve-03",
+          "title": "Oro, incienso y mirra",
+          "description": "Naturaleza, procedencia, usos y valor histórico de los regalos; ecos bíblicos e interpretación cristiana antigua.",
+          "reference": "Mateo 2:11"
+        },
+        {
+          "role": "rve-04",
+          "title": "El misterio de la estrella de Belén",
+          "description": "Comparación de cuatro hipótesis astronómicas, límites de la evidencia, posible eco profético y sentido narrativo.",
+          "reference": "Mateo 2:1–12"
+        }
+      ]
+    },
+    {
+      "versionPaquete": 1,
+      "id": "huida-a-egipto",
+      "lote": "huida-egipto",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 698206,
+          "sha256": "4c96df541d24b247a0df773f16e3456ad027f516a514e8b26c8b2d58406e73c3"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 666404,
+          "sha256": "f87961ab83796a3c979f27932cc2ba74e5709773b2b822e681706288ca408195"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 561952,
+          "sha256": "ca775c75d3ac5ab2eeea240cd4a8884ddaf800a71827e971c386eed503e7f60d"
+        },
+        {
+          "role": "banner",
+          "bytes": 448450,
+          "sha256": "22e2586668de0f1d255ba519a71a33d31b038c7970f485ed093cb49f3d8b89cd"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "La huida a Egipto",
+          "description": "Cartografía experiencial del corredor costero plausible: relieve, comparación de distancias, marcha hipotética y desafíos humanos, con incertidumbre del itinerario identificada.",
+          "reference": "Mateo 2:13–15"
+        },
+        {
+          "role": "rve-02",
+          "title": "¿Por qué Egipto era un refugio?",
+          "description": "Comparación de jurisdicciones bajo Roma, comunidades judías y conexiones económicas, distinguiendo posibilidades históricas de hechos narrados.",
+          "reference": "Mateo 2:13–15"
+        },
+        {
+          "role": "rve-03",
+          "title": "De Egipto llamé a mi Hijo",
+          "description": "Correspondencia tipológica entre el éxodo de Israel, Oseas 11:1 y Mateo 2:15, conservando el significado original del texto profético.",
+          "reference": "Mateo 2:15; Oseas 11:1"
+        }
+      ]
+    }
+  ]
+}

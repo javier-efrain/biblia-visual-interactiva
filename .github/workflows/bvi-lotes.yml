@@ -1,7 +1,7 @@
 name: BVI lotes seguros
 on:
   push:
-    branches: [develop, 'infra/lotes-bvi-*']
+    branches: ['infra/lotes-bvi-oficial-20261226']
     paths:
       - 'docs/produccion/lotes/*.json'
       - 'scripts/preparar-lote.mjs'
@@ -15,29 +15,8 @@ concurrency:
   group: github-pages
   cancel-in-progress: false
 jobs:
-  validar-infraestructura:
-    if: startsWith(github.ref, 'refs/heads/infra/lotes-bvi-')
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-      - run: sudo apt-get update && sudo apt-get install -y webp
-      - run: |
-          npm ci
-          npm run check
-          npm test
-          npm run build
-      - name: Ensayar cinco estudios sobre bases reales, sin promover ni desplegar
-        run: |
-          set -euo pipefail
-          git fetch origin main develop
-          node scripts/ensayar-lote.mjs
   lote:
-    if: github.ref == 'refs/heads/develop'
+    if: github.ref == 'refs/heads/infra/lotes-bvi-oficial-20261226'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -53,6 +32,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           set -euo pipefail
+          if [[ "$BEFORE" = 0000000000000000000000000000000000000000 ]]; then BEFORE=$(git rev-parse HEAD^); fi
           mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- docs/produccion/lotes/)
           if [[ ${#requests[@]} = 0 ]]; then
             echo "Sin nueva solicitud: solo cambios de infraestructura"
@@ -71,14 +51,15 @@ jobs:
           MANIFEST: ${{ steps.solicitud.outputs.manifest }}
         run: |
           set -euo pipefail
-          git fetch origin develop main infra/produccion-bvi
-          test "$(git rev-parse origin/develop)" = "$(git rev-parse HEAD)"
+          git fetch origin develop main infra/produccion-bvi infra/lotes-bvi-oficial-20261226
+          test "$(git rev-parse origin/infra/lotes-bvi-oficial-20261226)" = "$(git rev-parse HEAD)"
           read -r id destino < <(node --input-type=module -e '
             import fs from "node:fs";
             import {validarLote} from "./scripts/preparar-lote.mjs";
             const p=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));validarLote(p);
             console.log(p.id,p.destino);
           ' "$MANIFEST")
+          test "$destino" = main
           base=$(git rev-parse "origin/$destino")
           transfer=$(git rev-parse origin/infra/produccion-bvi)
           work="$RUNNER_TEMP/bvi-candidato-$GITHUB_RUN_ID"

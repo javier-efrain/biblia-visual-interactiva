@@ -21,6 +21,16 @@ export function validarLote(lote) {
   if (lote?.versionLote !== 1 || !slug(lote.id) || lote.aprobado !== true ||
       !['develop','main'].includes(lote.destino) || !Array.isArray(lote.entregas) ||
       !lote.entregas.length || lote.entregas.length > 10) fail('Lote inválido');
+
+  // Promoción explícita y acotada de la infraestructura ya aprobada para banners con título.
+  if (lote.infraestructuraBanner !== undefined) {
+    const i=lote.infraestructuraBanner;
+    const permitidos=['scripts/integrar-visuales.mjs','src/lib/data/biblia/registro-capitulos.ts','src/lib/components/biblia/BannerNarrativo.svelte','src/lib/data/biblia/registro-capitulos.spec.ts'];
+    if(lote.destino!=='main'||!sha(i?.base)||!sha(i?.fuente)||
+       !Array.isArray(i.archivos)||!same(i.archivos.map(a=>a.ruta).sort(),permitidos.sort())||
+       i.archivos.some(a=>!sha(a.anterior)||!sha(a.fuente)||a.anterior===a.fuente)||
+       lote.entregas.some(e=>e.soloVisual!==true||e.bannerConTitulo!==true))fail('Infraestructura de banner fuera de alcance');
+  }
   const ids = new Map(), transfers = new Set();
   for (const p of lote.entregas) {
     if (p?.versionPaquete !== 1 || !slug(p.id) || p.aprobado !== true) fail('Entrega inválida o sin aprobación');
@@ -85,6 +95,31 @@ export function prepararLote({lote,base,destino,transferencia,repo=process.cwd()
   let added=false, success=false;
   try {
     gitRepo('worktree','add','--detach',work,base); added=true;
+
+    if(lote.infraestructuraBanner){
+      const inf=lote.infraestructuraBanner;
+      if(inf.base!==base)fail('Base oficial distinta de la infraestructura revisada');
+      for(const a of inf.archivos){
+        if(git('rev-parse',base+':'+a.ruta)!==a.anterior||git('rev-parse',inf.fuente+':'+a.ruta)!==a.fuente)fail('Blob de infraestructura distinto: '+a.ruta);
+        let contenido=blob(inf.fuente,a.ruta);
+        if(a.ruta.endsWith('registro-capitulos.spec.ts')){
+          // La prueba del estudio previo conserva la expectativa propia de main; se añade solo la regresión de banner.
+          const anterior=blob(base,a.ruta);
+          const fixture='expect(b.contexto?.[0].sections).toHaveLength(';
+          if(!anterior.includes(fixture+'6);')||!contenido.includes(fixture+'4);'))fail('Fixture editorial inesperada');
+          contenido=contenido.replace(fixture+'4);',fixture+'6);');
+          const inicio=contenido.indexOf("  it('propaga solo banners explícitamente aprobados");
+          const fin=contenido.indexOf("  it('rechaza referencias inexistentes",inicio);
+          if(inicio<0||fin<inicio||contenido.slice(0,inicio)+contenido.slice(fin)!==anterior)fail('La prueba preexistente de main fue alterada');
+        }
+        fs.writeFileSync(file(a.ruta),contenido);
+      }
+      git('add','-A');
+      const rows=git('diff','--cached','--name-status','--no-renames').split('\n').filter(Boolean).sort();
+      if(!same(rows,inf.archivos.map(a=>'M\t'+a.ruta).sort()))fail('Diff de infraestructura fuera de alcance: '+rows.join('; '));
+      commit('BVI: habilitar banners panorámicos aprobados con título incrustado');
+      console.log('INFRA_BANNER_VERIFICADA '+JSON.stringify(inf));
+    }
     for (const [i,p] of lote.entregas.entries()) {
       const prior=git('rev-parse','HEAD');
       if (git('status','--porcelain','--untracked-files=all')) fail('Candidato no limpio');
