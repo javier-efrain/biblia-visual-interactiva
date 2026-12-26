@@ -46,5 +46,6 @@
       }
     }
   ],
-  "bannerImage": "images/estudios/circuncision-presentacion-simeon-ana/banner.webp"
+  "bannerImage": "images/estudios/circuncision-presentacion-simeon-ana/banner.webp",
+  "bannerConTitulo": true
 }
