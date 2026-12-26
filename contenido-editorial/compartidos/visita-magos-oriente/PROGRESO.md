@@ -18,3 +18,21 @@
 - Lote `estudios-16-a-22-textos-20261222`: solicitud `44b28c5acec5a7b2ca39c9b9c945f8802077c3ba`; [BVI lotes seguros 51052220407](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51052220407); candidato promocionado a develop `97bc7f137bac27f80e3d6f6b8c2a42c22984708a` (5 estudios, 13 textos, sin nuevos visuales). Logs verifican check 0 errores/advertencias, 30 pruebas editoriales y 4 Vitest aprobadas, npm 0 vulnerabilidades y build exitoso.
 - Readback directo de los originales y descriptor: cada Markdown coincide exactamente con la exportación aprovada; sellos y revisiones cotejados. Despliegue inicial [51052381043](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51052381043); compilación correcta, publicación solicitada. El ajuste de presentación y archivo de investigaciones se agrupan en un commit posterior con nuevo despliegue y prueba de regresión.
 - Pendiente revisión funcional del usuario en laboratorio y autorización explícita de publicación oficial. main no modificado.
+
+## Entrega visual incremental — 26/12/2026
+
+- Recursos aprobados: cuatro RVE y banner panorámico 2172 × 724 (3:1), título integrado y `bannerConTitulo:true`, imagen de ancho completo. No se agregan miniaturas ni textos. PNG maestros conservados; WebP calidad 95.
+- Transferencia `magos-oriente`, commit `573d135537d370a9e12a39f21e0cd49aaf57cec1`; manifiesto y blobs cotejados con el ZIP local aprobado.
+- Lote `visita-magos-oriente-visual-20261226`, solicitud `551b57e6844393313a947255661ddcef0aaeed38`, [integración 51975038829](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51975038829), candidato promovido a develop `11ba14dd836ccd822f3c38e49b7254ec1e316a4f`. Diff limitado al descriptor y cinco imágenes; blobs recuperados coinciden con los de transferencia, sellos originales de contexto y exégesis intactos.
+- [Despliegue 51975150649](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/51975150649): build y deploy exitosos. En laboratorio: Svelte 0 errores/0 advertencias; 31 pruebas Node + 5 Vitest, ninguna fallida; npm 0 vulnerabilidades. Vite informa chunks >500 kB y Actions reporta deprecaciones de dependencias/acciones; no impiden compilación. `main` no modificado.
+
+| Rol | Bytes | SHA-256 | Estado |
+|---|---:|---|---|
+| rve-01 | 759874 | `e4ea431ee372fa28bf83fd8c302ac895353e50b5494576b526d5c7338879fcd7` | Integrado y verificado |
+| rve-02 | 545282 | `203e410ddd94b6f230a349978b44c759af2c9d99d83c97888679ac505061b8bb` | Integrado y verificado |
+| rve-03 | 500260 | `dde62484833e49fb316a804b0d8debca328f0243173f9be022681470d5d842fe` | Integrado y verificado |
+| rve-04 | 564606 | `305620c0f99f0d2eae51e7e949a35a18e19bdb3b9f5eab92ac2686e24e032a60` | Integrado y verificado |
+| banner | 516952 | `d42cbf958cb4d95d2bf0d13728cd2763220dd0da3414760bd7c132a65ab342a8` | Integrado y verificado |
+
+- Observación editorial: el RVE 04 muestra un pesebre en la síntesis inferior, aunque Mateo 2:11 describe una casa; se conserva la versión aprobada por el usuario. La comprobación de legibilidad y comportamiento desde el dispositivo del usuario queda pendiente.
+- Siguiente paso: revisión funcional en `/pruebas` (banner sin título HTML duplicado, cuatro RVE y visu­alización móvil). Publicación oficial solo con autorización explícita.
