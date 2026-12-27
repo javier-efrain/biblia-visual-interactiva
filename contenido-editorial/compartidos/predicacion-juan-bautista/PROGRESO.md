@@ -25,3 +25,8 @@
 ## Producción RVE 01 — 27/12/2026
 
 - Usuario confirma revisión de la integración en laboratorio. Investigación y ficha de preparación [investigacion-rve-01.md](investigacion-rve-01.md) guardadas, commit `6537cee21a1a0d3bb7c167322ff3679c685fd768`; readback exacto verificado. Título: El mapa político en tiempos de Juan el Bautista (Lc 3:1–2). Pendiente aprobación de propuesta y generación individual. No se modificaron los textos aprobados ni main.
+
+## Aprobación RVE 01 y preparación RVE 02 — 27/12/2026
+
+- Aprobación expresa del usuario de RVE 01, versión corregida (sin escala gráfica ficticia; área de predicación con halo no territorial). PNG maestro disponible en Library: [Mapa histórico de Galilea, Perea y Jordán.png](https://chatgpt.com/library?file_id=libfile_b2b5268121c48191848eddf54f4515bf&account_id=personal). Archivo local generado verificado: 1536 × 1024, 3019746 bytes, SHA-256 `bf001c82de66929fbb1bd6fa5a4be0f2485a0f4ae7337a2b547b4ad2c0b06679`. Registro Library y tamaño concordantes; no se ha recalculado aún SHA-256 de la copia materializada desde Library. Rol futuro rve-01.webp, conversión al preparar lote. Sin publicación de imagen todavía.
+- RVE 02: [investigación y plan](investigacion-rve-02.md), commit `327c437e0d6d444ddd938066a36a402885b81087`, archivo recuperado y cotejado exactamente. Siguiente acción: generar RVE 02 bajo aprobación del usuario. Textos editoriales preservados. No publicar main.
