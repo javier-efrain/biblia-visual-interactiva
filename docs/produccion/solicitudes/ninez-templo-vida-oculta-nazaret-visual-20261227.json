@@ -1,0 +1,84 @@
+{
+  "versionPaquete": 1,
+  "id": "ninez-templo-vida-oculta-nazaret",
+  "lote": "ninez-templo",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "rve-01",
+      "bytes": 813994,
+      "sha256": "a8101f53f47bc3f8f4767f38c43be659c4a9eb834248cac9f5a682cc40106529"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 519540,
+      "sha256": "06af43db64b7720dd917e172744d7ae183f6e9cf9de3df9f33585ad0cff940b7"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 557430,
+      "sha256": "f964db91d37047b9923b07e80a979dec3afd1f5b596479757d856109ccadec51"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 568638,
+      "sha256": "4f986bd67c35548260c1c65de3c12b62ebd44939c5afe1bd8aa258b5cda6f0cf"
+    },
+    {
+      "role": "rve-05",
+      "bytes": 721238,
+      "sha256": "94ff92254398321a1d92581cc2173b8b96c41917640d7f3598f9b5a5d274fb10"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 583670,
+      "sha256": "c702552279519ea70b9abf08769ebe77780f4d1d14a0ca7e2af18fae3c7b048d"
+    },
+    {
+      "role": "banner",
+      "bytes": 401696,
+      "sha256": "8b92c5d60da94ce19ace455bc5773440e6eef62e5d7bcf250f0bc321f1327253"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "De Nazaret a Jerusalén: la peregrinación de Pascua",
+      "description": "Mapa experiencial de los corredores históricos posibles entre Nazaret y Jerusalén, la distancia y las condiciones del viaje pascual.",
+      "reference": "Lucas 2:41–44"
+    },
+    {
+      "role": "rve-02",
+      "title": "Tres días buscando a Jesús",
+      "description": "Reconstrucción probable de la búsqueda de tres días, angustia de sus padres y posible resonancia literaria con la Pascua final.",
+      "reference": "Lucas 2:43–48"
+    },
+    {
+      "role": "rve-03",
+      "title": "Jesús entre los maestros del Templo",
+      "description": "Reconstrucción educativa de Jesús a los doce años escuchando, preguntando y respondiendo a los maestros del Templo.",
+      "reference": "Lucas 2:46–47"
+    },
+    {
+      "role": "rve-04",
+      "title": "Las primeras palabras de Jesús",
+      "description": "Contraste entre tu padre y mi Padre, dos lecturas de Lucas 2:49, la necesidad de la misión y la obediencia familiar.",
+      "reference": "Lucas 2:48–51"
+    },
+    {
+      "role": "rve-05",
+      "title": "Samuel y Jesús: dos infancias en la historia de la salvación",
+      "description": "Comparación de las infancias de Samuel y Jesús, cánticos maternos, santuarios y eco narrativo entre 1 Samuel 2:26 y Lucas 2:52.",
+      "reference": "1 Samuel 1–3; Lucas 1–2"
+    },
+    {
+      "role": "rve-06",
+      "title": "Los años silenciosos de Jesús",
+      "description": "Contexto de los años silenciosos de Jesús en Nazaret: crecimiento, oficio artesanal, fe, comunidad y límites de la evidencia arqueológica.",
+      "reference": "Lucas 2:40–52; 3:23"
+    }
+  ]
+}
