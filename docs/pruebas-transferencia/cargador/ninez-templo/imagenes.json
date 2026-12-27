@@ -1,0 +1,47 @@
+{
+  "id": "ninez-templo",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 813994,
+      "sha256": "a8101f53f47bc3f8f4767f38c43be659c4a9eb834248cac9f5a682cc40106529"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 519540,
+      "sha256": "06af43db64b7720dd917e172744d7ae183f6e9cf9de3df9f33585ad0cff940b7"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 557430,
+      "sha256": "f964db91d37047b9923b07e80a979dec3afd1f5b596479757d856109ccadec51"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 568638,
+      "sha256": "4f986bd67c35548260c1c65de3c12b62ebd44939c5afe1bd8aa258b5cda6f0cf"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 721238,
+      "sha256": "94ff92254398321a1d92581cc2173b8b96c41917640d7f3598f9b5a5d274fb10"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 583670,
+      "sha256": "c702552279519ea70b9abf08769ebe77780f4d1d14a0ca7e2af18fae3c7b048d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/ninez-templo/banner.webp",
+      "original": "banner.webp",
+      "bytes": 401696,
+      "sha256": "8b92c5d60da94ce19ace455bc5773440e6eef62e5d7bcf250f0bc321f1327253"
+    }
+  ]
+}
