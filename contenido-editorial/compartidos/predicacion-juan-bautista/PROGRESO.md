@@ -17,4 +17,7 @@
 
 ## Estado
 
-Candidato de migración en revisión; comprobar CI y despliegue en develop, luego revisión funcional del usuario. No publicar main sin autorización independiente.
+- Candidato `d194e3c552115c34abf4f0fbf7a7cf4d7ec3356e`, [PR 14](https://github.com/javier-efrain/biblia-visual-interactiva/pull/14), [validación CI 52173108453](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52173108453): check 0 errores y 0 advertencias, 32 pruebas editoriales y 5 Vitest aprobadas, npm 0 vulnerabilidades y build correcto. Promoción fast-forward a develop, sin modificar main.
+- Lectura del árbol candidato: 45/45 cambios concordantes con el manifiesto del candidato; originales nuevos verificados por blob, 6 RVE antiguos retirados, límites y restantes episodios de Marcos preservados. Índices generados por el script editorial oficial y comparados antes de promover.
+- [Despliegue 52173285121](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52173285121): build y deploy completados con éxito. Pendiente revisión funcional del usuario en laboratorio.
+- Próximo paso: investigación secuencial del RVE 01 (mapa político Lucas 3:1–2) y RVE 02 (vida cotidiana y aspecto de Juan); no reutilizar RVE anteriores. Publicación oficial pendiente de autorización independiente.
