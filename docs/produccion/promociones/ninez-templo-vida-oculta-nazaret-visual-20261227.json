@@ -1,0 +1,11 @@
+{
+  "id": "ninez-templo-vida-oculta-nazaret",
+  "solicitud": "ninez-templo-vida-oculta-nazaret-visual-20261227",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52150795281,
+  "artefacto": {
+    "id": 17992211863,
+    "digest": "sha256:ed733178af77f32fa4fc03f753fd869783207985a8a64b66b7a89f3cc33c46a6"
+  }
+}
