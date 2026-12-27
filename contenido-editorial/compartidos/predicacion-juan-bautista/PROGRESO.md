@@ -21,3 +21,7 @@
 - Lectura del árbol candidato: 45/45 cambios concordantes con el manifiesto del candidato; originales nuevos verificados por blob, 6 RVE antiguos retirados, límites y restantes episodios de Marcos preservados. Índices generados por el script editorial oficial y comparados antes de promover.
 - [Despliegue 52173285121](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52173285121): build y deploy completados con éxito. Pendiente revisión funcional del usuario en laboratorio.
 - Próximo paso: investigación secuencial del RVE 01 (mapa político Lucas 3:1–2) y RVE 02 (vida cotidiana y aspecto de Juan); no reutilizar RVE anteriores. Publicación oficial pendiente de autorización independiente.
+
+## Producción RVE 01 — 27/12/2026
+
+- Usuario confirma revisión de la integración en laboratorio. Investigación y ficha de preparación [investigacion-rve-01.md](investigacion-rve-01.md) guardadas, commit `6537cee21a1a0d3bb7c167322ff3679c685fd768`; readback exacto verificado. Título: El mapa político en tiempos de Juan el Bautista (Lc 3:1–2). Pendiente aprobación de propuesta y generación individual. No se modificaron los textos aprobados ni main.
