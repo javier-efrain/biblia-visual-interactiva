@@ -1,0 +1,14 @@
+{
+  "book": "MAT",
+  "chapter": 3,
+  "sections": [
+    {
+      "id": "mat-3-predicacion-juan-bautista-1",
+      "startVerse": 1,
+      "endVerse": 12,
+      "title": "La predicación de Juan el Bautista",
+      "estudioId": "predicacion-juan-bautista",
+      "afterVerse": 6
+    }
+  ]
+}

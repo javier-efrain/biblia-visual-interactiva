@@ -198,3 +198,22 @@ test('bloques explícitos exportados como H3 y metadatos H2',()=>{
  assert.equal(seccionesEditorial(sinCabecera).length,2);
  assert.ok(renderEditorial(sinCabecera,'apartado-2').includes('Texto dos.'));
 });
+
+test('predicación de Juan: estudio sinóptico único sin tarjetas históricas duplicadas',()=>{
+  const id='predicacion-juan-bautista';
+  const descriptor=JSON.parse(readFileSync('src/lib/data/estudios-compartidos/'+id+'.json','utf8'));
+  assert.equal(descriptor.id,id);
+  for(const [book,chapter,start,end] of [['mateo',3,1,12],['marcos',1,1,8],['lucas',3,1,18]]){
+    const data=JSON.parse(readFileSync('src/lib/data/divisiones/'+book+'-'+chapter+'.json','utf8'));
+    const sections=data.sections.filter(s=>s.startVerse<=end&&s.endVerse>=start);
+    assert.equal(sections.length,1,book);
+    assert.equal(sections[0].estudioId,id);
+    assert.equal(sections[0].startVerse,start);
+    assert.equal(sections[0].endVerse,end);
+  }
+  for(const f of ['marcos-1.json','devocionales-marcos-1.json']){
+    const blocks=JSON.parse(readFileSync('src/lib/data/recursos/'+f,'utf8')).blocks;
+    assert.ok(!blocks.some(b=>b.divisionId==='mrk-1-1'));
+    assert.ok(blocks.some(b=>b.divisionId==='mrk-1-2'));
+  }
+});

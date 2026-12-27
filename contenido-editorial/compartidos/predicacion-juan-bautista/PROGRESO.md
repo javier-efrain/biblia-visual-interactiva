@@ -1,0 +1,20 @@
+# La predicación de Juan el Bautista
+
+- Etapa 2A · relatos 1–5 consolidados (Bautista-1), ID estable `predicacion-juan-bautista`.
+- Pasajes: Mateo 3:1–12; Marcos 1:1–8; Lucas 3:1–18. Editorial/visual 3.0, esquema 2.3.
+- Recepción desde [Drive](https://drive.google.com/drive/folders/174cWoCKtIbNnXyN9WslBYHHa7fy66Fil), 27/12/2026. Exportación nativa text/markdown; tres roles aprobados, investigación archivada por separado. Sin devocional independiente: el bloque devocional forma parte de Enseñanza.
+- Autorización expresa: reemplazar estudio anterior de Marcos 1:1–8 y eliminar sus recursos visuales del estudio activo. Migración selectiva: conservar la división histórica `mrk-1-1` y sus límites; retirar sus tarjetas, textos activos e imágenes antiguas; preservar los restantes episodios de Marcos y el historial Git.
+- Contenido inicialmente solo textual; RVE nuevos, incluido uno sobre la vestimenta, alimentación, entorno y forma de vida de Juan; pendiente investigación y aprobación.
+
+## Procedencia y sellos
+
+| Rol | Documento | Revisión Drive | Bytes | SHA-256 |
+|---|---|---:|---:|---|
+| ensenanza | [04_ensenanza_predicacion_juan_bautista_mt_3_1_12_mc_1_1_8_lc_3_1_18.md](https://docs.google.com/document/d/1cxvqxOL9a9VxviYkXlwTgwwL0FY6zmok1dltmTu7cKs/edit?usp=drivesdk) | 14 | 3415 | `f66cf7c33062f9640c2ea1c49407e141c38cbc3961a018e89df082a397661f7b` |
+| exegesis | [03_exegesis_predicacion_juan_bautista_mt_3_1_12_mc_1_1_8_lc_3_1_18.md](https://docs.google.com/document/d/1ZjFuhXMBHlfgLoqz0z6g95PKSodViq4BT-RVpI_ihgk/edit?usp=drivesdk) | 31 | 5756 | `d87820b243a8ad86b9ab73b4a88b9ebb610c2cb77fc2e411b12e60b1646c6cd5` |
+| contexto | [02_contexto_predicacion_juan_bautista_mt_3_1_12_mc_1_1_8_lc_3_1_18.md](https://docs.google.com/document/d/1F7ASHASCqiiT1f561dfIRlvaZUVaI1WcsJMFkDCA594/edit?usp=drivesdk) | 32 | 5099 | `ea5dd54e663d7d97428cb34ac02efe2492e4b0dd15d4e576e5cfa35622723860` |
+| INVESTIGACION | [01_investigacion_profunda_independiente_predicacion_juan_bautista_mt_3_1_12_mc_1_1_8_lc_3_1_18_v1.1.md](https://docs.google.com/document/d/1KMlIo5DoAzGr0iGp6GnILyM9PIKkbR34KRrbOAeCDVo/edit?usp=drivesdk) | 55 | 9575 | `6d693d62a0f523772dee01d80c82600f268d0acd119cc3c96f368eef1a38e28b` |
+
+## Estado
+
+Candidato de migración en revisión; comprobar CI y despliegue en develop, luego revisión funcional del usuario. No publicar main sin autorización independiente.

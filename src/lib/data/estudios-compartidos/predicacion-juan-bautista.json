@@ -1,0 +1,25 @@
+{
+  "id": "predicacion-juan-bautista",
+  "title": "La predicación de Juan el Bautista",
+  "contexto": [
+    {
+      "id": "predicacion-juan-bautista-contexto",
+      "title": "El mundo de Juan el Bautista",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "predicacion-juan-bautista-ensenanza",
+      "title": "Preparar el corazón para el Mesías",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "predicacion-juan-bautista-exegesis",
+      "title": "La predicación de Juan el Bautista",
+      "type": "exegesis"
+    }
+  ]
+}
