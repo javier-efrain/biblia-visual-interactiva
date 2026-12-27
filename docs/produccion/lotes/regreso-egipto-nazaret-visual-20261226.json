@@ -1,0 +1,59 @@
+{
+  "versionLote": 1,
+  "id": "regreso-egipto-nazaret-visual-20261226",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "regreso-egipto-nazaret",
+      "lote": "regreso-egipto",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 641034,
+          "sha256": "71ef95da3dee481fd292031bfb822baee580604f801e897db43b78f98d9b9f8d"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 657736,
+          "sha256": "c2e3a62b5716717b675bd1bb22ffc01cd77c1640febd57d9a9c71277f5249202"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 542692,
+          "sha256": "e4e7ae65497d7dea2f2f30a8c76440a7bfcb98ce0108171eded7d260f6c1fd97"
+        },
+        {
+          "role": "banner",
+          "bytes": 573208,
+          "sha256": "51db39a63a0076a27d5601b4e7372dbe394901c0c92dbfa8742d2076f15cd8bb"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Regreso de Egipto y reino dividido",
+          "description": "Mapa histórico y experiencial del corredor ilustrativo entre Egipto y Galilea, las jurisdicciones tras la muerte de Herodes y las razones del establecimiento en Nazaret; distingue las distancias parciales y la incertidumbre del itinerario.",
+          "reference": "Mateo 2:19–23; Lucas 2:39"
+        },
+        {
+          "role": "rve-02",
+          "title": "Jesús y Moisés: dos regresos",
+          "description": "Comparación de los regresos de Moisés y Jesús, con el eco de Éxodo 4:19 en Mateo 2:20 y las diferencias entre sus respectivas misiones.",
+          "reference": "Éxodo 4:19–20; Mateo 2:19–21"
+        },
+        {
+          "role": "rve-03",
+          "title": "¿Por qué sería llamado Nazareno?",
+          "description": "Tres interpretaciones posibles de la fórmula profética de Mateo: el retoño davídico, la consagración y la humildad y el rechazo. Distingue el gentilicio de Nazaret del nazareato y conserva la incertidumbre sobre la referencia profética exacta.",
+          "reference": "Mateo 2:23; Isaías 11:1; Jueces 13:5; Isaías 53:2–3; Juan 1:46"
+        }
+      ]
+    }
+  ]
+}
