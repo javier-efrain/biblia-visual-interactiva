@@ -1,0 +1,41 @@
+{
+  "id": "interrogatorio-juan-bautista",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/banner.webp",
+      "original": "banner.webp",
+      "bytes": 500228,
+      "sha256": "2a411ea6a04ff4f6ddf57ef36b4102a29877f7c6bf917eb31745a0ad6d54222c"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 713736,
+      "sha256": "4db5dfe3e21b69200cfd637ec0169011c8eb705ec6a3fdde1eedbf18c5d5cd01"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 741668,
+      "sha256": "1b64b4bdc216eb232f9b73c60042379685e818b46b1f2b88c4cff0241fc379e0"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 683588,
+      "sha256": "03e84e15ad5f0c5afdfc7136ae718caad7db86329582e5db27206b8c825bf824"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 666354,
+      "sha256": "6e5d0309817b7caaafcf423754cc770c3179653da1155bced8cd4617dc32ed64"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/interrogatorio-juan-bautista/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 771718,
+      "sha256": "770e81c1caa570f6a98ab61436051ad66931053b145edbe35c57607f946631bb"
+    }
+  ]
+}
