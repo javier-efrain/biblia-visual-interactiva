@@ -1,0 +1,53 @@
+{
+  "id": "predicacion-juan-bautista",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/banner.webp",
+      "original": "banner.webp",
+      "bytes": 479930,
+      "sha256": "e6f4a1cb571ead847e288d6773e3761eddd943cb2e9b4d80fc47f87ebba281b7"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 667058,
+      "sha256": "23646d842ff8a582073a448d9ace335fd2a96126235ee1a7eaae2570c2293bb0"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 743510,
+      "sha256": "9d90df1b7a0ad107a291c2e2d99d5c62b09a7df0495227515af12103efeebc3c"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 679654,
+      "sha256": "d4d9f502e1bddca9fcf0efd0d57bb8b1d60c1a200b914d66056a2d393fceb336"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 751398,
+      "sha256": "9871c499861d543b449eca62d3a25ecc73e87c85c9f628e31f580da5090fb2bc"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 913760,
+      "sha256": "aac860b6d43800dbc3a83a929dacf5b84f7a1b443a30a7cfa80409f1ffb429df"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 795442,
+      "sha256": "1fcf6606dc0b5007210c10555fe9ffa136900b864223c018ce62f1d25aa8a9ba"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/predicacion-juan-bautista/rve-07.webp",
+      "original": "rve-07.webp",
+      "bytes": 752924,
+      "sha256": "d14372039c0bf3b9e9197ccc14fb7b81a201d3b30a5d606aa1baab46795ad8de"
+    }
+  ]
+}
