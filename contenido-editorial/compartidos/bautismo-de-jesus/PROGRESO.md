@@ -55,3 +55,10 @@
 ## RVE 04 — Los cielos rasgados y el Espíritu sobre las aguas: investigación completada — 28/12/2026
 - Investigación y propuesta en [investigacion-rve-04.md](investigacion-rve-04.md), commit `e0a9c0528ff8ed47e3d02899cfb2afc9910cf422`. Recuperación exacta verificada. Eco probable Is 64:1 / Mc 1:10, eco posible Gn 1:2 / descenso del Espíritu, contexto judío 4Q521 (no evidencia de dependencia directa), comparación Mc 1:10 / 15:38 por schízō. Distinción explícita entre comparación como paloma, forma corporal en Lc y símbolo artístico. Fuentes Dennis 2022, Somov 2018, Moore 2021, Chamberlain 2016 y textos bíblicos.
 - Propuesta: escena principal con dos conexiones anteriores (Génesis e Isaías), panel de Qumrán y dos rasgamientos de Marcos. Entre 200–230 palabras; pendiente aprobación antes de generar exclusivamente RVE 04. No se modificaron textos oficiales ni main.
+
+## RVE 04 — aprobación visual — 28/12/2026
+- Original PNG «Los cielos rasgados sobre el Jordán.png» aprobado expresamente (Library: libfile_7e339289f9b08191af26fa68132018c2; título y fecha cotejados en listado). Conservado para lote, no optimizado ni integrado todavía. Cielo/descenso del Espíritu con Jesús y Juan en la ribera, ecos de Isaías y Génesis, Qumrán y dos rasgamientos.
+
+## RVE 05 — La voz del Padre: el Rey y el Siervo: investigación completada — 28/12/2026
+- Investigación y propuesta guardadas en [investigacion-rve-05.md](investigacion-rve-05.md), commit `fabc8fe3270f901836dd97c3e0cbb74e980932ce`. Recuperación exacta verificada. Ecos de Sal 2:7 (filiación real) e Is 42:1–4 (Siervo, Espíritu y complacencia); cita expresa de Isaías en Mt 12:18–21; vínculo con Lc 1:32–35. Variante antigua de Lc 3:22 en Bezae y otros testigos, identificada como minoritaria y sin atribuir causa de cambio; la lectura habitual tiene mayor respaldo. 
+- Propuesta comparativa simbólica Rey–Siervo convergente en un mismo Jesús, conexión Mt 12 y breve recuadro de crítica textual. Aproximadamente 210–230 palabras. Pendiente aprobación antes de generar exclusivamente el RVE 05. No se modificó main ni el estudio oficial.
