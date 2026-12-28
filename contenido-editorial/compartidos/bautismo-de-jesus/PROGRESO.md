@@ -62,3 +62,11 @@
 ## RVE 05 — La voz del Padre: el Rey y el Siervo: investigación completada — 28/12/2026
 - Investigación y propuesta guardadas en [investigacion-rve-05.md](investigacion-rve-05.md), commit `fabc8fe3270f901836dd97c3e0cbb74e980932ce`. Recuperación exacta verificada. Ecos de Sal 2:7 (filiación real) e Is 42:1–4 (Siervo, Espíritu y complacencia); cita expresa de Isaías en Mt 12:18–21; vínculo con Lc 1:32–35. Variante antigua de Lc 3:22 en Bezae y otros testigos, identificada como minoritaria y sin atribuir causa de cambio; la lectura habitual tiene mayor respaldo. 
 - Propuesta comparativa simbólica Rey–Siervo convergente en un mismo Jesús, conexión Mt 12 y breve recuadro de crítica textual. Aproximadamente 210–230 palabras. Pendiente aprobación antes de generar exclusivamente el RVE 05. No se modificó main ni el estudio oficial.
+
+## RVE 05 — aprobación visual — 28/12/2026
+- Original PNG «La voz del Padre: Rey y Siervo.png» aprobado expresamente (Library: libfile_67006f7d0bf481918c0b6894a7ba56d6). Conservado para el lote aprobado, todavía sin optimizar ni integrar. La identificación BVI incidental del original se conserva en esa pieza y no constituye aprobación de un logotipo oficial para el proyecto.
+
+## RVE 06 — La identidad antes de la misión: investigación completada — 28/12/2026
+- Investigación y propuesta guardadas en [investigacion-rve-06.md](investigacion-rve-06.md), blob Git `b44a6703480b3be3b5f1f215ee62a3f18e598fcc`; contenido recuperado y cotejado exactamente. Secuencia sinóptica Jordán–desierto–ministerio, filiación singular de Jesús frente a nuestra adopción en Cristo (Gá 4:4–7), gracia mediante la fe no por obras y finalidad de buenas obras (Ef 2:8–10). Fuentes bíblicas, Working Preacher y enseñanza oficial del estudio.
+- Propuesta: ilustración narrativa/devocional horizontal con dos flujos comparados (buscar aceptación y vivir desde la gracia), tres pasos cotidianos —orar, servir y aprender con responsabilidad— y pregunta de reflexión. Aproximadamente 190–220 palabras. No garantiza éxito ni equipara la filiación de Jesús con la de creyentes; no repite el RVE 05 ni anticipa las tentaciones.
+- Pendiente aprobación de investigación y propuesta antes de generar exclusivamente RVE 06; no se han modificado textos oficiales ni main.
