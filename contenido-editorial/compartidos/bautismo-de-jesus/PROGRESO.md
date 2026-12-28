@@ -16,6 +16,11 @@
 
 ## Estado
 - Archivos recibidos sin reescritura. Sellos cotejados. Contexto navegable en cuatro apartados; exégesis en tres; enseñanza continua.
-- Índices regenerados mediante script editorial oficial; validación local focalizada de cinco pruebas de sellos, renderización y regresión superada. Pendiente CI del candidato, promoción a develop, verificación del despliegue y revisión del usuario.
+- Índices regenerados mediante script editorial oficial; validación local focalizada de cinco pruebas de sellos, renderización y regresión superada. CI, promoción y despliegue verificados; pendiente revisión visual del usuario.
 - Producción visual: cero RVE activos, sin banner ilustrado ni miniaturas. Próxima acción: planificación e investigación de los nuevos RVE, uno por vez, basada en el estudio definitivo.
 - No publicar en main sin autorización expresa posterior a la revisión del laboratorio.
+
+## Cierre técnico — 28/12/2026
+- Candidato y promoción fast-forward a develop: `3b36fb4186707064a447f0ccda1e86a04c291b1a`. [PR 15](https://github.com/javier-efrain/biblia-visual-interactiva/pull/15), [CI 52336926202](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52336926202): check 0 errores/0 advertencias, 33 pruebas editoriales y 6 Vitest superadas, npm 0 vulnerabilidades, build exitoso. Advertencia no bloqueante de tamaño de chunks de Vite.
+- Árbol del candidato verificado: 46 cambios exactos, 29 retiradas (20 archivos editoriales históricos y 9 imágenes: 4 RVE, 4 miniaturas, 1 banner). Tres roles nuevos, cuatro archivos de Drive recuperados y cotejados por blob; índices regenerados y verificados. Se preservan los otros episodios y su historial.
+- [Despliegue 52337124746](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52337124746) completado con éxito. Main permanece en `903a89c91afa1fe9e4efe3573df42a7fba339212`. Pendiente prueba visual de usuario de los tres pasajes en laboratorio. Siguiente acción: planificar los RVE desde cero.
