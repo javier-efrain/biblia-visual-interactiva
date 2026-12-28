@@ -1,0 +1,11 @@
+{
+  "id": "bautismo-de-jesus",
+  "solicitud": "bautismo-de-jesus-visuales-20261228",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52365571959,
+  "artefacto": {
+    "id": 18080495674,
+    "digest": "sha256:2955d515ae69ffdc95e1d882dd86ea28889c090446c65d82221c16dd6688e988"
+  }
+}
