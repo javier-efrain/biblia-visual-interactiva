@@ -4,259 +4,34 @@
   "bannerImage": "banners/marcos-01-03-banner.webp",
   "contexto": [
     {
-      "id": "ctx-mrk-1-3",
+      "id": "tentacion-de-jesus-contexto",
       "title": "Del Jordán al desierto",
       "type": "contexto",
-      "sections": [
-        {
-          "id": "contexto-v1-bloque-1",
-          "label": "Ubicación en los Evangelios y el salto desde el bautismo",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [
-            "En los tres Evangelios sinópticos, el paso de Jesús por el desierto funciona como el umbral que separa su preparación inicial del inicio abierto de su ministerio público. Justo antes, en el río Jordán, el cielo se abre, desciende el Espíritu y la voz del Padre proclama la identidad de Jesús como su Hijo amado. A partir de ese momento, lejos de entrar de inmediato en multitudes o sinagogas, el relato lo lleva a un espacio aislado y hostil, y al salir de allí comienza formalmente su proclamación en Galilea.",
-            "Cada Evangelio le da a este umbral un acento propio dentro de su plan narrativo. En Mateo, el episodio sirve como la gran prueba de fidelidad filial que confirma la declaración celestial del Jordán antes de que Jesús suba al monte a enseñar con autoridad y salga a recorrer Galilea. De hecho, la misma identidad que el Padre acaba de afirmar se convierte en el blanco directo del desafío: todo gira en torno a qué significa ser Hijo de Dios y cómo se vive esa filiación.",
-            "Marcos coloca la escena dentro de su arranque condensado y vibrante, casi como un prólogo que muestra desde el primer minuto que la misión de Jesús nace en medio de una tensión espiritual de fondo. Lucas, por su parte, inserta entre el bautismo y el desierto la genealogía de Jesús hasta remontarla a Adán, presentado como «hijo de Dios», y orienta todo el trayecto hacia Jerusalén, el lugar donde culminará su historia. Así, en los tres relatos, el desierto no es un desvío casual sino el paso previo que da sentido a lo que viene después."
-          ]
-        },
-        {
-          "id": "contexto-v1-bloque-2",
-          "label": "El desierto de Judea y el Jerusalén del templo herodiano",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [
-            "Cuando los Evangelios hablan del desierto (érēmos), no imaginan un mar interminable de dunas doradas como el Sahara, sino una región árida, pedregosa, despoblada y fuera de los caminos agrícolas. Al oeste del bajo valle del Jordán —cerca de donde se ubica el bautismo, en la zona próxima a Jericó y al mar Muerto, muy por debajo del nivel del mar—, el terreno sube con fuerza y forma el desierto de Judea: una franja seca de lomas calizas, barrancos profundos y cuevas donde llueve poco y las temperaturas oscilan con dureza entre el calor diurno y el frío de la noche.",
-            "Es un paisaje de piedra caliza clara y grisácea, con barrancos cortados a pico y abundantes piedras redondeadas y chatas que, a simple vista, se parecen bastante a las hogazas redondas y finas de pan que se horneaban en la época. Conviene tener presente que ningún Evangelio nombra un cerro concreto para la escena de la montaña ni fija un punto exacto dentro del desierto; la identificación popular con el llamado «Monte de la Cuarentena», sobre Jericó, es una tradición cristiana posterior surgida siglos después, valiosa como memoria devocional pero no como dato del texto original.",
-            "El otro escenario clave del relato es Jerusalén y, en particular, el recinto del templo reconstruido por Herodes el Grande. En el siglo I, esa explanada amurallada era una obra monumental de piedra tallada que dominaba la ciudad y caía de forma abrupta sobre el valle del Cedrón en su sector oriental y sudeste. Cuando el texto menciona un punto alto o saliente del recinto del templo (pterýgion), evoca ese borde imponente sobre el abismo, un lugar cargado de simbolismo religioso por su cercanía al santuario y de vértigo físico por la altura de sus muros."
-          ]
-        },
-        {
-          "id": "contexto-v1-bloque-3",
-          "label": "Costumbres, vida cotidiana y expectativas mesiánicas del siglo I",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [
-            "Para entender el peso de lo que está en juego en este episodio, ayuda mirar cómo funcionaban la vida diaria y las esperanzas religiosas en la Judea del siglo I. El pan era el alimento básico de cada día: tortas planas de cebada o trigo, cocidas en hornos de barro o sobre piedras calientes, que sostenían la fuerza física de familias campesinas y viajeros. Ayunar por un período prolongado, en cambio, era una práctica conocida en la tradición bíblica y del Segundo Templo para expresar humildad ante Dios, buscar dirección o prepararse antes de una tarea decisiva; un ayuno de cuarenta días supera por completo el margen habitual del cuerpo humano sin un sostén extraordinario.",
-            "En el mundo judío de aquella época convivían diversas formas de esperar al Mesías o a un profeta liberador. Muchos imaginaban una figura que traerá abundancia material inmediata, realizaría señales portentosas y visibles ante las autoridades y el pueblo en el centro religioso de Jerusalén, o quebraría el dominio político extranjero mediante un poder incontestable.",
-            "A la vez, el adversario aparece en el relato como un acusador o tentador (ho diábolos / Satanâs) que no se presenta con la caricatura medieval de cuernos y tridente, sino como una fuerza astuta que sabe citar la Escritura a conveniencia y ofrecer atajos de poder, prestigio y autosuficiencia. En la cultura del honor, el poder y la lealtad del siglo I, la propuesta de obtener reinos y gloria a cambio de postrarse en reverencia (proskynéō) toca el núcleo mismo de a quién se le debe lealtad absoluta."
-          ]
-        },
-        {
-          "id": "contexto-v1-bloque-4",
-          "label": "La sombra de Israel en el desierto y el horizonte adámico",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [
-            "Detrás de cada palabra de este episodio resuena con fuerza la memoria de las Escrituras de Israel, especialmente el libro de Deuteronomio. Durante cuarenta años en el desierto, el pueblo de Israel había sido probado en su confianza en Dios: tuvo hambre y recibió el maná, exigió agua poniendo a prueba la presencia de Dios en Masá y cayó en la tentación de buscar otros dioses. Donde el antiguo Israel tropezó y murmuró, Jesús atraviesa cuarenta días y responde apelando justamente a las enseñanzas de Deuteronomio sobre depender de la palabra de Dios, no forzar su mano y adorarlo solo a Él.",
-            "También resuenan en el fondo las figuras de Moisés y Elías, quienes pasaron cuarenta días y cuarenta noches sin comer en entornos desérticos antes de momentos decisivos de encuentro con Dios y renovación de su llamado. Esa resonancia conecta a Jesús con la gran línea profética y de pacto de las Escrituras, mostrando que su camino no nace de la improvisación sino de una historia larga de promesas.",
-            "Y, al sumar la perspectiva de los tres Evangelios, el horizonte se abre aún más. En Marcos, el desierto muestra desde el inicio a Jesús enfrentando un terreno áspero y hostil, habitado por fieras y acompañado por ángeles; en Lucas, el vínculo con Adán amplía el alcance de la escena a toda la humanidad, mientras el cierre anuncia que el adversario se retira solo «hasta un tiempo oportuno», dejando claro que esta prueba inaugura un combate que acompañará todo el ministerio hasta la cruz."
-          ]
-        }
-      ],
       "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-contexto.webp"
     }
   ],
   "central": [
     {
-      "id": "exe-mrk-1-3",
+      "id": "tentacion-de-jesus-exegesis",
       "title": "El Hijo de Dios frente al adversario",
       "type": "exegesis",
-      "sections": [
-        {
-          "id": "espiritu",
-          "label": "El Espíritu y la filiación",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-espiritu"
-        },
-        {
-          "id": "tentacion",
-          "label": "Cuarenta días frente al adversario",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-tentacion"
-        },
-        {
-          "id": "pan",
-          "label": "Las piedras y el pan",
-          "reference": "Mateo 4:3–4; Lucas 4:3–4",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-pan"
-        },
-        {
-          "id": "templo",
-          "label": "El templo y la confianza",
-          "reference": "Mateo 4:5–7; Lucas 4:9–12",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-templo"
-        },
-        {
-          "id": "reinos",
-          "label": "Los reinos y la adoración",
-          "reference": "Mateo 4:8–10; Lucas 4:5–8",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-reinos"
-        },
-        {
-          "id": "fieras",
-          "label": "Las fieras y los ángeles",
-          "reference": "Marcos 1:13; Mateo 4:11",
-          "paragraphs": [],
-          "editorialId": "exe-mrk-1-3-fieras"
-        },
-        {
-          "id": "conclusion",
-          "label": "La partida del adversario",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-conclusion"
-        },
-        {
-          "id": "sintesis",
-          "label": "Síntesis exegética",
-          "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-sintesis"
-        },
-        {
-          "id": "fuentes",
-          "label": "Fuentes y verificación",
-          "paragraphs": [],
-          "editorialId": "exe-tentacion-fuentes"
-        }
-      ],
       "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-exegesis.webp"
-    },
-    {
-      "id": "rve-mrk-1-3-01",
-      "title": "El desierto de Judea",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-01.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-01.png",
-        "alt": "El desierto de Judea. Paisaje y mapa regional esquemático; el lugar exacto de la tentación es desconocido. El Jordán desemboca al norte del mar Muerto, sin salida fluvial al sur. Los datos ambientales son modernos.",
-        "reference": "Marcos 1:12–13",
-        "description": "Paisaje y mapa regional esquemático; el lugar exacto de la tentación es desconocido. El Jordán desemboca al norte del mar Muerto, sin salida fluvial al sur. Los datos ambientales son modernos.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Paisaje y mapa regional esquemático; el lugar exacto de la tentación es desconocido. El Jordán desemboca al norte del mar Muerto, sin salida fluvial al sur. Los datos ambientales son modernos.</p><h3>Fuentes de apoyo</h3><p>Marcos 1:12–13; contexto geográfico del estudio.</p><p>Consultar también las fuentes de Contexto y Exégesis del bloque. Reconstrucción artística generada mediante IA; recurso visual aprobado.</p>"
-      }
-    },
-    {
-      "id": "rve-mrk-1-3-02",
-      "title": "Del bautismo a la proclamación",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-02.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-02.png",
-        "alt": "Del bautismo a la proclamación. Secuencia narrativa del bautismo, la prueba y la proclamación del Reino.",
-        "reference": "Marcos 1:9–15",
-        "description": "Secuencia narrativa del bautismo, la prueba y la proclamación del Reino.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Secuencia narrativa del bautismo, la prueba y la proclamación del Reino.</p><h3>Fuentes de apoyo</h3><p>Marcos 1:9–15.</p><p>Consultar también las fuentes de Contexto y Exégesis del bloque. Reconstrucción artística generada mediante IA; recurso visual aprobado.</p>"
-      }
-    },
-    {
-      "id": "rve-mrk-1-3-03",
-      "title": "Cuarenta días, cuarenta años",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-03.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-03.png",
-        "alt": "Cuarenta días, cuarenta años. Paralelos con Moisés, Israel y Elías: posibles ecos interpretativos, no equivalencias explícitas.",
-        "reference": "Marcos 1:12–13",
-        "description": "Paralelos con Moisés, Israel y Elías: posibles ecos interpretativos, no equivalencias explícitas.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Paralelos con Moisés, Israel y Elías: posibles ecos interpretativos, no equivalencias explícitas.</p><h3>Fuentes de apoyo</h3><p>Éxodo 24:18; Deuteronomio 8:2; 1 Reyes 19:8; Marcos 1:13.</p><p>Relacionar las respuestas de Mateo 4:4,7,10 y Lucas 4:4,8,12 con Deuteronomio 6–8. Las alusiones a Moisés y Elías son paralelos interpretativos. Consultar fuentes de Contexto y Exégesis del bloque. Reconstrucción artística generada mediante IA; recurso visual aprobado.</p>"
-      }
-    },
-    {
-      "id": "rve-mrk-1-3-05",
-      "title": "La tentación en los tres evangelios",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-05.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-05.png",
-        "alt": "La tentación en los tres evangelios. Comparación sinóptica. Los guiones indican ausencia de mención, no negación. Mateo: pan, templo, reinos; Lucas: pan, reinos, templo.",
-        "reference": "Mateo 4:1–11; Marcos 1:12–13; Lucas 4:1–13",
-        "description": "Comparación sinóptica. Los guiones indican ausencia de mención, no negación. Mateo: pan, templo, reinos; Lucas: pan, reinos, templo.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Comparación sinóptica. Los guiones indican ausencia de mención, no negación. Mateo: pan, templo, reinos; Lucas: pan, reinos, templo.</p><h3>Fuentes de apoyo</h3><p>Marcos 1:12–13; Mateo 4:1–11; Lucas 4:1–13.</p><p>Consultar también las fuentes de Contexto y Exégesis del bloque. Reconstrucción artística generada mediante IA; recurso visual aprobado.</p>"
-      }
-    },
-    {
-      "id": "rve-tentacion-06",
-      "title": "No solo de pan vivirá el hombre",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-06.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-06.png",
-        "alt": "No solo de pan vivirá el hombre. El hambre de Jesús es real. El tentador propone convertir piedras en pan; Jesús responde desde Deuteronomio 8:3 y recuerda la experiencia del maná de Israel. No rechaza el alimento sino la propuesta del adversario.",
-        "reference": "Mateo 4:3–4; Lucas 4:3–4",
-        "description": "El hambre de Jesús es real. El tentador propone convertir piedras en pan; Jesús responde desde Deuteronomio 8:3 y recuerda la experiencia del maná de Israel. No rechaza el alimento sino la propuesta del adversario.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>El hambre de Jesús es real. El tentador propone convertir piedras en pan; Jesús responde desde Deuteronomio 8:3 y recuerda la experiencia del maná de Israel. No rechaza el alimento sino la propuesta del adversario.</p><h3>Fuentes y referencias</h3><p>Mateo 4:2–4; Lucas 4:2–4; Éxodo 16; Deuteronomio 8:1–5.</p><p>Escena artística: el aspecto del tentador y el emplazamiento exacto no están descritos. La transformación de piedras no ocurrió.</p><p>Ilustración generada mediante IA; consultar también las fuentes del estudio integral.</p>"
-      }
-    },
-    {
-      "id": "rve-tentacion-07",
-      "title": "No tentarás al Señor tu Dios",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-07.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-07.png",
-        "alt": "No tentarás al Señor tu Dios. Escena interpretativa y reconstrucción ilustrativa del templo herodiano; la ubicación precisa del pináculo es desconocida y los patios se representan esquemáticamente, no como plano arqueológico. La promesa del Salmo 91 no justifica exigir una demostración de protección.",
-        "reference": "Mateo 4:5–7; Lucas 4:9–12",
-        "description": "Escena interpretativa y reconstrucción ilustrativa del templo herodiano; la ubicación precisa del pináculo es desconocida y los patios se representan esquemáticamente, no como plano arqueológico. La promesa del Salmo 91 no justifica exigir una demostración de protección.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Escena interpretativa y reconstrucción ilustrativa del templo herodiano; la ubicación precisa del pináculo es desconocida y los patios se representan esquemáticamente, no como plano arqueológico. La promesa del Salmo 91 no justifica exigir una demostración de protección.</p><h3>Fuentes y referencias</h3><p>Mateo 4:5–7; Lucas 4:9–12; Salmo 91:11–12; Deuteronomio 6:16; Éxodo 17:1–7. Referencias de reconstrucción: Leen Ritmeyer; Ehud Netzer; Modelo de Jerusalén del Segundo Templo (Museo de Israel).</p><p>Reconstrucción artística ilustrativa: no utilizar la distribución de patios ni la posición del pináculo como plano histórico exacto.</p><p>Ilustración generada mediante IA; consultar también las fuentes del estudio integral.</p>"
-      }
-    },
-    {
-      "id": "rve-tentacion-08",
-      "title": "Al Señor tu Dios adorarás",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-08.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-08.png",
-        "alt": "Al Señor tu Dios adorarás. Oferta de autoridad y gloria a cambio de adoración. La autoridad que el adversario afirma poseer es su pretensión y el relato no confirma por completo su alcance. Jesús sostiene la adoración exclusiva a Dios.",
-        "reference": "Mateo 4:8–10; Lucas 4:5–8",
-        "description": "Oferta de autoridad y gloria a cambio de adoración. La autoridad que el adversario afirma poseer es su pretensión y el relato no confirma por completo su alcance. Jesús sostiene la adoración exclusiva a Dios.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Oferta de autoridad y gloria a cambio de adoración. La autoridad que el adversario afirma poseer es su pretensión y el relato no confirma por completo su alcance. Jesús sostiene la adoración exclusiva a Dios.</p><h3>Fuentes y referencias</h3><p>Mateo 4:8–10; Lucas 4:5–8; Deuteronomio 6:10–15; Mateo 28:18; Lucas 24:26.</p><p>Representación conceptual de los reinos; no identifica una montaña real ni el mecanismo de la visión. El símbolo de adoración no describe un acto realizado por Jesús.</p><p>Ilustración generada mediante IA; consultar también las fuentes del estudio integral.</p>"
-      }
-    },
-    {
-      "id": "rve-mrk-1-3-04",
-      "title": "Entre las fieras y los ángeles",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-04.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/marcos-01-03-rve-04.png",
-        "alt": "Entre las fieras y los ángeles. Marcos no especifica especies, ataques, apariencia de Satanás ni alimentos entregados por los ángeles. Las conexiones intertextuales son propuestas interpretativas.",
-        "reference": "Marcos 1:12–13",
-        "description": "Marcos no especifica especies, ataques, apariencia de Satanás ni alimentos entregados por los ángeles. Las conexiones intertextuales son propuestas interpretativas.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Marcos no especifica especies, ataques, apariencia de Satanás ni alimentos entregados por los ángeles. Las conexiones intertextuales son propuestas interpretativas.</p><h3>Fuentes de apoyo</h3><p>Marcos 1:12–13; Heil (2006), CBQ 68, 63–78; Atkins (2024), DOI 10.1177/0142064X231211524.</p><p>Marcos no precisa cuándo comenzaba el servicio angelical; Mateo 4:11 lo sitúa al concluir las tentaciones. Consultar fuentes de Contexto y Exégesis del bloque. Reconstrucción artística generada mediante IA; recurso visual aprobado.</p>"
-      }
-    },
-    {
-      "id": "rve-tentacion-09",
-      "title": "Jesús y las Escrituras en el desierto",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-09.png",
-      "visual": {
-        "src": "/biblia-visual-interactiva/visuales/tentacion-de-jesus-rve-09.png",
-        "alt": "Jesús y las Escrituras en el desierto. Comparación intertextual: hambre y maná (dependencia), Masah (confianza), advertencia contra la idolatría (adoración exclusiva). Jesús responde con Deuteronomio en las tres ocasiones.",
-        "reference": "Deuteronomio 6–8; Mateo 4:1–11; Lucas 4:1–13",
-        "description": "Comparación intertextual: hambre y maná (dependencia), Masah (confianza), advertencia contra la idolatría (adoración exclusiva). Jesús responde con Deuteronomio en las tres ocasiones.",
-        "infoHtml": "<h3>Clave de lectura</h3><p>Comparación intertextual: hambre y maná (dependencia), Masah (confianza), advertencia contra la idolatría (adoración exclusiva). Jesús responde con Deuteronomio en las tres ocasiones.</p><h3>Fuentes y referencias</h3><p>Éxodo 16–17; Deuteronomio 6:10–16; 8:1–5; Mateo 4:1–11; Lucas 4:1–13.</p><p>Orden expositivo de Mateo: Lucas presenta las dos últimas tentaciones en orden inverso. Las escenas de Israel son ilustraciones, no reconstrucciones documentales.</p><p>Ilustración generada mediante IA; consultar también las fuentes del estudio integral.</p>"
-      }
     }
   ],
   "ensenanza": [
     {
-      "id": "ens-mrk-1-3",
+      "id": "tentacion-de-jesus-ensenanza",
       "title": "La fidelidad cuando llega la prueba",
       "type": "ensenanza",
-      "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-ensenanza.webp",
-      "editorialId": "ens-tentacion"
+      "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-ensenanza.webp"
     }
   ],
   "devocional": [
     {
-      "id": "dev-mrk-1-3",
+      "id": "tentacion-de-jesus-devocional",
       "title": "Amado, incluso en el desierto",
       "type": "devocional",
-      "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-devocional.webp",
-      "editorialId": "dev-tentacion"
+      "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-devocional.webp"
     }
   ]
 }

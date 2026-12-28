@@ -1,0 +1,39 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "tentacion-de-jesus-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "df4340e0badbacd7e0d1fb74fce10afddc729448911a4658df85b70e456117d7"
+    },
+    {
+      "id": "tentacion-de-jesus-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tarjetas",
+      "estado": "aprobado",
+      "sha256": "26df31b8febfaa01a0701a28c091d53970754a6d469a03f911758cacb5af9668"
+    },
+    {
+      "id": "tentacion-de-jesus-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "4b145f692b6ccb6daf95d4676efdd22768ab1f933d5fbd3c504286b662c76ca5"
+    },
+    {
+      "id": "tentacion-de-jesus-devocional",
+      "archivo": "devocional.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "72f93119a686d606f9fa1b2caba32da8e4148a6c8da01115b7b87252a8e2c2ed"
+    }
+  ]
+}

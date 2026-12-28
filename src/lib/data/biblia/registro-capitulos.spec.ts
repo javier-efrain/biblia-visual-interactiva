@@ -7,20 +7,20 @@ describe('Estudios compartidos', () => {
       const c = obtenerCapituloBVI(book,chapter)!;
       const b = c.blocks.find(x=>x.divisionId===id)!;
       expect(b.afterVerse).toBe(pos);
-      expect(b.central).toHaveLength(10);
-      expect(b.contexto?.[0].sections).toHaveLength(4);
-      expect(b.central?.[0].sections).toHaveLength(9);
-      expect(b.central?.filter(x=>x.type==='rve')).toHaveLength(9);
-      expect(b.ensenanza?.[0].editorialId).toBe('ens-tentacion');
-      expect(c.devotionals.find(x=>x.divisionId===id)?.devocional?.[0].editorialId).toBe('dev-tentacion');
-      expect(c.sections.find(x=>x.id===id)?.bannerImage).toBe('banners/marcos-01-03-banner.webp');
-      return {b,d:c.devotionals.find(x=>x.divisionId===id)!};
+      expect(b.contexto?.map(x=>x.id)).toEqual(['tentacion-de-jesus-contexto']);
+      expect(b.central?.filter(x=>x.type==='exegesis').map(x=>x.id)).toEqual(['tentacion-de-jesus-exegesis']);
+      expect(b.central?.every(x=>x.type==='exegesis'||(x.type==='rve'&&/^tentacion-de-jesus-rve-\d{2}$/.test(x.id)))).toBe(true);
+      expect(b.central?.filter(x=>x.type==='rve').every(x=>x.visual?.src.startsWith('/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/'))).toBe(true);
+      expect(b.ensenanza?.[0].id).toBe('tentacion-de-jesus-ensenanza');
+      expect(c.devotionals.find(x=>x.divisionId===id)?.devocional?.[0].id).toBe('tentacion-de-jesus-devocional');
+      return {b,d:c.devotionals.find(x=>x.divisionId===id)!,banner:c.sections.find(x=>x.id===id)?.bannerImage};
     });
     for (const x of bloques) {
       expect(x.b.contexto).toBe(bloques[0].b.contexto);
       expect(x.b.central).toBe(bloques[0].b.central);
       expect(x.b.ensenanza).toBe(bloques[0].b.ensenanza);
       expect(x.d.devocional).toBe(bloques[0].d.devocional);
+      expect(x.banner).toBe(bloques[0].banner);
     }
     expect(obtenerCapituloBVI('MRK',1)?.blocks.find(x=>x.divisionId==='mrk-1-1')).toBeDefined();
   });

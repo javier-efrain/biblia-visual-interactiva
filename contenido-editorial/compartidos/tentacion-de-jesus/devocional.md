@@ -1,43 +1,37 @@
 # Amado, incluso en el desierto
 
-Hay momentos en los que resulta fácil hablar del amor de Dios. Cuando las oraciones parecen encontrar respuesta, cuando las puertas se abren y cuando el futuro despierta esperanza. Pero ¿qué sucede cuando las circunstancias cambian y aquello que antes parecía tan claro comienza a llenarse de incertidumbre?
+Marcos 1:9–13; Mateo 4:1–11; Lucas 4:1–13.
 
-Entre el bautismo de Jesús y su permanencia en el desierto hay un contraste que merece nuestra atención. Junto al Jordán, el Padre lo identifica como su Hijo amado. Inmediatamente después, el Espíritu lo impulsa hacia un lugar apartado, donde permanece cuarenta días y enfrenta la tentación de Satanás (Marcos 1:9–13).
+Hay días en los que una sola noticia puede cambiar nuestra manera de mirar el futuro. Lo que ayer parecía seguro hoy se llena de preguntas. Y, en medio de esa incertidumbre, quizás surja una inquietud que nos cuesta expresar: ¿Dios sigue estando cerca de mí?
 
-El paisaje cambia, pero la identidad de Jesús permanece.
+Entre el bautismo de Jesús y su entrada al desierto hay un contraste hermoso. Junto al Jordán, el Padre declara que Jesús es su Hijo amado. Inmediatamente después, el Espíritu lo conduce a un lugar apartado, donde enfrenta la tentación.
 
-Marcos no registra otra declaración del Padre durante esos cuarenta días. Tampoco describe las emociones de Jesús ni nos permite reconstruir cada momento de aquella experiencia. Sin embargo, sabemos quién es el que está en el desierto: el mismo Hijo amado que acaba de salir de las aguas del Jordán.
+El paisaje cambia, pero su identidad permanece.
 
-Quizás una de las dificultades más profundas de nuestras propias temporadas de incertidumbre sea que comenzamos a interpretar el carácter de Dios a partir de lo que nos sucede. Cuando algo duele, nos preguntamos si todavía somos importantes para él. Cuando una oración parece no encontrar respuesta, podemos llegar a pensar que nuestra relación con Dios se ha deteriorado.
+Marcos no registra una nueva declaración del Padre durante aquellos cuarenta días. Sin embargo, quien está en el desierto sigue siendo el mismo Hijo amado que salió de las aguas del Jordán.
 
-La experiencia de Jesús no significa que cada dificultad nuestra haya sido enviada por el Espíritu. Tampoco somos hijos de Dios del mismo modo en que Jesús es el Hijo. Pero, por medio de Cristo, hemos recibido la adopción y podemos acercarnos al Padre como sus hijos (Gálatas 4:4–7). Nuestra esperanza descansa en esa relación de gracia, no en nuestra capacidad de interpretar correctamente cada acontecimiento.
+Cuánto nos cuesta recordar esto cuando nuestras propias circunstancias cambian. A veces comenzamos a medir el amor de Dios por las noticias que recibimos, las oraciones que encuentran respuesta o las puertas que se abren. Y cuando las cosas no salen como esperábamos, nos preguntamos si todavía podemos descansar en ese amor.
 
-Mateo y Lucas nos permiten detenernos un poco más en aquella experiencia. Jesús tiene hambre, y el adversario introduce su propuesta con una referencia a su identidad: si eres Hijo de Dios, convierte las piedras en pan (Mateo 4:3–4; Lucas 4:3–4). Jesús no necesita demostrar quién es satisfaciendo aquella exigencia. Responde desde Deuteronomio 8:3, recordando que la vida depende de Dios.
+Nuestra relación con el Padre no es idéntica a la de Jesús, pero por medio de Cristo hemos recibido la adopción como hijos de Dios (Gálatas 4:4–7). No tenemos que ganarnos un lugar en su familia demostrando que somos suficientemente fuertes.
 
-A veces también nosotros quisiéramos encontrar una prueba visible de que somos amados. Una respuesta concreta, una puerta que se abra, una noticia que nos permita descansar. No hay nada malo en desear alivio. Pero ¿qué ocurre cuando ese alivio tarda? En el templo, Jesús se niega a convertir la promesa de protección del Salmo 91 en una exigencia dirigida a Dios (Mateo 4:5–7). Su confianza no depende de provocar una demostración extraordinaria.
+Hay otro detalle precioso en el relato de Marcos: en aquel escenario de soledad, entre las fieras y la oposición del adversario, los ángeles servían a Jesús. No sabemos exactamente cómo lo asistieron, pero el evangelista no deja que la última imagen del desierto sea únicamente la del peligro.
 
-Y cuando se le ofrecen los reinos del mundo a cambio de adoración, Jesús permanece fiel al Padre (Mateo 4:8–10; Lucas 4:5–8). Qué valioso es contemplar al Hijo que no abandona su comunión con el Padre ante ninguna de aquellas propuestas. Nuestra relación con Dios tampoco tiene que convertirse en una negociación en la que lo buscamos únicamente por aquello que esperamos recibir de él.
+Quizás hoy te cueste reconocer de qué manera Dios está obrando. Tal vez llevás tiempo orando por algo que permanece sin respuesta. No necesitás inventar una explicación para lo que no comprendés. Podés llevar esa incertidumbre a la oración.
 
-Hay otro detalle hermoso en el breve relato de Marcos. Mientras menciona al adversario y a los animales salvajes, también nos dice que los ángeles servían a Jesús. No conocemos la naturaleza de aquel servicio, pero la escena no está definida únicamente por la oposición. También está presente la asistencia divina.
+Hebreos 4:15–16 nos recuerda que Jesús conoce la realidad de la tentación y puede compadecerse de nuestras debilidades. Por eso somos invitados a acercarnos al trono de la gracia con confianza.
 
-Mateo también relata que los ángeles se acercaron a servirle después de la partida del tentador (4:11). Lucas, por su parte, recuerda que el adversario se retiró hasta una ocasión oportuna y que Jesús regresó a Galilea en el poder del Espíritu (4:13–14). La salida del desierto no significa que toda oposición haya terminado. El camino del Hijo continúa.
+Imaginá lo que significa poder presentarte delante del Padre sin tener que ordenar primero todas tus emociones. Podés hablarle del cansancio que te cuesta admitir, de aquello que temés perder y de las preguntas que todavía no tienen respuesta.
 
-Tal vez hoy no puedas reconocer de qué manera Dios está obrando en tu vida. Quizás llevás tiempo orando por una situación que permanece sin cambios. No hace falta inventar explicaciones para aquello que no comprendés ni llamar milagro a cada pequeño acontecimiento. Podés presentarte delante de Dios con tus preguntas, incluso cuando no sabés qué palabras utilizar.
+El desierto de Jesús no nos promete que nuestras dificultades terminarán mañana. Pero Romanos 8:35–39 nos recuerda que ni la angustia ni la tribulación pueden separarnos del amor de Dios en Cristo.
 
-Hebreos 4:15–16 nos recuerda que tenemos un sumo sacerdote capaz de compadecerse de nuestras debilidades, porque fue tentado sin pecado. Por eso podemos acercarnos al trono de la gracia con confianza. La invitación no depende de que hayamos resuelto nuestros conflictos ni de que nuestras emociones estén en orden.
-
-Qué distinto sería nuestro tiempo de oración si dejáramos de sentir que debemos llegar ante Dios con todas las respuestas. Podemos hablarle del cansancio que nos cuesta reconocer, de las dudas que preferimos guardar y de las tentaciones que nos avergüenza admitir. Cristo no desconoce la realidad de la prueba.
-
-Quizás el desierto que estás atravesando no termine mañana. Este pasaje no nos promete que cada dificultad tendrá una solución inmediata. Pero Romanos 8:35–39 nos recuerda que ni la tribulación ni la angustia pueden separarnos del amor de Dios en Cristo.
-
-No necesitás esperar a que cambien tus circunstancias para buscar su presencia. Podés acercarte a él hoy, tal como estás, confiando en que tu esperanza no descansa en la tranquilidad del camino, sino en aquel que te abrió el acceso al Padre.
+Hoy no necesitás esperar a que cambie el paisaje para acercarte al Padre. Tu esperanza descansa en Cristo, quien te abrió el camino hacia él.
 
 ## Para meditar
 
-- ¿Qué circunstancia está influyendo más de lo que quisiera en mi manera de percibir el amor de Dios?
-- ¿Qué preocupación o tentación me cuesta presentar sinceramente delante del Padre?
-- ¿Cómo cambia mi manera de acercarme a Dios saber que Cristo comprende la realidad de la prueba?
+- ¿Qué circunstancia está condicionando mi manera de percibir el amor de Dios?
+- ¿Qué preocupación me cuesta compartir sinceramente con el Padre?
+- ¿Cómo cambiaría mi oración si recordara que Jesús comprende mis debilidades?
 
 ## Oración
 
-Padre, hay situaciones que no comprendo y momentos en los que me cuesta reconocer tu amor. Ayudame a no medir tu fidelidad únicamente por lo que sucede a mi alrededor. Gracias porque, por medio de Jesús, puedo acercarme a vos con mis preguntas y debilidades. Enseñame a descansar en tu gracia, a confiar en tu carácter y a permanecer cerca de vos aun cuando el camino sea difícil. Amén.
+Padre, gracias porque puedo acercarme a vos por medio de Jesús. Ayudame a descansar en tu amor aun cuando no comprenda lo que sucede. Recibí mis preguntas, mis temores y mi cansancio. Enseñame a buscar tu presencia sin esperar a que todo esté resuelto. Amén.
