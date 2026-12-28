@@ -1,0 +1,118 @@
+{
+  "id": "testimonio-juan-cordero-de-dios",
+  "study": "BVI Etapa 2B · Estudio 08",
+  "reference": "Juan 1:29–34",
+  "date": "2026-12-28",
+  "format": "webp95",
+  "quality": 95,
+  "zip": {
+    "filename": "testimonio-juan-cordero-de-dios-rve-banner-webp95.zip",
+    "bytes": 3851038,
+    "sha256": "711585da49bec93072ab025d2c8cce6f7052173b157214361766fc576d927d4f"
+  },
+  "files": [
+    {
+      "role": "banner",
+      "title": "He aquí el Cordero de Dios",
+      "reference": "Juan 1:29–34",
+      "original": "banner.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/banner.webp",
+      "bytes": 519900,
+      "sha256": "19ab9942303209d5ec368923224e67189c4ec4c5674e09d6ae54e16b0b0143a5",
+      "width": 2172,
+      "height": 724,
+      "source_png": {
+        "filename": "exec-642a0b45-76a9-4f81-9a12-3c124cd8639f.png",
+        "bytes": 2667875,
+        "sha256": "fe093f029fe6e4e499ad50f8bbbc8ae16a3810f94dafb2770de7176cd9152d95"
+      },
+      "psnr_db": 39.89
+    },
+    {
+      "role": "rve-01",
+      "title": "Del bautismo al testimonio",
+      "reference": "Juan 1:29–34",
+      "original": "rve-01.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-01.webp",
+      "bytes": 771202,
+      "sha256": "3610ee12aa4ecfa885ddcaa0418d78c191cfdb2d49f205e086a4ebb13f5739cc",
+      "width": 1536,
+      "height": 1024,
+      "source_png": {
+        "filename": "exec-d64a2a6e-1f6d-4d4e-9bb4-199c018d6489.png",
+        "bytes": 3294410,
+        "sha256": "3d88db83854ae278b2dfff0ffa6eda3d1c36aea974bad4a369c0521a6cf5f532"
+      },
+      "psnr_db": 35.08
+    },
+    {
+      "role": "rve-02",
+      "title": "El Cordero de Dios: cuatro antecedentes bíblicos",
+      "reference": "Juan 1:29",
+      "original": "rve-02.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-02.webp",
+      "bytes": 713948,
+      "sha256": "9d4fd88dd90eb6a65e251f4fb953046b4488060f92226b44f9c7f7acfcf88e00",
+      "width": 1536,
+      "height": 1024,
+      "source_png": {
+        "filename": "exec-5cd99415-710f-409e-baca-fbd7da6058b3.png",
+        "bytes": 3155585,
+        "sha256": "5d9d6e2d64fd5515de2c708255a5ca89d5a56b4e6feb182baea33e0fd824e994"
+      },
+      "psnr_db": 38.04
+    },
+    {
+      "role": "rve-03",
+      "title": "Jesús, el que quita el pecado",
+      "reference": "Juan 1:29",
+      "original": "rve-03.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-03.webp",
+      "bytes": 765640,
+      "sha256": "c00435d9e7570e14274901f30a69855b0bf0dbcd18eef23a0086d90f1622fcab",
+      "width": 1536,
+      "height": 1024,
+      "source_png": {
+        "filename": "exec-c440cce6-0eee-4376-8b60-e93247207a2b.png",
+        "bytes": 3312000,
+        "sha256": "70b5649691ba9a2bc8f211c6675c45ea2de96365706ea0a706ea824c23fa7452"
+      },
+      "psnr_db": 36.87
+    },
+    {
+      "role": "rve-04",
+      "title": "Antes que Juan",
+      "reference": "Juan 1:30",
+      "original": "rve-04.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-04.webp",
+      "bytes": 620326,
+      "sha256": "05964205090b70c60114e33c8b456f27e4f8acb76e2717474f08dda5910a07ea",
+      "width": 1536,
+      "height": 1024,
+      "source_png": {
+        "filename": "exec-ff4d53cc-a207-4279-b086-28feebba309a.png",
+        "bytes": 2891999,
+        "sha256": "b51ec1be6dd9f8866f3cb47d107170e10d51c4b3bfa5839c22b2583df723d45d"
+      },
+      "psnr_db": 36.81
+    },
+    {
+      "role": "rve-05",
+      "title": "El Espíritu que permanece (versión corregida, vasija de agua)",
+      "reference": "Juan 1:32–34",
+      "original": "rve-05.webp",
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-05.webp",
+      "bytes": 459412,
+      "sha256": "abc9870fb498ceb4f1aaeefb4287a5534e2e2d7d6742f53d210ddac427275c23",
+      "width": 1536,
+      "height": 1024,
+      "source_png": {
+        "filename": "exec-3a8b4261-59fe-4bb9-9486-ca611577448a.png",
+        "bytes": 2305452,
+        "sha256": "3d95dd7c8129bfd2f23c8bf93389c20cb835f03cbfb2214c54f8255100ef2866"
+      },
+      "psnr_db": 35.32
+    }
+  ],
+  "status": "Seis imágenes aprobadas; ZIP plano verificado; sin manifiesto interno ni versión descartada de RVE 05. Pendiente carga e integración."
+}
