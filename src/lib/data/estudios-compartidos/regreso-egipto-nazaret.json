@@ -20,6 +20,44 @@
       "id": "regreso-egipto-nazaret-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "regreso-egipto-nazaret-rve-01",
+      "title": "Regreso de Egipto y reino dividido",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-01.webp",
+        "alt": "Regreso de Egipto y reino dividido. Mapa histórico y experiencial del corredor ilustrativo entre Egipto y Galilea, las jurisdicciones tras la muerte de Herodes y las razones del establecimiento en Nazaret; distingue las distancias parciales y la incertidumbre del itinerario.",
+        "description": "Mapa histórico y experiencial del corredor ilustrativo entre Egipto y Galilea, las jurisdicciones tras la muerte de Herodes y las razones del establecimiento en Nazaret; distingue las distancias parciales y la incertidumbre del itinerario.",
+        "reference": "Mateo 2:19–23; Lucas 2:39"
+      }
+    },
+    {
+      "id": "regreso-egipto-nazaret-rve-02",
+      "title": "Jesús y Moisés: dos regresos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-02.webp",
+        "alt": "Jesús y Moisés: dos regresos. Comparación de los regresos de Moisés y Jesús, con el eco de Éxodo 4:19 en Mateo 2:20 y las diferencias entre sus respectivas misiones.",
+        "description": "Comparación de los regresos de Moisés y Jesús, con el eco de Éxodo 4:19 en Mateo 2:20 y las diferencias entre sus respectivas misiones.",
+        "reference": "Éxodo 4:19–20; Mateo 2:19–21"
+      }
+    },
+    {
+      "id": "regreso-egipto-nazaret-rve-03",
+      "title": "¿Por qué sería llamado Nazareno?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/regreso-egipto-nazaret/rve-03.webp",
+        "alt": "¿Por qué sería llamado Nazareno?. Tres interpretaciones posibles de la fórmula profética de Mateo: el retoño davídico, la consagración y la humildad y el rechazo. Distingue el gentilicio de Nazaret del nazareato y conserva la incertidumbre sobre la referencia profética exacta.",
+        "description": "Tres interpretaciones posibles de la fórmula profética de Mateo: el retoño davídico, la consagración y la humildad y el rechazo. Distingue el gentilicio de Nazaret del nazareato y conserva la incertidumbre sobre la referencia profética exacta.",
+        "reference": "Mateo 2:23; Isaías 11:1; Jueces 13:5; Isaías 53:2–3; Juan 1:46"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/regreso-egipto-nazaret/banner.webp",
+  "bannerConTitulo": true
 }

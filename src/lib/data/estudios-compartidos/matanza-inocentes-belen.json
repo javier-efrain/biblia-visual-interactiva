@@ -13,6 +13,51 @@
       "id": "matanza-inocentes-belen-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "matanza-inocentes-belen-rve-01",
+      "title": "Herodes el Grande: poder y tiranía",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-01.webp",
+        "alt": "Herodes el Grande: poder y tiranía. Perfil histórico de Herodes, relación política con Roma y estimaciones demográficas no confirmadas.",
+        "description": "Perfil histórico de Herodes, relación política con Roma y estimaciones demográficas no confirmadas.",
+        "reference": "Mateo 2:16–18"
+      }
+    },
+    {
+      "id": "matanza-inocentes-belen-rve-02",
+      "title": "Belén y la evidencia histórica",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-02.webp",
+        "alt": "Belén y la evidencia histórica. Reconstrucción artística, demografía debatida y límites de la corroboración histórica.",
+        "description": "Reconstrucción artística, demografía debatida y límites de la corroboración histórica.",
+        "reference": "Mateo 2:16–18"
+      }
+    },
+    {
+      "id": "matanza-inocentes-belen-rve-03",
+      "title": "Raquel llora por sus hijos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/matanza-inocentes-belen/rve-03.webp",
+        "alt": "Raquel llora por sus hijos. Comparación intertextual del lamento de Jeremías y Mateo y de la esperanza de restauración.",
+        "description": "Comparación intertextual del lamento de Jeremías y Mateo y de la esperanza de restauración.",
+        "reference": "Mateo 2:17–18; Jeremías 31:15–17"
+      }
     }
-  ]
+  ],
+  "ensenanza": [
+    {
+      "id": "matanza-inocentes-belen-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "bannerImage": "images/estudios/matanza-inocentes-belen/banner.webp",
+  "bannerConTitulo": true
 }
