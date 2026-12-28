@@ -48,3 +48,10 @@
 ## RVE 03 — Un acontecimiento, tres evangelios: investigación completada — 28/12/2026
 - Investigación y propuesta en [investigacion-rve-03.md](investigacion-rve-03.md), commit `9334db24cbc60b57e2c64e2c251d6c3e5bf42b1a`. Recuperación exacta verificada. Cotejo de los tres sinópticos, núcleo compartido y matices: diálogo/justicia en Mateo, Nazaret y cielos rasgados en Marcos, oración/forma corporal en Lucas; contraste tercera/segunda persona y ausencia explícita de bautizador en Lc 3:21–22. No se afirma quién vio u oyó ni se deduce otro bautizador por el encarcelamiento narrado antes.
 - Una escena común y tres columnas diferenciadas, alrededor de 200 palabras. Pendiente aprobación de investigación/propuesta antes de crear exclusivamente el RVE 03. No se modificaron textos oficiales ni main.
+
+## RVE 03 — aprobación visual — 28/12/2026
+- Original PNG «Un acontecimiento, tres evangelios(1).png» aprobado expresamente (Library: libfile_3f137a9efa7c8191b8ad6c7ea6a1f456). Conservado para el lote, no optimizado ni integrado aún. Comparación en tres columnas cromáticas, una escena común, énfasis y voz de cada evangelio. El usuario valora el formato comparativo.
+
+## RVE 04 — Los cielos rasgados y el Espíritu sobre las aguas: investigación completada — 28/12/2026
+- Investigación y propuesta en [investigacion-rve-04.md](investigacion-rve-04.md), commit `e0a9c0528ff8ed47e3d02899cfb2afc9910cf422`. Recuperación exacta verificada. Eco probable Is 64:1 / Mc 1:10, eco posible Gn 1:2 / descenso del Espíritu, contexto judío 4Q521 (no evidencia de dependencia directa), comparación Mc 1:10 / 15:38 por schízō. Distinción explícita entre comparación como paloma, forma corporal en Lc y símbolo artístico. Fuentes Dennis 2022, Somov 2018, Moore 2021, Chamberlain 2016 y textos bíblicos.
+- Propuesta: escena principal con dos conexiones anteriores (Génesis e Isaías), panel de Qumrán y dos rasgamientos de Marcos. Entre 200–230 palabras; pendiente aprobación antes de generar exclusivamente RVE 04. No se modificaron textos oficiales ni main.
