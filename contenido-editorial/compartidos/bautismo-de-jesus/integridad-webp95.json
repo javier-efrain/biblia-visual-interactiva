@@ -1,0 +1,184 @@
+{
+  "study": "Etapa 2B · relato 07",
+  "id": "bautismo-de-jesus",
+  "pasajes": [
+    "Mateo 3:13–17",
+    "Marcos 1:9–11",
+    "Lucas 3:21–22"
+  ],
+  "title": "Bautismo de Jesús en el Jordán",
+  "tituloCronologico": "Bautismo de Jesús por Juan en el río Jordán",
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "calidad": 95,
+  "fecha": "2026-12-28",
+  "lote": "bautismo-de-jesus",
+  "zip": {
+    "file": "bautismo-de-jesus-rve-banner-webp95.zip",
+    "bytes": 4669784,
+    "sha256": "5a055e53b2f25b22a4df04796af8c8b7da6f7405d5f6ae058da36a4b44f99bc7",
+    "entries": 7
+  },
+  "imagenes": [
+    {
+      "role": "banner",
+      "file": "banner.webp",
+      "title": "Bautismo de Jesús en el Jordán",
+      "reference": "Mt 3:13–17; Mc 1:9–11; Lc 3:21–22",
+      "description": "Banner narrativo con título y tres referencias integradas.",
+      "bytes": 514976,
+      "sha256": "cc3a527f382819739bfd121c633ecc007111652e279750f6feb2f2b9fbf9be91",
+      "width": 2172,
+      "height": 724,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "Bautismo de Jesús en el Jordán(2).png",
+        "library_file_id": "libfile_c4082dfd1a948191b1fdca123cd55cf6",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_c4082dfd1a948191b1fdca123cd55cf6&account_id=personal",
+        "bytes": 2661046,
+        "sha256": "5d5318954bded6d478f67a2961bdc70cbc859c41b08f2fa271a5a31cb089d16a"
+      },
+      "psnr_db": 39.44
+    },
+    {
+      "role": "rve-01",
+      "file": "rve-01.webp",
+      "title": "De Nazaret al Jordán",
+      "reference": "Mc 1:9; Mt 3:13",
+      "description": "Mapa experiencial: corredor hipotético, entorno, distancias y localización tradicional del bautismo.",
+      "bytes": 797002,
+      "sha256": "b33ea046df7bcf98363add7392501a30458170c593cf60a4d7a3dcbe2044f400",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "De Nazaret al Jordán.png",
+        "library_file_id": "libfile_8fe17dc99c4c8191b663452a455ec744",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_8fe17dc99c4c8191b663452a455ec744&account_id=personal",
+        "bytes": 3325119,
+        "sha256": "c15c1add9abcd63dabfcac72e34844a01723170fa5b28ccef1b905e6fd5084dc"
+      },
+      "psnr_db": 34.02
+    },
+    {
+      "role": "rve-02",
+      "file": "rve-02.webp",
+      "title": "Jesús y Juan: cumplir toda justicia",
+      "reference": "Mt 3:13–15; 21:32",
+      "description": "Diálogo previo al bautismo y significado de cumplir toda justicia.",
+      "bytes": 709394,
+      "sha256": "f8f797a26909b52eb80a99f509ba6bbf379825c227ecbe8cfddd5f808745d02f",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "Jesús y Juan: cumplir toda justicia.png",
+        "library_file_id": "libfile_18113e4a03b48191b2f9cbbffb1e6431",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_18113e4a03b48191b2f9cbbffb1e6431&account_id=personal",
+        "bytes": 3117971,
+        "sha256": "abd1747e7ba6707ce0374a7470bf884fb68320b641eb68368cba2ba612a6f9f4"
+      },
+      "psnr_db": 36.16
+    },
+    {
+      "role": "rve-03",
+      "file": "rve-03.webp",
+      "title": "Un acontecimiento, tres evangelios",
+      "reference": "Mt 3:13–17; Mc 1:9–11; Lc 3:21–22",
+      "description": "Comparación sinóptica y matices propios de Mateo, Marcos y Lucas.",
+      "bytes": 614552,
+      "sha256": "51ba67084eeaacc80cf0772f676dc9f2c681cc0a5c94010a2980ae93e98c2ffe",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "Un acontecimiento, tres evangelios(1).png",
+        "library_file_id": "libfile_3f137a9efa7c8191b8ad6c7ea6a1f456",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_3f137a9efa7c8191b8ad6c7ea6a1f456&account_id=personal",
+        "bytes": 2913819,
+        "sha256": "02e2a81427f342e387f0647cc1cf2b546e53f8750b2e506a80f8483429f98145"
+      },
+      "psnr_db": 37.49
+    },
+    {
+      "role": "rve-04",
+      "file": "rve-04.webp",
+      "title": "Los cielos rasgados sobre el Jordán",
+      "reference": "Mc 1:10; 15:38; Is 64:1; Gn 1:2",
+      "description": "Descenso del Espíritu, ecos veterotestamentarios y dos rasgamientos en Marcos.",
+      "bytes": 737182,
+      "sha256": "11b4c276752256b30920af533b009e1a6f49762e2fceae3e84c7d32b35fb3ea8",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "Los cielos rasgados sobre el Jordán.png",
+        "library_file_id": "libfile_7e339289f9b08191af26fa68132018c2",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_7e339289f9b08191af26fa68132018c2&account_id=personal",
+        "bytes": 3230045,
+        "sha256": "f60aecad0e5c47522638790a39c0f96c2b7f674359045d112df588a92d74aafa"
+      },
+      "psnr_db": 35.79
+    },
+    {
+      "role": "rve-05",
+      "file": "rve-05.webp",
+      "title": "La voz del Padre: Rey y Siervo",
+      "reference": "Mt 3:17; Sal 2:7; Is 42:1–4; Mt 12:18–21",
+      "description": "Filiación real y Siervo, alusiones y matiz textual de Lucas.",
+      "bytes": 756310,
+      "sha256": "604477cee6a40e2010907b01dd962da53a5edeefe6069cccc453e1a84c56407d",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "La voz del Padre: Rey y Siervo.png",
+        "library_file_id": "libfile_67006f7d0bf481918c0b6894a7ba56d6",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_67006f7d0bf481918c0b6894a7ba56d6&account_id=personal",
+        "bytes": 3199933,
+        "sha256": "1a21d58d6b1170bc287243c09d51b4d81df187bb4228ed580b1c9cb95ff6013c"
+      },
+      "psnr_db": 34.0
+    },
+    {
+      "role": "rve-06",
+      "file": "rve-06.webp",
+      "title": "La identidad antes de la misión",
+      "reference": "Mt 3:17; 4:1,17; Gá 4:4–7; Ef 2:8–10",
+      "description": "Identidad, gracia, adopción, buenas obras y tres aplicaciones prácticas.",
+      "bytes": 538220,
+      "sha256": "287f26cfc91da398cef2856497fc5c093194fb44f967c77ddd13dae37e76af32",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "versión aprobada",
+        "format": "PNG",
+        "file": "La identidad antes de la misión.png",
+        "library_file_id": "libfile_4b16bcc1309c81919e716d72d3b350f7",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_4b16bcc1309c81919e716d72d3b350f7&account_id=personal",
+        "bytes": 2590459,
+        "sha256": "e0c6dd63a3287e7256829bec368f195c8c60a946fe72b94e53a01d84cfa88c98"
+      },
+      "psnr_db": 38.06
+    }
+  ],
+  "verificacion": {
+    "orig": "PNG originales locales generados, cotejados con metadata Library (nombre, ID, tamaño) y sellados; no se redescargaron binarios de Library.",
+    "derivados": "WebP calidad 95, resolución conservada, decodificación y PSNR comprobados.",
+    "zip": "CRC, nombres planos exclusivos, tamaño y SHA-256 de cada entrada comprobados.",
+    "integracion": "Pendiente de transferencia autorizada al laboratorio; prueba en visor móvil pendiente."
+  }
+}
