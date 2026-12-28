@@ -1,0 +1,9 @@
+# Cierre de la renovación editorial — tentacion-de-jesus · 28/12/2026
+
+Complemento de [PROGRESO.md del estudio](../../../../contenido-editorial/compartidos/tentacion-de-jesus/PROGRESO.md).
+
+- [Candidato y promoción](https://github.com/javier-efrain/biblia-visual-interactiva/pull/16), commit `c72a80015aa84792b76d908655f09c496c58930d` validado y promovido a develop por avance rápido sin force, desde `5579354206f513fd0a9aaaed332eadd8a14b878e`. Alcance: 24 archivos, todos del estudio, índice generado, división de Marcos sin override y prueba del registro de paralelos. El índice histórico conserva su blob.
+- [CI de candidato 52399981488](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52399981488): exitosa. Check 0 errores/0 advertencias Svelte; 33 pruebas editoriales y 6 Vitest aprobadas, build exitoso, 0 vulnerabilidades npm.
+- [Despliegue 52400224027](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52400224027): build y deploy concluidos con éxito sobre el commit integrado. Confirmados los originales recuperados byte por byte, los sellos SHA-256, los tres paralelos (mismas divisiones), ausencia de los nueve PNG retirados y ausencia de RVE históricos en el descriptor compartido. Main intacta (`903a89c91afa1fe9e4efe3573df42a7fba339212`).
+- Enseñanza y Devocional antiguos, banner y miniaturas conservados provisionalmente: se pidió decisión del usuario ante ausencia de esos textos nuevos en la carpeta. No se publicaron modificaciones oficiales.
+- Pendiente verificación visual del usuario en [laboratorio](https://javier-efrain.github.io/biblia-visual-interactiva/pruebas/) y aprobación del plan RVE. Propuesta: 1 mapa experiencial Jordán-desierto; 2 cuarenta días/años; 3 piedras/pan; 4 templo; 5 reinos; 6 fieras y ángeles; 7 comparación sinóptica. Investigación específica y generación secuenciales, una vez aprobada la planificación.
