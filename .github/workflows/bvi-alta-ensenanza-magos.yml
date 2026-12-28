@@ -1,0 +1,72 @@
+name: BVI alta de Enseñanza Mateo 2:1–12
+on:
+  push:
+    branches: [infra/alta-ensenanza-magos-20261227]
+    paths: ['.github/workflows/bvi-alta-ensenanza-magos.yml']
+permissions:
+  contents: write
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y webp zip unzip
+      - name: Alta selectiva de una sección editorial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin develop main
+          test "$(git rev-parse origin/develop)" = "6f669379b58cec75600d71329218999d64f9cb81"
+          test "$(git rev-parse origin/main)" = "903a89c91afa1fe9e4efe3573df42a7fba339212"
+          work="$RUNNER_TEMP/bvi-magos-ensenanza"
+          git worktree add --detach "$work" 6f669379b58cec75600d71329218999d64f9cb81
+          cat > "$RUNNER_TEMP/alta-ensenanza.cjs" <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),{createHash}=require('node:crypto'),{execFileSync}=require('node:child_process');
+          const id='visita-magos-oriente',role=id+'-ensenanza',dir='contenido-editorial/compartidos/'+id+'/',desc='src/lib/data/estudios-compartidos/'+id+'.json',manifest=dir+'formato23.json',newFile=dir+'ensenanza.md',progress=dir+'PROGRESO.md',idx='src/lib/data/editorial-generado/revisiones.json',orig='src/lib/data/editorial-generado/originales.json';
+          const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:67108864}).trim();
+          const hash=b=>createHash('sha256').update(b).digest('hex'),read=f=>JSON.parse(fs.readFileSync(f,'utf8')),save=(f,v)=>fs.writeFileSync(f,JSON.stringify(v,null,2)+'\n');
+          assert.equal(git('rev-parse','HEAD'),"6f669379b58cec75600d71329218999d64f9cb81");
+          assert.equal(git('rev-parse','HEAD:'+desc),"69b1cc62b176c63e4233cca32692a2d99796c2bb");
+          assert.equal(git('rev-parse','HEAD:'+manifest),"215e5476bc6a322c29c646f3644a0b2787cd3475");
+          assert.equal(git('rev-parse','HEAD:'+progress),"f2038e97832948c25dd8f8bfedce1f282f93e6a4");
+          const oldDesc=read(desc),oldMan=read(manifest),revs=read(idx),oldOrig=fs.readFileSync(orig);
+          assert.equal(oldDesc.id,id);assert.equal(oldDesc.central.filter(x=>x.type==='rve').length,4);assert.ok(oldDesc.bannerConTitulo===true);
+          assert.ok(!Object.hasOwn(oldDesc,'ensenanza')&&!fs.existsSync(newFile)&&!Object.hasOwn(revs,role));
+          assert.equal(oldMan.recursos.length,2);for(const e of oldMan.recursos){assert.ok(e.estado==='aprobado');assert.equal(hash(fs.readFileSync(dir+e.archivo)),e.sha256);}
+          const markdown=Buffer.from("CgojIyMjICoqMVwuIFZlcmRhZCB0ZW9sw7NnaWNhIGNlbnRyYWwqKgoKSmVzw7pzIGVzIGVsIHZlcmRhZGVybyBSZXkgcHJvbWV0aWRvIHF1ZSBkZXNib3JkYSBsYXMgZnJvbnRlcmFzIGRlIElzcmFlbCwgZGVzbnVkYSBsYSBoaXBvY3Jlc8OtYSBkZSB0b2RvIHBvZGVyIHRlcnJlbmFsIHkgY29udm9jYSBhIHVuYSBhZG9yYWNpw7NuIHF1ZSBleGlnZSBtb3ZpbWllbnRvLCBlbnRyZWdhIHkgY2FtYmlvIGRlIHJ1bWJvLgoKKiBMYSBiw7pzcXVlZGEgcmVhbCBkZSBEaW9zIHB1ZWRlIHJvbXBlciBjZXJjb3MgY3VsdHVyYWxlcyB5IGdlb2dyw6FmaWNvcyBhbnRlcyBxdWUgbGEgcnV0aW5hIHJlbGlnaW9zYSBkZSBxdWllbmVzIHlhIHRpZW5lbiBlbCB0ZXh0byBhIG1hbm8uICAKKiBDb25vY2VyIGxhIEVzY3JpdHVyYSBzaW4gY2FtaW5hciBoYWNpYSBzdSBjdW1wbGltaWVudG8gZXhwb25lIHVuYSBkaXN0YW5jaWEgcGVsaWdyb3NhIGVudHJlIGxhIGVydWRpY2nDs24geSBsYSBvYmVkaWVuY2lhLiAgCiogRWwgbGVuZ3VhamUgcmVsaWdpb3NvIHZhY8OtbyDigJRjb21vIGVsIMKrYWRvcmFybG/CuyBmaW5naWRvIGRlIEhlcm9kZXMgKCpwcm9za3lu4biXc8WNKinigJQgcXVlZGEgZGVzZW5tYXNjYXJhZG8gZnJlbnRlIGEgbGEgcmV2ZXJlbmNpYSBnZW51aW5hICgqcHJvc2t5buG4l3NhaSopLiAgCiogTGEgc29iZXJhbsOtYSBkZSBEaW9zIHByb3RlZ2UgYWwgTWVzw61hcyBlbiB1bmEgY2FzYSBtb2Rlc3RhICgqb2lrw61hbiopIGRlIEJlbMOpbiB5IGRlc2JhcmF0YSBsb3MgcGxhbmVzIGRlIHBhbGFjaW8gbWVkaWFudGUgdW4gYXZpc28gZW4gc3Vlw7FvcyAoKmNocmVtYXRpc3RoZW50ZXMga2F0JyDDs25hciopLgoKIyMjIyAqKjJcLiBEZXZvY2lvbmFsKioKClJlc3VsdGEgaW5jw7Ntb2RvIGNvbXByb2JhciBxdWUgbGEgY2VyY2Fuw61hIGEgbG9zIGxpYnJvcyBzYWdyYWRvcyBvIGEgbG9zIGVzcGFjaW9zIGRlIGZlIG5vIGdhcmFudGl6YSBlbCBwcmltZXIgcGFzbyBoYWNpYSBKZXPDunMuIEVuIE1hdGVvIDI6MeKAkzEyLCB1bm9zIHNhYmlvcyBleHRyYW5qZXJvcyAoKm3DoWdvaSopIGNydXphbiBkaXN0YW5jaWFzIGd1aWFkb3MgcG9yIHVuYSBzZcOxYWwgZW4gZWwgY2llbG8sIG1pZW50cmFzIGxvcyBlc2NyaWJhcyBkZSBKZXJ1c2Fsw6luIGNpdGFuIE1pcXVlYXMgNToyIGNvbiBwcmVjaXNpw7NuIHF1aXLDunJnaWNhIHNpbiBtb3ZlcnNlIGhhY2lhIEJlbMOpbjsgeSBlbiBlbCBjZW50cm8gZGVsIHBhbGFjaW8sIEhlcm9kZXMgc2UgdHVyYmEgcG9ycXVlIGN1YWxxdWllciBydW1vciBkZSB1biByZXkgbGVnw610aW1vIHNlIHNpZW50ZSBjb21vIHVuYSBhbWVuYXphIGEgc3UgdHJvbm8uCgpFc2EgZnJpY2Npw7NuIG5vIGVzIHNvbG8gYW50aWd1YS4gQSB2ZWNlcyBub3MgYWNvbW9kYW1vcyBlbiBsYSBjZXJ0ZXphIGRlIHNhYmVyIMKrZMOzbmRlIGVzdMOhIEJlbMOpbsK7IOKAlGxhIHJlc3B1ZXN0YSBjb3JyZWN0YSwgZWwgdmVyc8OtY3VsbyBtZW1vcml6YWRvLCBlbCBkaWFnbsOzc3RpY28gdGVvbMOzZ2ljb+KAlCB5IHBvc3RlcmdhbW9zIGVsIG1vdmltaWVudG8gcmVhbCBxdWUgYWx0ZXJhcsOtYSBudWVzdHJhIGFnZW5kYS4gRW4gb3Ryb3MgZMOtYXMsIHNlIGFzb21hIGxhIHR1cmJhY2nDs24gZGUgcXVpZW4gdGVtZSBwZXJkZXIgZWwgY29udHJvbCB5IHVzYSBwYWxhYnJhcyBwaWFkb3NhcyBwYXJhIHByb3RlZ2VyIHN1IHByb3BpbyByZWluby4gQ3VhbmRvIGxvcyBtYWdvcyB2dWVsdmVuIGEgdmVyIGxhIGVzdHJlbGxhIHNvYnJlIGxhIGNhc2EgeSBzZSByZWdvY2lqYW4gwqtjb24gbXV5IGdyYW5kZSBnb3pvwrssIGVsIHJlbGF0byBtdWVzdHJhIHF1ZSBsYSBhZG9yYWNpw7NuIHZlcmRhZGVyYSBubyBuYWNlIGRlbCBjw6FsY3VsbyBkZWZlbnNpdm8sIHNpbm8gZGUgYWJyaXIgbG8gcXVlIGd1YXJkYW1vcyB5IGFjZXB0YXIgcXVlIGVsIGVuY3VlbnRybyBjb24gZWwgUmV5IHNpZW1wcmUgbm9zIGRldnVlbHZlIHBvciBvdHJvIGNhbWluby4KCiMjIyMgKiozXC4gUHJlZ3VudGFzIGRlIGNvbmZyb250YWNpw7NuKioKCiogwr9FbiBxdcOpIMOhcmVhcyBjb25vemNvIGNvbiBjbGFyaWRhZCBsbyBxdWUgZGljZSBsYSBFc2NyaXR1cmEgcGVybyBzaWdvIHNpbiBkYXIgdW4gcGFzbyBjb25jcmV0byBwYXJhIG9iZWRlY2VyPyAgCiogQ3VhbmRvIGxhIHZvbHVudGFkIGRlIERpb3MgY3Vlc3Rpb25hIG1pIGNvbnRyb2wgbyBtaSByZXB1dGFjacOzbiwgwr9yZWFjY2lvbm8gY29uIGFwZXJ0dXJhIG8gY29uIGxhIHR1cmJhY2nDs24gY2FsY3VsYWRhIGRlIEhlcm9kZXM/ICAKKiDCv1F1w6kgwqtjb2ZyZXPCuyDigJR0aWVtcG8sIHJlY3Vyc29zLCBkZWNpc2lvbmVzLCBvcmd1bGxv4oCUIG1lIGN1ZXN0YSBhYnJpciBkZWxhbnRlIGRlIEplc8O6cz8KCiMjIyMgKio0XC4gQXBsaWNhY2nDs24qKgoKKiBUcmFkdWPDrSBob3kgdW5hIHZlcmRhZCBsZcOtZGEgZW4gdW5hIGFjY2nDs24gdmVyaWZpY2FibGUgYW50ZXMgZGUgcXVlIHRlcm1pbmUgZWwgZMOtYS4gIAoqIFJldmlzw6Egc2kgdW5hIGRlY2lzacOzbiBvIHNlcnZpY2lvIHJlY2llbnRlIGJ1c2NhIGhvbnJhciBhbCBSZXkgbyBzb3N0ZW5lciB0dSBwcm9waW8gcHJlc3RpZ2lvLiAgCiogRWxlZ8OtIHVuIGdlc3RvIHRhbmdpYmxlIGRlIGdlbmVyb3NpZGFkIG8gY3VpZGFkbyBoYWNpYSBhbGd1aWVuIGZ1ZXJhIGRlIHR1IGPDrXJjdWxvIGhhYml0dWFsLgoKIyMjIyAqKjVcLiBEZXNhZsOtbyoqCgpFc3RhIHNlbWFuYSwgbGXDqSBNYXRlbyAyOjHigJMxMiBlbiBzaWxlbmNpbywgYW5vdMOhIGVuIGRvcyBsw61uZWFzIHF1w6kgdmVyZGFkIHlhIHNhYsOpcyBwZXJvIHZlbsOtcyBwb3N0ZXJnYW5kbyB5IHF1w6kgY29udHJvbCB0ZSBjdWVzdGEgc29sdGFyLCB5IGVqZWN1dMOhIHVuIGNhbWJpbyBjb25jcmV0byBxdWUgdGUgaGFnYSB2b2x2ZXIgwqtwb3Igb3RybyBjYW1pbm/Cuy4KCg==",'base64'),seal="20b87de93bd14c7537ecd5a441b895607b2a6de78b2e04805591d0912495cb8e";
+          assert.equal(markdown.length,2974);assert.equal(hash(markdown),seal);
+          fs.writeFileSync(newFile,markdown,{flag:'wx'});
+          const updated={...oldDesc,ensenanza:[{id:role,title:'Enseñanza',type:'ensenanza'}]};
+          const newEntry={id:role,archivo:'ensenanza.md',navegacion:false,tablas:'tabla',estado:'aprobado',sha256:seal};
+          save(desc,updated);save(manifest,{...oldMan,recursos:[...oldMan.recursos,newEntry]});
+          fs.appendFileSync(progress,"\n## Alta de Enseñanza — 27/12/2026\n\n- Entrega corregida y autorizada por Javier: [04_ensenanza_visita_magos_oriente_mateo_2_1_12](https://docs.google.com/document/d/1U1biVJWWYzCDO0soViYcKmSIz_5fWvjuINOuYHzEr-Q), revisión Docs `AIABs59D6IM0rEke_FUnV26xyzRM9RD5i4n7og5gNeXqmBRGnS7eQPqgw6EljLyA6YcWBhlwIJqwwXOcA1Gk7g`, exportación nativa Markdown, 2974 bytes, SHA-256 `20b87de93bd14c7537ecd5a441b895607b2a6de78b2e04805591d0912495cb8e`. El contenido anterior de la tentación de Jesús no fue integrado. Original completo sin reescrituras, incluye el devocional interno como parte de Enseñanza, sin tarjeta devocional separada.\n- Alta de una sola sección nueva sobre descriptor existente `visita-magos-oriente`, Mateo 2:1–12. Título «Enseñanza»; navegación desactivada conforme al patrón de Enseñanza ya validado. Se conservan Contexto, Exégesis, cuatro RVE, banner, divisiones, sellos y todos los demás estudios. Candidato de laboratorio sujeto a verificación automatizada; publicación oficial no autorizada todavía.\n");
+          execFileSync(process.execPath,['scripts/editorial.mjs'],{stdio:'inherit'});
+          assert.deepEqual(read(idx),{...revs,[role]:{markdown:markdown.toString('utf8'),navegacion:false,tablas:'tabla'}});
+          assert.ok(fs.readFileSync(orig).equals(oldOrig));
+          assert.deepEqual(read(manifest).recursos.slice(0,-1),oldMan.recursos);const check=read(desc);delete check.ensenanza;assert.deepEqual(check,oldDesc);
+          assert.equal(hash(fs.readFileSync(newFile)),seal);execFileSync(process.execPath,['scripts/editorial.mjs','--check'],{stdio:'inherit'});
+          git('add','-A');const rows=git('diff','--cached','--name-status','--no-renames').split('\n').sort();
+          assert.deepEqual(rows,[['A',newFile],['M',desc],['M',manifest],['M',idx],['M',progress]].map(a=>a.join('\t')).sort());
+          console.log('ALTA_DE_ROL_VERIFICADA '+role+' '+seal+' '+markdown.length+' bytes; cinco archivos, recursos previos intactos');
+          
+          NODE
+          cd "$work"
+          node "$RUNNER_TEMP/alta-ensenanza.cjs"
+          git diff --cached --check -- . ':(exclude)contenido-editorial/compartidos/visita-magos-oriente/ensenanza.md'
+          git -c user.name=bvi-bot -c user.email=bvi-bot@users.noreply.github.com commit -m "BVI: integrar Enseñanza aprobada de los magos de Oriente"
+          npm ci
+          npm run check
+          npm test
+          npm run build
+          test -z "$(git status --porcelain --untracked-files=all)"
+          git fetch origin develop main
+          test "$(git rev-parse origin/develop)" = "6f669379b58cec75600d71329218999d64f9cb81"
+          test "$(git rev-parse origin/main)" = "903a89c91afa1fe9e4efe3573df42a7fba339212"
+          test "$(git rev-parse HEAD^)" = "6f669379b58cec75600d71329218999d64f9cb81"
+          git push origin "HEAD:refs/heads/candidato-bvi/magos-ensenanza-$GITHUB_RUN_ID"
+          echo "CANDIDATO_VERIFICADO $(git rev-parse HEAD)"
