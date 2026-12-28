@@ -41,3 +41,10 @@
 ## RVE 02 — ¿Por qué se bautizó Jesús?: investigación completada — 28/12/2026
 - Investigación y propuesta en [investigacion-rve-02.md](investigacion-rve-02.md), commit `e4a39d0cfc4e15c1ef96f026d1b8733cd1069980`. Recuperación cotejada con el original. Diálogo exclusivo de Mt 3:14–15, significado de justicia, plural «nos», responsabilidades distintas, conexión literaria con Mt 21:32, distinción entre obediencia y solidaridad sin confesión de culpa personal. Fuentes bíblicas y especialistas (Viljoen, Keener, notas NABRE).
 - Propuesta: ilustración narrativa horizontal, diálogo en paráfrasis, dos responsabilidades convergentes, tres motivos teológicos y conexión intramateana; alrededor de 200 palabras integradas. Pendiente aprobación antes de generar exclusivamente el RVE 02. No se alteraron textos oficiales ni main.
+
+## RVE 02 — aprobación visual — 28/12/2026
+- Original PNG «Jesús y Juan: cumplir toda justicia.png» aprobado expresamente (Library: libfile_18113e4a03b48191b2f9cbbffb1e6431). Conservado para el lote, todavía no optimizado ni integrado. Contiene el diálogo en paráfrasis, explicación de justicia, «nos», responsabilidades diferentes y vínculo Mt 3:15 / 21:32.
+
+## RVE 03 — Un acontecimiento, tres evangelios: investigación completada — 28/12/2026
+- Investigación y propuesta en [investigacion-rve-03.md](investigacion-rve-03.md), commit `9334db24cbc60b57e2c64e2c251d6c3e5bf42b1a`. Recuperación exacta verificada. Cotejo de los tres sinópticos, núcleo compartido y matices: diálogo/justicia en Mateo, Nazaret y cielos rasgados en Marcos, oración/forma corporal en Lucas; contraste tercera/segunda persona y ausencia explícita de bautizador en Lc 3:21–22. No se afirma quién vio u oyó ni se deduce otro bautizador por el encarcelamiento narrado antes.
+- Una escena común y tres columnas diferenciadas, alrededor de 200 palabras. Pendiente aprobación de investigación/propuesta antes de crear exclusivamente el RVE 03. No se modificaron textos oficiales ni main.
