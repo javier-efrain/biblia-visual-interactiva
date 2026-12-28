@@ -1,0 +1,11 @@
+{
+  "id": "predicacion-juan-bautista",
+  "solicitud": "predicacion-juan-bautista-visuales-20261227",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52201009613,
+  "artefacto": {
+    "id": 18011752822,
+    "digest": "sha256:2fef88a6b5a15aa48d28aac58a28a09c811a396aa3f374e52f1f93867c1687a6"
+  }
+}
