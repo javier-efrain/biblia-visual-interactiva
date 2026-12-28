@@ -96,6 +96,18 @@ jobs:
             npm run check
             npm test
             npm run build
+            git diff --exit-code
+            git diff --cached --exit-code
+            git status --short --untracked-files=all
+            while IFS= read -r generated; do
+              case "$generated" in
+                static/miniaturas/marcos-01-0[123]-*.webp|static/banners/marcos-01-0[123]-*.webp|static/images/estudios/*/*.webp)
+                  test -f "${generated%.webp}.png"
+                  rm -- "$generated"
+                  ;;
+                *) echo "Archivo inesperado tras compilación: $generated"; exit 1 ;;
+              esac
+            done < <(git ls-files --others --exclude-standard)
             test -z "$(git status --porcelain --untracked-files=all)"
             echo "CANDIDATO_LOTE_$lote=$(git rev-parse HEAD)"
             if [[ "$lote" = 1 ]]; then
