@@ -34,3 +34,10 @@
 - El usuario autoriza investigar el RVE 01. Investigación visual independiente y propuesta guardadas en [investigacion-rve-01.md](investigacion-rve-01.md), commit `f94683964235125c0a038144ff4d56d9895972a6`. Recuperación del archivo cotejada con el original.
 - Mapa experiencial de relieve con corredor hipotético y destino tradicional en halo. Magnitudes separadas: ≈99 km en línea recta Nazaret–Al-Maghtas; diferencia neta de altura ≈750 m; ejemplo didáctico de 120 km caminados en 5–6 jornadas, no recorrido ni tiempo histórico. Fuentes bíblicas, UNESCO y estudio GIS académico de 2025, más referencias geográficas y ambientales.
 - Propuesta de cuatro zooms laterales y textos integrados; pendiente aprobación antes de generar exclusivamente el RVE 01. No se han creado imágenes ni cambiado textos, índices o main.
+
+## RVE 01 — aprobación visual — 28/12/2026
+- El usuario aprobó expresamente el original PNG «De Nazaret al Jordán.png» (Library: libfile_8fe17dc99c4c8191b663452a455ec744). Se conserva para el lote de visuales aprobado; todavía no optimizado ni integrado en la web. La ruta punteada, el halo de destino, las magnitudes y los cuatro acercamientos cumplen la propuesta aprobada.
+
+## RVE 02 — ¿Por qué se bautizó Jesús?: investigación completada — 28/12/2026
+- Investigación y propuesta en [investigacion-rve-02.md](investigacion-rve-02.md), commit `e4a39d0cfc4e15c1ef96f026d1b8733cd1069980`. Recuperación cotejada con el original. Diálogo exclusivo de Mt 3:14–15, significado de justicia, plural «nos», responsabilidades distintas, conexión literaria con Mt 21:32, distinción entre obediencia y solidaridad sin confesión de culpa personal. Fuentes bíblicas y especialistas (Viljoen, Keener, notas NABRE).
+- Propuesta: ilustración narrativa horizontal, diálogo en paráfrasis, dos responsabilidades convergentes, tres motivos teológicos y conexión intramateana; alrededor de 200 palabras integradas. Pendiente aprobación antes de generar exclusivamente el RVE 02. No se alteraron textos oficiales ni main.
