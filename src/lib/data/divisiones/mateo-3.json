@@ -9,6 +9,14 @@
       "title": "La predicación de Juan el Bautista",
       "estudioId": "predicacion-juan-bautista",
       "afterVerse": 6
+    },
+    {
+      "id": "mat-3-bautismo-de-jesus-13",
+      "startVerse": 13,
+      "endVerse": 17,
+      "title": "El bautismo de Jesús por Juan en el río Jordán",
+      "estudioId": "bautismo-de-jesus",
+      "afterVerse": 15
     }
   ]
 }

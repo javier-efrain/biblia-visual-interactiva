@@ -1,0 +1,25 @@
+{
+  "id": "bautismo-de-jesus",
+  "title": "El bautismo de Jesús por Juan en el río Jordán",
+  "contexto": [
+    {
+      "id": "bautismo-de-jesus-contexto",
+      "title": "El contexto del bautismo de Jesús",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "bautismo-de-jesus-ensenanza",
+      "title": "Vivir desde nuestra identidad en Cristo",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "bautismo-de-jesus-exegesis",
+      "title": "La revelación del Hijo de Dios",
+      "type": "exegesis"
+    }
+  ]
+}

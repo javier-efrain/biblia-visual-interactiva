@@ -24,6 +24,29 @@ describe('Estudios compartidos', () => {
     }
     expect(obtenerCapituloBVI('MRK',1)?.blocks.find(x=>x.divisionId==='mrk-1-1')).toBeDefined();
   });
+  it('comparte el nuevo bautismo de Jesús en los tres sinópticos sin tarjetas históricas', () => {
+    const refs = [['MAT',3,13,17,15],['MRK',1,9,11,10],['LUK',3,21,22,21]] as const;
+    const bloques = refs.map(([book,chapter,start,end,after]) => {
+      const c = obtenerCapituloBVI(book,chapter)!;
+      const d = c.sections.find(x=>x.estudioId==='bautismo-de-jesus')!;
+      expect([d.startVerse,d.endVerse]).toEqual([start,end]);
+      if(book==='MRK') expect(d.id).toBe('mrk-1-2');
+      const blocks = c.blocks.filter(x=>x.divisionId===d.id);
+      expect(blocks).toHaveLength(1);
+      const b=blocks[0];
+      expect(b.afterVerse).toBe(after);
+      expect(b.contexto?.[0].id).toBe('bautismo-de-jesus-contexto');
+      expect(b.central?.[0].id).toBe('bautismo-de-jesus-exegesis');
+      expect(b.ensenanza?.[0].id).toBe('bautismo-de-jesus-ensenanza');
+      expect(c.devotionals.some(x=>x.divisionId===d.id)).toBe(false);
+      return b;
+    });
+    for(const b of bloques){
+      expect(b.contexto).toBe(bloques[0].contexto);
+      expect(b.central).toBe(bloques[0].central);
+      expect(b.ensenanza).toBe(bloques[0].ensenanza);
+    }
+  });
   it('registra Lucas 1:1–4 con tres recursos y sin devocional', () => {
     const c = obtenerCapituloBVI('LUK',1)!;
     const d = c.sections.find(x=>x.estudioId==='prefacio-historico-lucas')!;

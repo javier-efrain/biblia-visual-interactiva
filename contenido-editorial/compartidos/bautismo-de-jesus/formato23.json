@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "bautismo-de-jesus-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "d15020cd2e99b09e86a8878eecfe76a3fb223784ae9ea3710070430815b09636"
+    },
+    {
+      "id": "bautismo-de-jesus-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "93a3abb0d7e4d99c5cbcca91dbcfbe13db7c109016fb040e56b058f4874a3ce8"
+    },
+    {
+      "id": "bautismo-de-jesus-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "17b99fff9fb599dd53beed0121e0623d748ed84874c183fd6f617e955e4eebf2"
+    }
+  ]
+}

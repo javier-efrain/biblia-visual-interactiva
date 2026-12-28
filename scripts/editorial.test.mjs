@@ -214,6 +214,32 @@ test('predicación de Juan: estudio sinóptico único sin tarjetas históricas d
   for(const f of ['marcos-1.json','devocionales-marcos-1.json']){
     const blocks=JSON.parse(readFileSync('src/lib/data/recursos/'+f,'utf8')).blocks;
     assert.ok(!blocks.some(b=>b.divisionId==='mrk-1-1'));
-    assert.ok(blocks.some(b=>b.divisionId==='mrk-1-2'));
+    // El bautismo se valida como estudio compartido en su propia prueba.
   }
+});
+
+
+test('bautismo de Jesús: nuevo estudio sinóptico único y retirada de tarjetas históricas',()=>{
+  const id='bautismo-de-jesus';
+  const descriptor=JSON.parse(readFileSync('src/lib/data/estudios-compartidos/'+id+'.json','utf8'));
+  assert.equal(descriptor.id,id);
+  assert.equal(descriptor.contexto?.[0].type,'contexto');
+  assert.equal(descriptor.central?.filter(x=>x.type==='exegesis').length,1);
+  assert.equal(descriptor.ensenanza?.[0].type,'ensenanza');
+  assert.equal(descriptor.devocional,undefined);
+  for(const [book,chapter,start,end,after] of [['mateo',3,13,17,15],['marcos',1,9,11,10],['lucas',3,21,22,21]]){
+    const data=JSON.parse(readFileSync('src/lib/data/divisiones/'+book+'-'+chapter+'.json','utf8'));
+    const sections=data.sections.filter(s=>s.startVerse<=end&&s.endVerse>=start);
+    assert.equal(sections.length,1,book);
+    assert.equal(sections[0].estudioId,id);
+    assert.deepEqual([sections[0].startVerse,sections[0].endVerse,sections[0].afterVerse],[start,end,after]);
+    if(book==='marcos'){assert.equal(sections[0].id,'mrk-1-2');assert.equal(sections[0].bannerImage,undefined);}
+  }
+  for(const f of ['marcos-1.json','devocionales-marcos-1.json']){
+    const blocks=JSON.parse(readFileSync('src/lib/data/recursos/'+f,'utf8')).blocks;
+    assert.ok(!blocks.some(b=>b.divisionId==='mrk-1-2'));
+  }
+  const state=JSON.parse(readFileSync('src/lib/data/editorial-generado/originales.json','utf8'));
+  assert.ok(!Object.keys(state).some(id=>/^(ctx|exe|ens|dev)-mrk-1-2(?:-|$)/.test(id)));
+  assert.ok(!JSON.stringify(descriptor).includes('marcos-01-02'));
 });

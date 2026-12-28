@@ -14,8 +14,9 @@
       "id": "mrk-1-2",
       "startVerse": 9,
       "endVerse": 11,
-      "title": "El bautismo de Jesús",
-      "bannerImage": "banners/marcos-01-02-banner.webp"
+      "title": "El bautismo de Jesús por Juan en el río Jordán",
+      "estudioId": "bautismo-de-jesus",
+      "afterVerse": 10
     },
     {
       "id": "mrk-1-3",
