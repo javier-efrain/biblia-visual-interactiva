@@ -1,0 +1,84 @@
+{
+  "versionPaquete": 1,
+  "id": "bautismo-de-jesus",
+  "lote": "bautismo-de-jesus",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "banner",
+      "bytes": 514976,
+      "sha256": "cc3a527f382819739bfd121c633ecc007111652e279750f6feb2f2b9fbf9be91"
+    },
+    {
+      "role": "rve-01",
+      "bytes": 797002,
+      "sha256": "b33ea046df7bcf98363add7392501a30458170c593cf60a4d7a3dcbe2044f400"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 709394,
+      "sha256": "f8f797a26909b52eb80a99f509ba6bbf379825c227ecbe8cfddd5f808745d02f"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 614552,
+      "sha256": "51ba67084eeaacc80cf0772f676dc9f2c681cc0a5c94010a2980ae93e98c2ffe"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 737182,
+      "sha256": "11b4c276752256b30920af533b009e1a6f49762e2fceae3e84c7d32b35fb3ea8"
+    },
+    {
+      "role": "rve-05",
+      "bytes": 756310,
+      "sha256": "604477cee6a40e2010907b01dd962da53a5edeefe6069cccc453e1a84c56407d"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 538220,
+      "sha256": "287f26cfc91da398cef2856497fc5c093194fb44f967c77ddd13dae37e76af32"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "De Nazaret al Jordán",
+      "description": "Mapa experiencial: corredor hipotético, entorno, distancias y localización tradicional del bautismo.",
+      "reference": "Mc 1:9; Mt 3:13"
+    },
+    {
+      "role": "rve-02",
+      "title": "Jesús y Juan: cumplir toda justicia",
+      "description": "Diálogo previo al bautismo y significado de cumplir toda justicia.",
+      "reference": "Mt 3:13–15; 21:32"
+    },
+    {
+      "role": "rve-03",
+      "title": "Un acontecimiento, tres evangelios",
+      "description": "Comparación sinóptica y matices propios de Mateo, Marcos y Lucas.",
+      "reference": "Mt 3:13–17; Mc 1:9–11; Lc 3:21–22"
+    },
+    {
+      "role": "rve-04",
+      "title": "Los cielos rasgados sobre el Jordán",
+      "description": "Descenso del Espíritu, ecos veterotestamentarios y dos rasgamientos en Marcos.",
+      "reference": "Mc 1:10; 15:38; Is 64:1; Gn 1:2"
+    },
+    {
+      "role": "rve-05",
+      "title": "La voz del Padre: Rey y Siervo",
+      "description": "Filiación real y Siervo, alusiones y matiz textual de Lucas.",
+      "reference": "Mt 3:17; Sal 2:7; Is 42:1–4; Mt 12:18–21"
+    },
+    {
+      "role": "rve-06",
+      "title": "La identidad antes de la misión",
+      "description": "Identidad, gracia, adopción, buenas obras y tres aplicaciones prácticas.",
+      "reference": "Mt 3:17; 4:1,17; Gá 4:4–7; Ef 2:8–10"
+    }
+  ]
+}
