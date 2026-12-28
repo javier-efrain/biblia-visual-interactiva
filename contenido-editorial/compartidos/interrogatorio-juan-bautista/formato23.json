@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "interrogatorio-juan-bautista-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "1eec85cdc12b8072b07bd71469031033e7a8c04128da174c8a1f64e7230aaa31"
+    },
+    {
+      "id": "interrogatorio-juan-bautista-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "2a6ecaf059dc2d138bc90fc28095a0b6161bd72f8aa1d6fb620760b382d55759"
+    },
+    {
+      "id": "interrogatorio-juan-bautista-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "0e368438aec322ece604d1b494cf72345725e3d821085f9cc662045f5f1f9966"
+    }
+  ]
+}
