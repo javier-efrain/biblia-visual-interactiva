@@ -1,0 +1,136 @@
+{
+  "versionLote": 1,
+  "id": "testimonio-juan-cordero-de-dios-20261228",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "testimonio-juan-cordero-de-dios",
+      "title": "He aquí el Cordero de Dios",
+      "aprobado": true,
+      "soloTexto": true,
+      "formatoImagen": "webp95",
+      "pasajes": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "startVerse": 29,
+          "endVerse": 34
+        }
+      ],
+      "titulos": {
+        "contexto": "El contexto del testimonio de Juan",
+        "exegesis": "El Cordero de Dios y el Espíritu que permanece",
+        "ensenanza": "Señalar a Jesús, el Cordero de Dios"
+      },
+      "textos": [
+        {
+          "role": "contexto",
+          "markdown": "# **Bloque 1: La semana inaugural de Juan y el silencio sobre el bautismo**\n\nEn el orden cronológico de Biblia Visual Interactiva (BVI), este pasaje ocupa el **Estudio \\#08** de la Etapa 2, ubicado inmediatamente después del bautismo de Jesús en el río Jordán (\\#07) y antes de la retirada al desierto (\\#09). Dentro del cuarto Evangelio, sin embargo, cumple una función literaria muy distinta a la de los Evangelios sinópticos. Mientras Mateo, Marcos y Lucas narran la inmersión de Jesús como una escena dramática en tiempo presente, Juan elige no describir el rito bautismal en sí. En su lugar, organiza los primeros días del ministerio público como una secuencia de jornadas sucesivas —una especie de semana inaugural marcada por la transición de un día a otro— donde el prólogo teológico (Juan 1:1–18) y el interrogatorio de las autoridades en Betania (1:19–28) desembocan en el señalamiento abierto de Jesús.\n\nEsa decisión editorial prepara al lector para escuchar el relato no como una crónica de cámara en el agua, sino como el expediente de un testigo que declara ante otros lo que vio ocurrir. Al evitar repetir la escena bautismal que el lector ya conoce por la tradición evangélica, el cuarto Evangelio desplaza toda la atención desde el gesto de la inmersión hacia la identidad de quien recibe el Espíritu y hacia el momento en que sus primeros seguidores comienzan a caminar detrás de Él.\n\n# **Bloque 2: La ribera del Jordán y la figura del testigo público**\n\nEl escenario físico permanece en el horizonte del bajo valle del Jordán, en el área transjordana vinculada al enclave de Betania al otro lado del río —distinta de la aldea cercana a Jerusalén—. Era una franja fronteriza y austera, apartada de la monumentalidad del Templo herodiano y de los palacios de Judea, pero muy transitada por peregrinos, curiosos y enviados religiosos que salían al encuentro de un profeta carismático. En el mundo antiguo, el Jordán evocaba tanto un límite geográfico real como la memoria de los cruces fundacionales de Israel y la actividad periférica de profetas como Elías.\n\nDentro de ese ambiente, la categoría central que da forma al pasaje es la del testimonio (*martyría*). En la cultura judía y grecorromana del siglo I, ser testigo no equivalía a compartir una impresión privada o un comentario devocional, sino a asumir una responsabilidad pública con peso casi judicial: quien da testimonio se expone ante una audiencia y responde con su propia credibilidad por aquello que declara haber visto y oído. De ahí que la escena en la ribera del Jordán esté pensada para despejar cualquier ambigüedad sobre la relación entre Juan y Jesús ante quienes seguían al precursor.\n\n# **Bloque 3: Corderos de liberación y sacrificio en el judaísmo del Segundo Templo**\n\nPara un oyente judío del siglo I, escuchar la imagen de un cordero vinculada a Dios no activaba una metáfora tierna o pastoril moderna, sino todo un universo ritual y narrativo profundamente arraigado en la vida de Israel. En la memoria del pueblo convivían dos grandes marcos de referencia. Por un lado, el cordero pascual de Éxodo 12, ligado a la noche de la liberación de Egipto, a la sangre protectora en los dinteles de cada casa y al nacimiento de Israel como nación redimida. Por otro, el sacrificio continuo diario en el Templo de Jerusalén (el *tamid*), en el que se ofrecía un cordero por la mañana y otro por la tarde para sostener la comunión y la expiación cotidiana de la comunidad.\n\nA esos dos pilares litúrgicos se sumaba el eco profético del Siervo sufriente de Isaías 53, representado como un cordero silencioso llevado al matadero que carga con la falta de muchos, así como la antigua memoria del sacrificio de Isaac en Génesis 22, donde Dios mismo provee el animal de la sustitución. En tiempos del Segundo Templo, el término griego *amnós* —distinto del diminutivo *arníon* que usará más adelante el Apocalipsis— evocaba precisamente esa tradición sacrificial de entrega y liberación. Sin necesidad de que el texto reduzca la imagen a un solo rito, el trasfondo del siglo I permitía que la mención de un cordero provisto por Dios resonara a la vez como rescate, sustitución y apertura hacia un horizonte que desbordaba las fronteras de una sola familia o nación.\n\n# **Bloque 4: La expectativa del Espíritu que desciende y permanece**\n\nEl cuarto eje que sostiene el telón de fondo del pasaje es la esperanza judía en una nueva era marcada por la acción directa del Espíritu de Dios. En la tradición de las Escrituras de Israel, la presencia del Espíritu se asociaba con momentos decisivos de creación, con la unción de reyes y profetas y, sobre todo, con la promesa escatológica de que Dios derramaría su Espíritu sobre su ungido de manera plena y duradera (como en Isaías 11 y 42). Durante el período del Segundo Templo, muchos creían que la voz profética clásica había disminuido o se había interrumpido, de modo que cualquier señal visible de un retorno del Espíritu despertaba una expectación inmediata.\n\nEn esa atmósfera, resultaba especialmente llamativa la distinción entre el agua y el Espíritu. El agua era un elemento cotidiano y conocido en las abluciones rituales de purificación (*mikvaot*) y en el propio bautismo preparatorio de Juan; señalaba un umbral de limpieza y arrepentimiento, pero no tenía poder para transformar el corazón desde dentro. En cambio, la promesa de alguien sobre quien el Espíritu no solo desciende fugazmente —como ocurría con los antiguos jueces o profetas en episodios puntuales—, sino que permanece (ménein) de forma estable, marcaba la transición hacia la plenitud mesiánica y preparaba al lector para comprender que el ministerio público de Jesús nace sellado por una investidura definitiva.",
+          "sha256": "dceadbb74d46949ce9e366a2317a7f2b26b857120e0f38d09709193d27e75d33",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1zVgrVbqJEeg8Bz8rsAN3qZoMEzrvVfvyEyo2uszOpCs/edit?usp=drivesdk",
+            "titulo": "02_contexto_testimonio_cordero_de_dios_juan_1_29_34.md",
+            "modifiedTime": "2026-12-26T15:07:32.725Z"
+          }
+        },
+        {
+          "role": "exegesis",
+          "markdown": "# **Bloque 1: El señalamiento público del Cordero y la prioridad del que viene (Juan 1:29–31)**\n\nAl día siguiente del interrogatorio en Betania, cuando el eco de las negativas de Juan todavía flota en el aire, el cuarto Evangelio abre su siguiente escena sin describir el agua ni la inmersión que cuentan Mateo, Marcos y Lucas: simplemente hace que Jesús camine hacia Juan y pone en boca del precursor una frase que cambia el eje de toda la historia: «He aquí el cordero de Dios que quita el pecado del mundo». En el griego del relato, la palabra elegida para cordero (amnós) no remite a una figura tierna ni a un símbolo pastoral doméstico, sino a la tradición sacrificial y liberadora de Israel, donde conviven la memoria del cordero pascual de Éxodo 12, el sacrificio diario del Templo y el Siervo silencioso de Isaías 53\\. A esa imagen le sigue el participio del verbo quitar (*aíron*), que admite al mismo tiempo el sentido de levantar, cargar encima y remover de raíz, aplicado a «el pecado del mundo» en singular colectivo. No se trata apenas de un catálogo de faltas individuales ni de una limpieza reservada a un círculo pequeño, sino de la raíz misma de la alienación humana frente a Dios. Inmediatamente después, Juan enlaza ese anuncio con la frase que ya había sembrado antes y explica que detrás de él viene un varón que es «primero que yo» (*prōtós mou*). La tensión temporal resulta evidente para cualquier oyente que sepa que Juan nació meses antes que Jesús, pero el griego desactiva la confusión: no habla de antigüedad en el calendario familiar, sino de prioridad ontológica y de rango, como quien llega más tarde a una fila y sin embargo ya sostenía toda la obra desde antes. Cuando Juan añade en el versículo 31 que él mismo «no lo conocía» y que vino a bautizar en agua justamente para manifestarlo a Israel, no está negando un eventual parentesco humano ni pretendiendo que nunca lo hubiera visto, sino subrayando que su propio rito preparatorio tenía una sola finalidad: servir de escenario para que el verdadero protagonista fuera reconocido públicamente.\n\n**Para recordar:** El testimonio en la ribera desplaza la atención desde la persona del precursor hacia Jesús como Cordero provisto por Dios, cuya prioridad antecede al calendario humano y cuyo alcance abarca el pecado del mundo.\n\n# **Bloque 2: La memoria del Espíritu que permanece y la revelación del Hijo (Juan 1:32–34)**\n\nA continuación, el relato adopta de lleno el tono de una declaración formal mediante la fórmula «he dado testimonio» (*memartýrēka*), que en el cuarto Evangelio suena con el peso público de quien comparece ante testigos y responde por lo que vio. Juan recuerda en clave retrospectiva la señal que los sinópticos narran en presente: vio al Espíritu descender del cielo como paloma y permanecer sobre Él. El verbo permanecer (*émeinen*) es decisivo en la teología de Juan, porque marca la diferencia entre una irrupción pasajera —como cuando el Espíritu movía por un momento a los antiguos profetas o jueces— y una morada estable y definitiva que sella a Jesús para toda su misión. Al repetir por segunda vez que «no lo conocía», Juan deja en claro que la identificación de Jesús no nació de una intuición personal ni de un acuerdo familiar, sino de una señal precisa dada por «el que me envió a bautizar en agua». Así se fija una frontera nítida entre dos clases de bautismo: el rito de agua que Juan practica como umbral de arrepentimiento y la obra exclusiva de aquel que bautiza en Espíritu Santo, capaz de transformar desde dentro aquello que el agua apenas señalaba por fuera. El pasaje cierra con la conclusión del testigo: «y yo le he visto, y he dado testimonio de que este es el Hijo de Dios». En la tradición manuscrita existe una variante conocida en torno a si la frase final dice «el Hijo de Dios» o «el elegido de Dios», una discusión que los estudiosos examinan con cuidado sin alterar el eje del anuncio: en ambos casos, el testimonio de Juan desemboca en la proclamación de una identidad única, abriendo la puerta para que, al día siguiente, los primeros discípulos dejen la orilla de Juan y comiencen a caminar detrás de Jesús.\n\n**Para recordar:** El descenso y la permanencia del Espíritu confirman de manera visible la identidad de Jesús y marcan el paso del bautismo preparatorio de agua a la plenitud del Espíritu Santo.",
+          "sha256": "1b436a0679f85b104c7088f7e027d56f28b3ad2cc5652031614abe3cdd537ff8",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1SOK2_Yfe4Yt5r57qXOtIu1FDe8TwjNB9u1sqjGLq4cs/edit?usp=drivesdk",
+            "titulo": "03_exegesis_testimonio_cordero_de_dios_juan_1_29_34.md",
+            "modifiedTime": "2026-12-26T15:38:53.726Z"
+          }
+        },
+        {
+          "role": "ensenanza",
+          "markdown": "# **1\\. Verdad teológica central**\n\nLa obra redentora de Dios no se mide por el protagonismo del mensajero ni por la acumulación de ritos preparatorios, sino por el señalamiento de Jesús como el Cordero que quita el pecado del mundo y por la permanencia del Espíritu que confirma su filiación.\n\n* **Señalamiento que desplaza el centro:** Juan vació su propio lugar para que la mirada pública recayera sobre Jesús (*amnós toû theoû*).  \n* **Alcance redentor más allá del cerco:** La expresión «el pecado del mundo» abre la expiación a un horizonte universal, no a un privilegio de grupo.  \n* **Prioridad de rango y no de calendario:** Lo anterior y decisivo en el relato es la preeminencia ontológica del Hijo, no el orden humano de aparición.  \n* **Permanencia frente a ráfagas:** El Espíritu que desciende y permanece (*ménein*) sella una investidura estable que supera la frontera del agua.\n\n# **2\\. Devocional**\n\nResulta incómodo comprobar cuánto nos cuesta dejar de ser el centro de la escena cuando nos toca señalar a otro. En la ribera del Jordán, la tensión no nace de una falta de convicción en Juan, sino del contraste entre una multitud acostumbrada a medir la fuerza espiritual por el ruido del precursor y un anuncio que exige dar un paso atrás. A veces el mayor obstáculo para reconocer a Jesús no es el rechazo abierto, sino la inercia de aferrarnos a nuestras propias credenciales, a nuestras formas conocidas de «hacer bien las cosas» o a la expectativa de que Dios actúe según nuestro guion.\n\nCuando el texto habla de un Cordero que quita el pecado del mundo y de un Espíritu que permanece, también desarma una tentación muy cotidiana: creer que nuestra vida espiritual se sostiene a puro pulso de esfuerzo o de memoria de lo que alguna vez sentimos. El testimonio de Juan no invita a inflar la propia voz ni a vivir pendiente de un aplauso, sino a descansar en una obra ya señalada y a dejar que la presencia real de Cristo ordene lo que el agua por sí sola no puede completar.\n\n# **3\\. Preguntas de confrontación**\n\n* ¿En qué espacios de mi vida o de mi servicio me cuesta ceder el protagonismo para que el foco quede realmente en Jesús?  \n* ¿Qué ritos, hábitos o etiquetas religiosas estoy usando para sentirme «en regla» sin haber entregado el fondo de mi corazón a la obra transformadora del Espíritu?  \n* Cuando miro a quienes están fuera de mi círculo habitual, ¿reflejo el horizonte del «pecado del mundo» o sigo trazando fronteras de exclusión?\n\n# **4\\. Aplicación**\n\n* Revisá cómo comunicás tu testimonio o liderazgo para que las referencias personales no opaquen la centralidad de Cristo.  \n* Distinguí en tu lectura diaria entre las prácticas de disciplina que ordenan el camino y la gracia de Dios que quita la culpa y sostiene la vida.\n\n# **5\\. Desafío**\n\nDurante esta semana, en una conversación o gesto de servicio donde normalmente buscarías dejar clara tu postura o tu mérito, orientá tu aporte hacia una palabra sencilla que señale a Jesús sin reclamar crédito, y anotá en dos líneas qué cambió en tu interior.",
+          "sha256": "40b962c488962694becaa42297c310a9018bf2afae52f4473b43cb2b0ba54e05",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1ykHAD608yG-XKFBxciFHmHTqszhb9g6QcxwZKx24ZQs/edit?usp=drivesdk",
+            "titulo": "04_ensenanza_testimonio_cordero_de_dios_juan_1_29_34.md",
+            "modifiedTime": "2026-12-26T15:42:28.840Z"
+          }
+        }
+      ],
+      "imagenes": [],
+      "rve": []
+    },
+    {
+      "versionPaquete": 1,
+      "id": "testimonio-juan-cordero-de-dios",
+      "lote": "testimonio-juan-cordero-de-dios",
+      "aprobado": true,
+      "soloVisual": true,
+      "bannerConTitulo": true,
+      "formatoImagen": "webp95",
+      "imagenes": [
+        {
+          "role": "banner",
+          "bytes": 519900,
+          "sha256": "19ab9942303209d5ec368923224e67189c4ec4c5674e09d6ae54e16b0b0143a5"
+        },
+        {
+          "role": "rve-01",
+          "bytes": 771202,
+          "sha256": "3610ee12aa4ecfa885ddcaa0418d78c191cfdb2d49f205e086a4ebb13f5739cc"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 713948,
+          "sha256": "9d4fd88dd90eb6a65e251f4fb953046b4488060f92226b44f9c7f7acfcf88e00"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 765640,
+          "sha256": "c00435d9e7570e14274901f30a69855b0bf0dbcd18eef23a0086d90f1622fcab"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 620326,
+          "sha256": "05964205090b70c60114e33c8b456f27e4f8acb76e2717474f08dda5910a07ea"
+        },
+        {
+          "role": "rve-05",
+          "bytes": 459412,
+          "sha256": "abc9870fb498ceb4f1aaeefb4287a5534e2e2d7d6742f53d210ddac427275c23"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Del bautismo al testimonio",
+          "description": "Distingue el acontecimiento del bautismo y el testimonio retrospectivo de Juan, con sus énfasis narrativos.",
+          "reference": "Jn 1:29–34; Mt 3:13–17; Mc 1:9–11; Lc 3:21–22"
+        },
+        {
+          "role": "rve-02",
+          "title": "El Cordero de Dios: cuatro antecedentes bíblicos",
+          "description": "Explora cuatro antecedentes bíblicos de la imagen del Cordero de Dios.",
+          "reference": "Jn 1:29; Gn 22:7–14; Ex 12:3–14,46; Nm 28:3–8; Is 53:4–12"
+        },
+        {
+          "role": "rve-03",
+          "title": "Jesús, el que quita el pecado",
+          "description": "Explica el alcance y significado del pecado del mundo y la misión redentora de Jesús.",
+          "reference": "Jn 1:29; 3:16–18; 8:34–36; 1 Jn 2:2; Is 53:4–12"
+        },
+        {
+          "role": "rve-04",
+          "title": "Antes que Juan",
+          "description": "Compara la cronología humana de Juan y Jesús con la preexistencia del Verbo y analiza las tres expresiones de Juan 1:30.",
+          "reference": "Jn 1:30; Lc 1:26–36,57; Jn 1:1–3,14; 17:5"
+        },
+        {
+          "role": "rve-05",
+          "title": "El Espíritu que permanece",
+          "description": "La señal del descenso y la permanencia del Espíritu, sus antecedentes bíblicos y la comparación de los ministerios de Juan y Jesús.",
+          "reference": "Jn 1:32–34; 1 S 16:13–14; Is 11:1–2; 42:1; Jn 7:39; 20:22"
+        }
+      ]
+    }
+  ]
+}
