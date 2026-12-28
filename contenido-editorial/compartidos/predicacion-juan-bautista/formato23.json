@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "predicacion-juan-bautista-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ea5dd54e663d7d97428cb34ac02efe2492e4b0dd15d4e576e5cfa35622723860"
+    },
+    {
+      "id": "predicacion-juan-bautista-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "d87820b243a8ad86b9ab73b4a88b9ebb610c2cb77fc2e411b12e60b1646c6cd5"
+    },
+    {
+      "id": "predicacion-juan-bautista-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "f66cf7c33062f9640c2ea1c49407e141c38cbc3961a018e89df082a397661f7b"
+    }
+  ]
+}

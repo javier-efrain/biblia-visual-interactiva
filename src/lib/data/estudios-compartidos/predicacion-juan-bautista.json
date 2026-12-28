@@ -1,0 +1,111 @@
+{
+  "id": "predicacion-juan-bautista",
+  "title": "La predicación de Juan el Bautista",
+  "contexto": [
+    {
+      "id": "predicacion-juan-bautista-contexto",
+      "title": "El mundo de Juan el Bautista",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "predicacion-juan-bautista-ensenanza",
+      "title": "Preparar el corazón para el Mesías",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "predicacion-juan-bautista-exegesis",
+      "title": "La predicación de Juan el Bautista",
+      "type": "exegesis"
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-01",
+      "title": "El mapa político en tiempos de Juan el Bautista",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-01.webp",
+        "alt": "El mapa político en tiempos de Juan el Bautista. Mapa histórico del territorio y las autoridades mencionadas por Lucas al comienzo de la predicación de Juan.",
+        "description": "Mapa histórico del territorio y las autoridades mencionadas por Lucas al comienzo de la predicación de Juan.",
+        "reference": "Lucas 3:1–2"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-02",
+      "title": "Juan el Bautista: una vida en el desierto",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-02.webp",
+        "alt": "Juan el Bautista: una vida en el desierto. Vestimenta, alimentación, entorno y forma de vida de Juan; distingue datos bíblicos de reconstrucciones históricas.",
+        "description": "Vestimenta, alimentación, entorno y forma de vida de Juan; distingue datos bíblicos de reconstrucciones históricas.",
+        "reference": "Mateo 3:4; Marcos 1:6; Lucas 1:80"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-03",
+      "title": "Juan y Elías: dos profetas, una conexión",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-03.webp",
+        "alt": "Juan y Elías: dos profetas, una conexión. Paralelos proféticos y cumplimiento de la misión de Elías en Juan, sin confundir sus identidades.",
+        "description": "Paralelos proféticos y cumplimiento de la misión de Elías en Juan, sin confundir sus identidades.",
+        "reference": "2 Reyes 1:8; Malaquías 4:5–6; Lucas 1:17"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-04",
+      "title": "El bautismo de arrepentimiento: mucho más que agua",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-04.webp",
+        "alt": "El bautismo de arrepentimiento: mucho más que agua. Contexto de los baños rituales judíos, confesión y conversión, y carácter preparatorio del bautismo de Juan.",
+        "description": "Contexto de los baños rituales judíos, confesión y conversión, y carácter preparatorio del bautismo de Juan.",
+        "reference": "Mateo 3:5–8; Marcos 1:4–5; Lucas 3:3"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-05",
+      "title": "El árbol, el hacha y sus frutos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-05.webp",
+        "alt": "El árbol, el hacha y sus frutos. Metáforas proféticas del arrepentimiento, la descendencia de Abraham y la urgencia del juicio.",
+        "description": "Metáforas proféticas del arrepentimiento, la descendencia de Abraham y la urgencia del juicio.",
+        "reference": "Mateo 3:7–10; Lucas 3:7–9"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-06",
+      "title": "¿Qué debemos hacer? Las enseñanzas prácticas de Juan",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-06.webp",
+        "alt": "¿Qué debemos hacer? Las enseñanzas prácticas de Juan. Respuestas de Juan a las multitudes, recaudadores y soldados: generosidad, honestidad y responsabilidad.",
+        "description": "Respuestas de Juan a las multitudes, recaudadores y soldados: generosidad, honestidad y responsabilidad.",
+        "reference": "Lucas 3:10–14"
+      }
+    },
+    {
+      "id": "predicacion-juan-bautista-rve-07",
+      "title": "Agua, Espíritu Santo y fuego",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-07.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/predicacion-juan-bautista/rve-07.webp",
+        "alt": "Agua, Espíritu Santo y fuego. Contraste entre Juan y el Mesías, simbolismo de Espíritu y fuego y proceso agrícola del aventamiento del trigo.",
+        "description": "Contraste entre Juan y el Mesías, simbolismo de Espíritu y fuego y proceso agrícola del aventamiento del trigo.",
+        "reference": "Mateo 3:11–12; Marcos 1:7–8; Lucas 3:15–17"
+      }
+    }
+  ],
+  "bannerImage": "images/estudios/predicacion-juan-bautista/banner.webp",
+  "bannerConTitulo": true
+}
