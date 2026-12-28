@@ -1,0 +1,95 @@
+{
+  "versionPaquete": 1,
+  "id": "predicacion-juan-bautista",
+  "lote": "predicacion-juan-bautista",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "banner",
+      "bytes": 479930,
+      "sha256": "e6f4a1cb571ead847e288d6773e3761eddd943cb2e9b4d80fc47f87ebba281b7"
+    },
+    {
+      "role": "rve-01",
+      "bytes": 667058,
+      "sha256": "23646d842ff8a582073a448d9ace335fd2a96126235ee1a7eaae2570c2293bb0"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 743510,
+      "sha256": "9d90df1b7a0ad107a291c2e2d99d5c62b09a7df0495227515af12103efeebc3c"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 679654,
+      "sha256": "d4d9f502e1bddca9fcf0efd0d57bb8b1d60c1a200b914d66056a2d393fceb336"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 751398,
+      "sha256": "9871c499861d543b449eca62d3a25ecc73e87c85c9f628e31f580da5090fb2bc"
+    },
+    {
+      "role": "rve-05",
+      "bytes": 913760,
+      "sha256": "aac860b6d43800dbc3a83a929dacf5b84f7a1b443a30a7cfa80409f1ffb429df"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 795442,
+      "sha256": "1fcf6606dc0b5007210c10555fe9ffa136900b864223c018ce62f1d25aa8a9ba"
+    },
+    {
+      "role": "rve-07",
+      "bytes": 752924,
+      "sha256": "d14372039c0bf3b9e9197ccc14fb7b81a201d3b30a5d606aa1baab46795ad8de"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "El mapa político en tiempos de Juan el Bautista",
+      "reference": "Lucas 3:1–2",
+      "description": "Mapa histórico del territorio y las autoridades mencionadas por Lucas al comienzo de la predicación de Juan."
+    },
+    {
+      "role": "rve-02",
+      "title": "Juan el Bautista: una vida en el desierto",
+      "reference": "Mateo 3:4; Marcos 1:6; Lucas 1:80",
+      "description": "Vestimenta, alimentación, entorno y forma de vida de Juan; distingue datos bíblicos de reconstrucciones históricas."
+    },
+    {
+      "role": "rve-03",
+      "title": "Juan y Elías: dos profetas, una conexión",
+      "reference": "2 Reyes 1:8; Malaquías 4:5–6; Lucas 1:17",
+      "description": "Paralelos proféticos y cumplimiento de la misión de Elías en Juan, sin confundir sus identidades."
+    },
+    {
+      "role": "rve-04",
+      "title": "El bautismo de arrepentimiento: mucho más que agua",
+      "reference": "Mateo 3:5–8; Marcos 1:4–5; Lucas 3:3",
+      "description": "Contexto de los baños rituales judíos, confesión y conversión, y carácter preparatorio del bautismo de Juan."
+    },
+    {
+      "role": "rve-05",
+      "title": "El árbol, el hacha y sus frutos",
+      "reference": "Mateo 3:7–10; Lucas 3:7–9",
+      "description": "Metáforas proféticas del arrepentimiento, la descendencia de Abraham y la urgencia del juicio."
+    },
+    {
+      "role": "rve-06",
+      "title": "¿Qué debemos hacer? Las enseñanzas prácticas de Juan",
+      "reference": "Lucas 3:10–14",
+      "description": "Respuestas de Juan a las multitudes, recaudadores y soldados: generosidad, honestidad y responsabilidad."
+    },
+    {
+      "role": "rve-07",
+      "title": "Agua, Espíritu Santo y fuego",
+      "reference": "Mateo 3:11–12; Marcos 1:7–8; Lucas 3:15–17",
+      "description": "Contraste entre Juan y el Mesías, simbolismo de Espíritu y fuego y proceso agrícola del aventamiento del trigo."
+    }
+  ]
+}
