@@ -1,0 +1,41 @@
+{
+  "id": "testimonio-juan-cordero-de-dios",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/banner.webp",
+      "original": "banner.webp",
+      "bytes": 519900,
+      "sha256": "19ab9942303209d5ec368923224e67189c4ec4c5674e09d6ae54e16b0b0143a5"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 771202,
+      "sha256": "3610ee12aa4ecfa885ddcaa0418d78c191cfdb2d49f205e086a4ebb13f5739cc"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 713948,
+      "sha256": "9d4fd88dd90eb6a65e251f4fb953046b4488060f92226b44f9c7f7acfcf88e00"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 765640,
+      "sha256": "c00435d9e7570e14274901f30a69855b0bf0dbcd18eef23a0086d90f1622fcab"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 620326,
+      "sha256": "05964205090b70c60114e33c8b456f27e4f8acb76e2717474f08dda5910a07ea"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/testimonio-juan-cordero-de-dios/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 459412,
+      "sha256": "abc9870fb498ceb4f1aaeefb4287a5534e2e2d7d6742f53d210ddac427275c23"
+    }
+  ]
+}
