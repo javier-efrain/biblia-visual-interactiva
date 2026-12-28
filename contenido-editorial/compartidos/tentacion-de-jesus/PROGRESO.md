@@ -22,3 +22,10 @@
 - Generador oficial ejecutado localmente sobre originales reconstruidos por manifiestos; antes de migrar, ambos índices coincidieron con los blobs remotos. Después, generación y `--check` exitosos; índice histórico intacto. Se comprobó el render de cuatro bloques navegables en Contexto y cuatro en Exégesis.
 - Pendiente CI de candidato, promoción a develop, despliegue y comprobación visual del usuario.
 - Siguiente etapa: plantear nuevos RVE según investigación y manual visual vigente; aprobar y producir de a uno.
+
+
+## Producción RVE — 28/12/2026
+
+- RVE 01 · **Del Jordán al desierto de Judea**: aprobado explícitamente por Javier. [Investigación y preparación](https://chatgpt.com/library?file_id=libfile_78c3ca6c49188191a8cf648c6f73600c&account_id=personal). [PNG maestro aprobado](https://chatgpt.com/library?file_id=libfile_01969c7501548191a877af8227d672bf&account_id=personal), 1536 × 1024, 3.672.629 bytes, SHA-256 local verificado `b8a50ee0b73c5070d5fca630e65fcdf98837bbadef99c57e653e12a690f736ff`. Copia de trabajo `visuales/tentacion-de-jesus/maestros/rve-01.png`. Recorrido ilustrativo, relieve orientativo; textos y relaciones geográficas inspeccionados. Pendiente WebP 95 y revisión dentro del visor móvil.
+- RVE 02 · **Cuarenta días y cuarenta años**: [investigación y propuesta visual guardadas](https://chatgpt.com/library?file_id=libfile_02e0bfaf2e0081918198c38bec7146dd&account_id=personal) (SHA-256 `7f6494c58e3bfaf7e5687d9837f190c1c5a93f5145c04ce51db027f155f167bb`). Comparación de Israel, Moisés, Elías y Jesús; Deuteronomio como vínculo principal. Pendiente aprobación de propuesta y generación individual.
+- Sin integración de imágenes ni autorización de publicación oficial; se preparará paquete WebP 95 al completar las aprobaciones.
