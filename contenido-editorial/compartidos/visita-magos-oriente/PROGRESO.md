@@ -36,3 +36,8 @@
 
 - Observación editorial: el RVE 04 muestra un pesebre en la síntesis inferior, aunque Mateo 2:11 describe una casa; se conserva la versión aprobada por el usuario. La comprobación de legibilidad y comportamiento desde el dispositivo del usuario queda pendiente.
 - Siguiente paso: revisión funcional en `/pruebas` (banner sin título HTML duplicado, cuatro RVE y visu­alización móvil). Publicación oficial solo con autorización explícita.
+
+## Alta de Enseñanza — 27/12/2026
+
+- Entrega corregida y autorizada por Javier: [04_ensenanza_visita_magos_oriente_mateo_2_1_12](https://docs.google.com/document/d/1U1biVJWWYzCDO0soViYcKmSIz_5fWvjuINOuYHzEr-Q), revisión Docs `AIABs59D6IM0rEke_FUnV26xyzRM9RD5i4n7og5gNeXqmBRGnS7eQPqgw6EljLyA6YcWBhlwIJqwwXOcA1Gk7g`, exportación nativa Markdown, 2974 bytes, SHA-256 `20b87de93bd14c7537ecd5a441b895607b2a6de78b2e04805591d0912495cb8e`. El contenido anterior de la tentación de Jesús no fue integrado. Original completo sin reescrituras, incluye el devocional interno como parte de Enseñanza, sin tarjeta devocional separada.
+- Alta de una sola sección nueva sobre descriptor existente `visita-magos-oriente`, Mateo 2:1–12. Título «Enseñanza»; navegación desactivada conforme al patrón de Enseñanza ya validado. Se conservan Contexto, Exégesis, cuatro RVE, banner, divisiones, sellos y todos los demás estudios. Candidato de laboratorio sujeto a verificación automatizada; publicación oficial no autorizada todavía.
