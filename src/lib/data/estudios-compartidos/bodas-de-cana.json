@@ -1,0 +1,25 @@
+{
+  "id": "bodas-de-cana",
+  "title": "Las bodas de Caná y la estancia en Capernaúm",
+  "contexto": [
+    {
+      "id": "bodas-de-cana-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "bodas-de-cana-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "bodas-de-cana-exegesis",
+      "title": "Exégesis de Juan 2:1–12",
+      "type": "exegesis"
+    }
+  ]
+}
