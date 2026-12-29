@@ -1,0 +1,11 @@
+{
+  "id": "bodas-de-cana",
+  "solicitud": "bodas-de-cana-visual-20261229",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52591298167,
+  "artefacto": {
+    "id": 18175820022,
+    "digest": "sha256:ade0c81f41ce0902d8edbe27302ac9285c1b3a924a84a621924313838654a557"
+  }
+}
