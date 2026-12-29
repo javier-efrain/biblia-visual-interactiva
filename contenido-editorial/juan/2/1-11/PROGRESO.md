@@ -20,3 +20,6 @@ Cuatro candidatos redactados, guardados y recuperados exactamente; pendientes de
 | ensenanza.md | 567 | a6319d512af558d4126eb4e6a8d044b6f19886fd | ece93978641cba200bf4eaf669db809c15497d94 | candidato verificado |
 | devocional.md | 475 | 153492770db1fd9cb86483311dce6820af3305a0 | 60f103cff95749b72e5cc559c6da7d0c319ed80e | candidato verificado |
 Auditoría preliminar: 7ab11740827f229dc64baa1934fc3b34402e36c7; recuperación exacta true. Pendientes académicos y matices registrados. Sin sellos SHA-256 aprobados, RVE, banner, miniaturas, integración, CI verificada ni autorización de main. Siguiente: recibir aprobación o correcciones de los cuatro textos; conservar originales exactos y sellar tras aprobación; después planificar RVE.
+
+## Sustitución editorial — 29/12/2026
+Este conjunto de candidatos de Juan 2:1–11 queda **sustituido y archivado como histórico, no activo** por la entrega definitiva de Drive de Juan 2:1–12, registros BVI 16–17, integrada en `contenido-editorial/compartidos/bodas-de-cana/` bajo el ID estable `bodas-de-cana`. No reutilizar los candidatos anteriores ni el devocional separado. División y tarjetas activas corresponden exclusivamente a la nueva entrega. Commit de integración `e056181bcec034ec2bb07eb37a1cb38d980c78a5`; main sin cambios. Se conserva este registro y los candidatos anteriores únicamente para trazabilidad.
