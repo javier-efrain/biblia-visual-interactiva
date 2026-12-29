@@ -6,3 +6,4 @@ const registro = crearRegistroIntroducciones(Object.values(fuentes), librosCanon
 
 /** Hecho para los dos lectores (RV1909 y API), sin modificar el texto bíblico. */
 export const obtenerIntroduccionesAntesDe = registro.antesDe;
+export const obtenerCierresDespuesDe = registro.despuesDe;

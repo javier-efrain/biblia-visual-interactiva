@@ -1,0 +1,21 @@
+{
+  "id": "sermon-monte-cierre-demo",
+  "title": "Fin del Sermón del Monte",
+  "referencia": "Mateo 7:29 · Lucas 6:49",
+  "estado": "demostracion",
+  "soloBanner": true,
+  "bannerConTitulo": true,
+  "bannerImage": "images/estudios/sermon-del-monte/banner-cierre.webp",
+  "anclas": [
+    {
+      "book": "MAT",
+      "chapter": 7,
+      "afterVerse": 29
+    },
+    {
+      "book": "LUK",
+      "chapter": 6,
+      "afterVerse": 49
+    }
+  ]
+}

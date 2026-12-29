@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { crearRegistroIntroducciones, visibleEnModo, type BloqueIntroductorio } from './bloques-introductorios';
 import { librosCanonicos, obtenerCapituloBVI } from './registro-capitulos';
-import { obtenerIntroduccionesAntesDe } from './registro-introducciones';
+import { obtenerIntroduccionesAntesDe, obtenerCierresDespuesDe } from './registro-introducciones';
 
 const crear = (id = 'unidad', variantes: Partial<BloqueIntroductorio> = {}): BloqueIntroductorio => ({
   id, title: 'Una unidad temática', referencia: 'Referencia general', estado: 'aprobado',
@@ -74,8 +74,51 @@ describe('Bloques editoriales introductorios', () => {
     expect(lucas[0]).toBe(mateo[0]);
     expect(mateo[0].estado).toBe('demostracion');
     expect(mateo[0].central?.map(t => t.type)).toEqual(['exegesis', 'rve']);
+    expect(mateo[0].bannerImage).toContain('banner-apertura.webp');
+    expect(lucas.map(b => b.id)).toEqual(['sermon-monte-introduccion-demo', 'sermon-monte-bienaventuranzas-demo']);
     expect(obtenerIntroduccionesAntesDe('MAT', 5, 1, false, 'Estudio')).toEqual([]);
     expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Lectura')).toEqual([]);
     expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Devocional')[0].devocional?.[0].type).toBe('devocional');
+  });
+  it('admite anclas de cierre después del versículo real, incluso al final del capítulo', () => {
+    const cierre = crear('cierre', { contexto: [], soloBanner: true,
+      anclas: [{ book: 'MAT', chapter: 7, afterVerse: 29 }, { book: 'LUK', chapter: 6, afterVerse: 49 }] });
+    const registro = crearRegistroIntroducciones([cierre], librosCanonicos);
+    expect(registro.despuesDe('MAT', 7, 29, false, 'Estudio')).toEqual([cierre]);
+    expect(registro.despuesDe('LUK', 6, 49, false, 'Devocional')[0]).toBe(cierre);
+    expect(registro.antesDe('MAT', 7, 29, false, 'Estudio')).toEqual([]);
+    expect(registro.despuesDe('MAT', 7, 28, true, 'Estudio')).toEqual([]);
+    expect(registro.despuesDe('MAT', 7, 29, true, 'Lectura')).toEqual([]);
+  });
+  it('admite cierres universales con tarjetas opcionales separados de las aperturas', () => {
+    const unidad = crear('cierre-general', { anclas: librosCanonicos.map(book => ({ book, chapter: 1, afterVerse: 1 })) });
+    const apertura = crear('apertura-general', { anclas: [{ book: 'MAT', chapter: 1, beforeVerse: 1 }] });
+    const registro = crearRegistroIntroducciones([unidad, apertura], librosCanonicos);
+    for (const book of librosCanonicos) expect(registro.despuesDe(book, 1, 1, false, 'Estudio')[0]).toBe(unidad);
+    expect(registro.antesDe('MAT', 1, 1, false, 'Estudio')).toEqual([apertura]);
+  });
+  it('valida anclas mutuamente excluyentes y no permite marcadores vacíos implícitos', () => {
+    const invalidas = [
+      { book: 'MAT', chapter: 5, beforeVerse: 1, afterVerse: 1 },
+      { book: 'MAT', chapter: 5 },
+      { book: 'MAT', chapter: 5, afterVerse: 0 }
+    ] as unknown as BloqueIntroductorio['anclas'];
+    for (const ancla of invalidas) expect(() => crearRegistroIntroducciones([crear('x', { anclas: [ancla] })], librosCanonicos)).toThrow('Ancla introductoria inválida');
+    expect(() => crearRegistroIntroducciones([crear('x', { soloBanner: true })], librosCanonicos)).toThrow('Bloque solo banner con recursos');
+    const ancla = { book: 'MAT', chapter: 7, afterVerse: 29 };
+    expect(() => crearRegistroIntroducciones([crear('x', { anclas: [ancla, ancla] })], librosCanonicos)).toThrow('Ancla introductoria duplicada');
+  });
+  it('muestra los tres banners del piloto en orden y mantiene las demostraciones fuera de la versión oficial', () => {
+    const bienaventuranzas = obtenerIntroduccionesAntesDe('MAT', 5, 3, true, 'Estudio')[0];
+    expect(bienaventuranzas.bannerImage).toContain('banner-bienaventuranzas.webp');
+    expect(bienaventuranzas.soloBanner).toBe(true);
+    expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Estudio')[1]).toBe(bienaventuranzas);
+    const cierre = obtenerCierresDespuesDe('MAT', 7, 29, true, 'Estudio')[0];
+    expect(cierre.bannerImage).toContain('banner-cierre.webp');
+    expect(cierre.bannerConTitulo).toBe(true);
+    expect(obtenerCierresDespuesDe('LUK', 6, 49, true, 'Estudio')[0]).toBe(cierre);
+    expect(obtenerCierresDespuesDe('MAT', 7, 29, false, 'Estudio')).toEqual([]);
+    expect(obtenerCierresDespuesDe('LUK', 6, 49, true, 'Lectura')).toEqual([]);
+    expect(obtenerIntroduccionesAntesDe('MAT', 5, 3, false, 'Estudio')).toEqual([]);
   });
 });

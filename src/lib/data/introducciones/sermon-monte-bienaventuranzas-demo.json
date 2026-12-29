@@ -1,0 +1,23 @@
+{
+  "id": "sermon-monte-bienaventuranzas-demo",
+  "title": "Las Bienaventuranzas",
+  "referencia": "Mateo 5:3–12 · Lucas 6:20–23",
+  "estado": "demostracion",
+  "soloBanner": true,
+  "bannerConTitulo": true,
+  "bannerImage": "images/estudios/sermon-del-monte/banner-bienaventuranzas.webp",
+  "anclas": [
+    {
+      "book": "MAT",
+      "chapter": 5,
+      "beforeVerse": 3,
+      "orden": 10
+    },
+    {
+      "book": "LUK",
+      "chapter": 6,
+      "beforeVerse": 20,
+      "orden": 10
+    }
+  ]
+}

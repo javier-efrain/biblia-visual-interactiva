@@ -1,27 +1,32 @@
 import type { EstudioCompartido, TarjetaRecurso } from './registro-capitulos';
 
-/** Una ubicación editorial no es un versículo nuevo ni una división narrativa. */
-export type AnclaIntroductoria = {
+/** Una ubicación editorial no es un versículo nuevo ni una división narrativa.
+ * Se fija a un versículo real, antes (apertura/subunidad) o después (cierre). */
+export type AnclaEditorial = {
   book: string;
   chapter: number;
-  beforeVerse: number;
   orden?: number;
-};
+} & ({ beforeVerse: number; afterVerse?: never } | { afterVerse: number; beforeVerse?: never });
+export type AnclaIntroductoria = AnclaEditorial;
 export type EstadoIntroduccion = 'aprobado' | 'demostracion';
 export type BloqueIntroductorio = EstudioCompartido & {
   estado: EstadoIntroduccion;
   referencia: string;
-  anclas: AnclaIntroductoria[];
+  anclas: AnclaEditorial[];
+  /** Marcador de apertura, subunidad o cierre sin tarjetas; admite banner CSS o imagen. */
+  soloBanner?: boolean;
 };
 export type ModoIntroduccion = 'Lectura' | 'Estudio' | 'Devocional';
 
 type Entrada = { bloque: BloqueIntroductorio; orden: number };
-const clave = (book: string, chapter: number, verse: number) => `${book}:${chapter}:${verse}`;
+type PosicionEditorial = 'antes' | 'despues';
+const clave = (book: string, chapter: number, verse: number, posicion: PosicionEditorial) => `${book}:${chapter}:${verse}:${posicion}`;
 const tieneTexto = (s: unknown): s is string => typeof s === 'string' && s.trim().length > 0;
 const enteroPositivo = (n: number) => Number.isSafeInteger(n) && n > 0;
 
 export function visibleEnModo(bloque: BloqueIntroductorio, modo: ModoIntroduccion): boolean {
   if (modo === 'Lectura') return false;
+  if (bloque.soloBanner === true) return true;
   if (modo === 'Devocional') return !!bloque.devocional?.length;
   return !!(bloque.contexto?.length || bloque.central?.length || bloque.ensenanza?.length);
 }
@@ -65,16 +70,22 @@ export function crearRegistroIntroducciones(
         cantidad++;
       }
     }
-    if (!cantidad) throw Error('Introducción sin recursos: ' + bloque.id);
+    if (bloque.soloBanner !== undefined && typeof bloque.soloBanner !== 'boolean') throw Error('Indicador de banner inválido: ' + bloque.id);
+    if (bloque.soloBanner === true && cantidad) throw Error('Bloque solo banner con recursos: ' + bloque.id);
+    if (!cantidad && bloque.soloBanner !== true) throw Error('Introducción sin recursos: ' + bloque.id);
     if (!Array.isArray(bloque.anclas) || !bloque.anclas.length) throw Error('Introducción sin anclas: ' + bloque.id);
     const anclas = new Set<string>();
     for (const ancla of bloque.anclas) {
       const orden = ancla.orden ?? 0;
-      if (!canon.has(ancla.book) || !enteroPositivo(ancla.chapter) || !enteroPositivo(ancla.beforeVerse) ||
-          !Number.isSafeInteger(orden) || orden < 0) {
+      const tieneAntes = 'beforeVerse' in ancla;
+      const tieneDespues = 'afterVerse' in ancla;
+      const posicion: PosicionEditorial = tieneAntes ? 'antes' : 'despues';
+      const verse = tieneAntes ? ancla.beforeVerse : ancla.afterVerse;
+      if (tieneAntes === tieneDespues || !canon.has(ancla.book) || !enteroPositivo(ancla.chapter) ||
+          typeof verse !== 'number' || !enteroPositivo(verse) || !Number.isSafeInteger(orden) || orden < 0) {
         throw Error('Ancla introductoria inválida: ' + bloque.id);
       }
-      const id = clave(ancla.book, ancla.chapter, ancla.beforeVerse);
+      const id = clave(ancla.book, ancla.chapter, verse, posicion);
       if (anclas.has(id)) throw Error('Ancla introductoria duplicada: ' + bloque.id + ' ' + id);
       anclas.add(id);
       const entradas = registro.get(id) ?? [];
@@ -85,12 +96,16 @@ export function crearRegistroIntroducciones(
   for (const entradas of registro.values()) {
     entradas.sort((a, b) => a.orden - b.orden || a.bloque.id.localeCompare(b.bloque.id));
   }
+  const obtenerEn = (posicion: PosicionEditorial, book: string, chapter: number, verse: number, esLaboratorio: boolean, modo: ModoIntroduccion) => {
+    if (modo === 'Lectura') return [];
+    return (registro.get(clave(book, chapter, verse, posicion)) ?? [])
+      .filter(({ bloque }) => (bloque.estado === 'aprobado' || esLaboratorio) && visibleEnModo(bloque, modo))
+      .map(({ bloque }) => bloque);
+  };
   return {
-    antesDe(book: string, chapter: number, verse: number, esLaboratorio: boolean, modo: ModoIntroduccion) {
-      if (modo === 'Lectura') return [];
-      return (registro.get(clave(book, chapter, verse)) ?? [])
-        .filter(({ bloque }) => (bloque.estado === 'aprobado' || esLaboratorio) && visibleEnModo(bloque, modo))
-        .map(({ bloque }) => bloque);
-    }
+    antesDe: (book: string, chapter: number, verse: number, esLaboratorio: boolean, modo: ModoIntroduccion) =>
+      obtenerEn('antes', book, chapter, verse, esLaboratorio, modo),
+    despuesDe: (book: string, chapter: number, verse: number, esLaboratorio: boolean, modo: ModoIntroduccion) =>
+      obtenerEn('despues', book, chapter, verse, esLaboratorio, modo)
   };
 }

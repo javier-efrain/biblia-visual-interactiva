@@ -15,7 +15,7 @@
   import BannerNarrativo from '../lib/components/biblia/BannerNarrativo.svelte';
   import RecursosBloque from '../lib/components/biblia/RecursosBloque.svelte';
   import BloqueIntroductorio from '../lib/components/biblia/BloqueIntroductorio.svelte';
-  import { obtenerIntroduccionesAntesDe } from '../lib/data/biblia/registro-introducciones';
+  import { obtenerIntroduccionesAntesDe, obtenerCierresDespuesDe } from '../lib/data/biblia/registro-introducciones';
 
   type Versiculo = { verse: number; text: string };
   type Libro = { name: string; chapters: Record<string, Versiculo[]> };
@@ -348,6 +348,9 @@
               {#each divisionesActuales.filter((division) => division.endVerse === versiculo.verse) as division (division.id)}
                 {#if modoLectura === 'Estudio'}<RecursosBloque posicion="final" tarjetas={bloquesEstudio.find((bloque) => bloque.divisionId === division.id)?.ensenanza ?? []} />{:else if modoLectura === 'Devocional'}<RecursosBloque posicion="final" tarjetas={bloquesDevocional.find((bloque) => bloque.divisionId === division.id)?.devocional ?? []} />{/if}
               {/each}
+              {#each obtenerCierresDespuesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+                <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
+              {/each}
             {/each}
           {:else}
             <div class="contenido-api">{contenidoApi}</div>
@@ -406,6 +409,9 @@
             {/each}
             {#each divisionesActuales.filter((division) => division.endVerse === versiculo.verse) as division (division.id)}
               {#if modoLectura === 'Estudio'}<RecursosBloque posicion="final" tarjetas={bloquesEstudio.find((bloque) => bloque.divisionId === division.id)?.ensenanza ?? []} />{:else if modoLectura === 'Devocional'}<RecursosBloque posicion="final" tarjetas={bloquesDevocional.find((bloque) => bloque.divisionId === division.id)?.devocional ?? []} />{/if}
+            {/each}
+            {#each obtenerCierresDespuesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+              <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
             {/each}
           {/each}
           {/if}
