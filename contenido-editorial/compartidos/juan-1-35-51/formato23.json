@@ -9,7 +9,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "3d0c7ece19644912c3687e9d94623b955cb3cf9b92149db808ba77b7e99728e6"
+      "sha256": "95caa79e64b23c9c153a354444436ea7bf07ba86a84ba3775de92ce46d7488d2"
     },
     {
       "id": "juan-1-35-51-exegesis",
@@ -17,7 +17,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "37350b48f5ea0ea865b040d06d9f3c6d317c1adeb99f82c8bdda85d650e4a05f"
+      "sha256": "9ff38c58f5f680eac334728e28e37b696d0f36b5847d188026c8a0a0dae70dd9"
     },
     {
       "id": "juan-1-35-51-ensenanza",
@@ -25,15 +25,7 @@
       "navegacion": false,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "083e0421ab14afdfcb946dd666738d876bac615df5e47ec12f6806758f8ba556"
-    },
-    {
-      "id": "juan-1-35-51-devocional",
-      "archivo": "devocional.md",
-      "navegacion": false,
-      "tablas": "tabla",
-      "estado": "aprobado",
-      "sha256": "9524ab8bb4a1dfce8d75c3a9311578d9f4a0a3d5d01fe33f5da072a609c288d3"
+      "sha256": "a4b02d63940180b563324bfa119c570e74e6713ccf5b4f85e861edeb2d6c130b"
     }
   ]
 }

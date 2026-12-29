@@ -1,42 +1,23 @@
-# Cuando comienza el camino
+# **Bloque 1: El lugar de Juan 1:35–51 en el Cuarto Evangelio y en la Etapa 2**
 
-Antes de que Jesús realizara el primero de los signos narrados por Juan, ya había hombres que habían comenzado a seguirlo. Todavía no habían visto el agua convertida en vino ni conocían la magnitud de su misión. ¿Qué los llevó entonces a reconocerlo como aquel a quien estaban esperando?
+En la arquitectura del Cuarto Evangelio, **Juan 1:35–51** funciona como el puente narrativo que transforma el testimonio público de Juan el Bautista (1:19–34) en el inicio concreto de la comunidad discipular. Dentro de la cronología BVI, estos versículos abren la **Sub-etapa 2C** (primeros discípulos y señales iniciales), agrupando el encuentro junto al Jordán (**\#14**, 1:35–42) y el llamado en Galilea (\#15, 1:43–51) como una unidad continua antes de la primera señal en Caná (Juan 2:1–11).
 
-## Un pueblo que esperaba
+A diferencia de los Evangelios sinópticos —que narran el llamado de los pescadores junto al mar de Galilea (Mateo 4:18–22; Marcos 1:16–20; Lucas 5:1–11)—, el relato joánico no despliega barcas ni redes, sino una cadena de testimonios y encuentros personales. Como consenso histórico-literario, esta diferencia muestra la autonomía teológica de Juan y su interés por anclar la adhesión inicial en el discernimiento cristológico temprano. Persiste el debate sobre cómo armonizar cronológicamente Juan 1 con el llamado sinóptico del lago, mientras que los esquemas de «doble o triple llamado» permanecen como hipótesis interpretativas y no como dato explícito del texto.
 
-La historia comienza dentro de Israel, una sociedad cuya memoria religiosa estaba profundamente vinculada con las promesas de Dios. La Ley y los Profetas no eran simplemente documentos antiguos: proporcionaban categorías para interpretar el presente y esperar el futuro.
+# **Bloque 2: Dos polos geográficos: la ribera del Jordán y la periferia de Galilea**
 
-Durante el dominio romano, esas esperanzas podían adquirir dimensiones religiosas y políticas. Sin embargo, no todos los judíos esperaban exactamente lo mismo. Las Escrituras ofrecían imágenes diversas de restauración, realeza y liberación. La expectativa de un rey relacionado con David convivía con otras maneras de concebir la intervención divina.
+El pasaje se mueve entre dos escenarios muy distintos del mapa del siglo I. El primero es la franja fronteriza y austera del bajo valle del Jordán, vinculada al bautismo de Juan y alejada del centro institucional de Jerusalén. En el imaginario religioso de la época, el río evocaba tránsito, preparación y renovación pactual, funcionando como un umbral fuera de la órbita directa del Templo.
 
-Por eso, cuando Andrés anuncia que ha encontrado al Mesías, está diciendo mucho más que haber conocido a un maestro interesante. Está relacionando a Jesús con una esperanza que lo precedía.
+El segundo escenario es el desplazamiento hacia Galilea, donde el texto nombra dos aldeas periféricas con peso cultural muy distinto: Betsaida, ciudad vinculada a Andrés, Pedro y Felipe, y Nazaret, una pequeña localidad agrícola de las colinas galileas sin prestigio institucional ni peso en la literatura antigua fuera de los Evangelios. Esa distancia entre la grandiosidad esperada en Jerusalén y la modestia real de las aldeas del norte prepara el choque cultural que atraviesa el diálogo sobre el origen del Mesías.
 
-## El ministerio de Juan el Bautista
+# **Bloque 3: El discipulado en el siglo I, la lengua bilingüe y los títulos mesiánicos**
 
-Los primeros personajes del relato ya eran discípulos de otro maestro: Juan el Bautista. Su actividad alrededor del Jordán había despertado preguntas acerca de su identidad. En Juan 1:19–28, una delegación procedente de Jerusalén le pregunta si es el Cristo, Elías o el profeta esperado. Él rechaza identificarse como el Mesías y presenta su misión como preparación para alguien mayor.
+En el judaísmo del Segundo Templo, el vínculo entre maestro y discípulo (*rabí*) giraba en torno a la escucha, la imitación de vida y la transmisión de la Torá. En el plano lingüístico y social, el entorno de Judea y Galilea combinaba el uso cotidiano del arameo con el griego de comunicación amplia, lo que explica la naturalidad de equivalencias y dobles nombres como *Simón / Cefas / Pedro* o la traducción de *Mesías* como *Cristo*.
 
-El evangelista insiste en que Juan no era la luz, sino un testigo de ella. Esta distinción explica por qué dos de sus discípulos terminan siguiendo a Jesús. Su partida no significa necesariamente un fracaso del Bautista: expresa precisamente la orientación de su ministerio.
+Al mismo tiempo, las expectativas mesiánicas del período no eran uniformes: convivían imágenes de un rey davídico, un profeta semejante a Moisés, un ungido sacerdotal o una figura escatológica venida de lo alto. Por eso, que un grupo pequeño de seguidores pase en pocos versículos de un tratamiento respetuoso de maestro (*Rabí*) a títulos de máxima carga política y pactual («Mesías», «Hijo de Dios», «Rey de Israel») refleja la intensidad de las esperanzas que circulaban en Israel antes de que el ministerio público de Jesús definiera el verdadero sentido de esos nombres.
 
-El escenario inicial se relaciona con Betania al otro lado del Jordán, mencionada en 1:28. Su identificación geográfica exacta sigue siendo discutida, de modo que no es posible reconstruir con seguridad el itinerario de estos primeros encuentros.
+# **Bloque 4: La memoria patriarcal de Jacob y la promesa de los cielos abiertos**
 
-## De la región del Jordán a Galilea
+Para los oyentes formados en las Escrituras de Israel, la escena en Galilea resonaba sobre el trasfondo antiguo del patriarca Jacob. La distinción entre el nombre ancestral de Jacob —asociado a la astucia y al engaño— y el ideal de un verdadero «israelita» sin doblez activaba la memoria del pacto y de la transformación del carácter.
 
-El relato introduce varios lugares que volverán a aparecer en el Evangelio. Betsaida es presentada como la ciudad de origen de Felipe, Andrés y Pedro. Estaba vinculada con la región del lago de Galilea, aunque su identificación arqueológica concreta es objeto de discusión.
-
-Nazaret aparece como la localidad de procedencia de Jesús. No tenía el prestigio de Jerusalén ni ocupa un lugar destacado en las expectativas mesiánicas explícitas del Antiguo Testamento. Esto ayuda a comprender la sorpresa de Natanael, aunque no conocemos la razón precisa de su objeción.
-
-El evangelista también relaciona posteriormente a Natanael con Caná de Galilea (21:2). Allí, en el capítulo siguiente, tendrá lugar el primer signo de Jesús. El desplazamiento hacia Galilea prepara así una nueva etapa narrativa.
-
-## ¿Es el mismo llamado de los otros evangelios?
-
-Mateo 4:18–22 y Marcos 1:16–20 presentan a Jesús llamando a pescadores junto al lago. Lucas 5:1–11 relaciona el llamado con una pesca extraordinaria. Juan, en cambio, describe encuentros personales, testimonios y conversaciones.
-
-Mateo y Marcos sitúan el llamado junto al lago después del arresto del Bautista; en Juan, el Bautista todavía está activo. Es posible comprender estos acontecimientos como momentos diferentes de un proceso de discipulado. Sin embargo, ningún evangelista proporciona una cronología suficientemente detallada para reconstruir con absoluta seguridad todas sus relaciones temporales. Conviene reconocer la particularidad de cada narración.
-
-## Una historia de descubrimiento
-
-Juan ya ha presentado a Jesús como la Palabra que se hizo carne. El lector posee, por tanto, información que los personajes todavía están comenzando a descubrir.
-
-A medida que aparecen Andrés, Simón, Felipe y Natanael, surgen diferentes maneras de nombrar a Jesús. Cada encuentro contribuye a mostrar quién es aquel a quien siguen. La pregunta que sostiene la historia no es solamente cómo llegaron estos hombres a convertirse en discípulos, sino quién es Jesús para merecer que lo sigan.
-
-## Fuentes
-Juan 1:1–51; 2:1–11; 21:2; Mateo 4:18–22; Marcos 1:16–20; Lucas 5:1–11; 2 Samuel 7:12–16. Texto griego cotejado: SBLGNT (2010), https://biblehub.com/sbl/john/1.htm. Cotejo sinóptico en BSB: https://biblehub.com/matthew/4.htm ; https://biblehub.com/mark/1.htm ; https://biblehub.com/luke/5.htm .
+Más aún, la imagen del cielo abierto y los ángeles que suben y bajan remite directamente al sueño de Jacob en Betel (Génesis 28:12), donde una escala unía la tierra y el cielo en el lugar de la presencia divina. En el horizonte literario del Cuarto Evangelio, ese telón de fondo anuncia que la comunión entre Dios y el mundo ya no depende de un punto geográfico fijo, sino que encuentra su centro vivo en la persona del Hijo del hombre, dejando preparado el terreno para que la Exégesis recorra luego paso a paso cada diálogo y confesión de Juan 1:35–51.
