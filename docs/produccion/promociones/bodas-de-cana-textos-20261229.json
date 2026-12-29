@@ -1,0 +1,11 @@
+{
+  "id": "bodas-de-cana",
+  "solicitud": "bodas-de-cana-textos-20261229",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52524642016,
+  "artefacto": {
+    "id": 18145362592,
+    "digest": "sha256:cd61f0b67c747d74c06f5d7bb9a4b5c9689b4a16c04e8bb40a7dc81cec36a173"
+  }
+}
