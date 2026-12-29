@@ -19,4 +19,13 @@
 
 ## Validación previa
 
-Regeneración íntegra de índices mediante `scripts/editorial.mjs` con los 31 manifiestos recuperados y archivos cotejados por Git blob SHA. El índice de originales históricos y las divisiones permanecen idénticos; revisión generada contiene exactamente tres roles de Juan 1:35–51. Cuatro apartados válidos en Contexto y cuatro en Exégesis, Enseñanza continua. Pendiente del resultado CI, promoción y despliegue del candidato antes de revisión visual en laboratorio. Publicación oficial no autorizada.
+Regeneración íntegra de índices mediante `scripts/editorial.mjs` con los 31 manifiestos recuperados y archivos cotejados por Git blob SHA. El índice de originales históricos y las divisiones permanecen idénticos; revisión generada contiene exactamente tres roles de Juan 1:35–51. Cuatro apartados válidos en Contexto y cuatro en Exégesis, Enseñanza continua. CI del candidato, promoción y despliegue confirmados; pendiente únicamente revisión funcional por el usuario. Publicación oficial no autorizada.
+
+## Integración y despliegue comprobados — 29/12/2026
+
+- PR #17: https://github.com/javier-efrain/biblia-visual-interactiva/pull/17
+- Candidato: `d6175336cae3f727fe83a3ad89560830bedbbc22`; ejecución [52505157143](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52505157143) exitosa: check (0 errores y 0 advertencias Svelte), test y build.
+- Promovido de forma selectiva a develop en `dc178939d5f9d2b89279cbca90d5d3ba4388f017`; [despliegue 52505345639](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52505345639) completado con build y deploy exitosos.
+- Lectura posterior de los tres originales, investigación, manifiesto, descriptor e índice generado: coincidencia exacta. Directorio visual anterior ausente de develop; versión previa recuperable en `08fe68ea2313c815a17d9d242474130bb3237023`.
+- Main comprobado sin cambios: `903a89c91afa1fe9e4efe3573df42a7fba339212`.
+- Siguiente: usuario revisa el estudio en laboratorio; planificación y aprobación individual de RVE nuevos y banner. No publicar el reemplazo en main sin autorización explícita.
