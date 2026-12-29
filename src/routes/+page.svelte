@@ -14,6 +14,8 @@
   import { obtenerCapituloBVI, idCanonico, numeroCanonico } from '../lib/data/biblia/registro-capitulos';
   import BannerNarrativo from '../lib/components/biblia/BannerNarrativo.svelte';
   import RecursosBloque from '../lib/components/biblia/RecursosBloque.svelte';
+  import BloqueIntroductorio from '../lib/components/biblia/BloqueIntroductorio.svelte';
+  import { obtenerIntroduccionesAntesDe, obtenerCierresDespuesDe } from '../lib/data/biblia/registro-introducciones';
 
   type Versiculo = { verse: number; text: string };
   type Libro = { name: string; chapters: Record<string, Versiculo[]> };
@@ -31,7 +33,7 @@
   let modoNoche = $state(false);
   let modoLectura = $state<'Lectura' | 'Estudio' | 'Devocional'>('Estudio');
   let temaLectura = $state('Clásico');
-  let estiloDivisiones = $state<'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'>('Editorial');
+  let estiloDivisiones = $state<'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'>('Banner imagen');
   let version = $state('local');
   let versiones = $state<VersionApi[]>([]);
   let librosApi = $state<LibroApi[]>([]);
@@ -330,6 +332,9 @@
           <h2 class="titulo-lectura">{librosApi.find((item) => item.id === libroApiId)?.name ?? 'Biblia'} {numeroCapituloApi}</h2>
           {#if versiculosApi.length}
             {#each versiculosApi as versiculo (versiculo.verse)}
+              {#each obtenerIntroduccionesAntesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+                <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
+              {/each}
               {#each divisionesActuales.filter((division) => division.startVerse === versiculo.verse) as division (division.id)}
                 <BannerNarrativo division={division} estilo={estiloDivisiones} libro={version === 'local' ? (libro?.name ?? '') : (librosApi.find(item => item.id === libroApiId)?.name ?? 'Biblia')} capitulo={version === 'local' ? capitulo : numeroCapituloApi} imagen={division.bannerImage ?? capituloBVI?.bannerImage} />
               {/each}
@@ -342,6 +347,9 @@
               {/each}
               {#each divisionesActuales.filter((division) => division.endVerse === versiculo.verse) as division (division.id)}
                 {#if modoLectura === 'Estudio'}<RecursosBloque posicion="final" tarjetas={bloquesEstudio.find((bloque) => bloque.divisionId === division.id)?.ensenanza ?? []} />{:else if modoLectura === 'Devocional'}<RecursosBloque posicion="final" tarjetas={bloquesDevocional.find((bloque) => bloque.divisionId === division.id)?.devocional ?? []} />{/if}
+              {/each}
+              {#each obtenerCierresDespuesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+                <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
               {/each}
             {/each}
           {:else}
@@ -386,6 +394,9 @@
           {:else}
           <h2 class="titulo-lectura">{libro.name} {capitulo}</h2>
           {#each versiculos as versiculo (versiculo.verse)}
+            {#each obtenerIntroduccionesAntesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+              <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
+            {/each}
             {#each divisionesActuales.filter((division) => division.startVerse === versiculo.verse) as division (division.id)}
               <BannerNarrativo division={division} estilo={estiloDivisiones} libro={version === 'local' ? (libro?.name ?? '') : (librosApi.find(item => item.id === libroApiId)?.name ?? 'Biblia')} capitulo={version === 'local' ? capitulo : numeroCapituloApi} imagen={division.bannerImage ?? capituloBVI?.bannerImage} />
             {/each}
@@ -398,6 +409,9 @@
             {/each}
             {#each divisionesActuales.filter((division) => division.endVerse === versiculo.verse) as division (division.id)}
               {#if modoLectura === 'Estudio'}<RecursosBloque posicion="final" tarjetas={bloquesEstudio.find((bloque) => bloque.divisionId === division.id)?.ensenanza ?? []} />{:else if modoLectura === 'Devocional'}<RecursosBloque posicion="final" tarjetas={bloquesDevocional.find((bloque) => bloque.divisionId === division.id)?.devocional ?? []} />{/if}
+            {/each}
+            {#each obtenerCierresDespuesDe(referencia.book, referencia.chapter, versiculo.verse, esLaboratorio, modoLectura) as bloque (bloque.id)}
+              <BloqueIntroductorio {bloque} modo={modoLectura} estilo={estiloDivisiones} libro={referencia.book} capitulo={referencia.chapter} />
             {/each}
           {/each}
           {/if}

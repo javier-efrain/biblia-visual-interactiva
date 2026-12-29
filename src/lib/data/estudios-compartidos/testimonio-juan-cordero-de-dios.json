@@ -1,0 +1,87 @@
+{
+  "id": "testimonio-juan-cordero-de-dios",
+  "title": "He aquí el Cordero de Dios",
+  "contexto": [
+    {
+      "id": "testimonio-juan-cordero-de-dios-contexto",
+      "title": "El contexto del testimonio de Juan",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "testimonio-juan-cordero-de-dios-ensenanza",
+      "title": "Señalar a Jesús, el Cordero de Dios",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "testimonio-juan-cordero-de-dios-exegesis",
+      "title": "El Cordero de Dios y el Espíritu que permanece",
+      "type": "exegesis"
+    },
+    {
+      "id": "testimonio-juan-cordero-de-dios-rve-01",
+      "title": "Del bautismo al testimonio",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-01.webp",
+        "alt": "Del bautismo al testimonio. Distingue el acontecimiento del bautismo y el testimonio retrospectivo de Juan, con sus énfasis narrativos.",
+        "description": "Distingue el acontecimiento del bautismo y el testimonio retrospectivo de Juan, con sus énfasis narrativos.",
+        "reference": "Jn 1:29–34; Mt 3:13–17; Mc 1:9–11; Lc 3:21–22"
+      }
+    },
+    {
+      "id": "testimonio-juan-cordero-de-dios-rve-02",
+      "title": "El Cordero de Dios: cuatro antecedentes bíblicos",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-02.webp",
+        "alt": "El Cordero de Dios: cuatro antecedentes bíblicos. Explora cuatro antecedentes bíblicos de la imagen del Cordero de Dios.",
+        "description": "Explora cuatro antecedentes bíblicos de la imagen del Cordero de Dios.",
+        "reference": "Jn 1:29; Gn 22:7–14; Ex 12:3–14,46; Nm 28:3–8; Is 53:4–12"
+      }
+    },
+    {
+      "id": "testimonio-juan-cordero-de-dios-rve-03",
+      "title": "Jesús, el que quita el pecado",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-03.webp",
+        "alt": "Jesús, el que quita el pecado. Explica el alcance y significado del pecado del mundo y la misión redentora de Jesús.",
+        "description": "Explica el alcance y significado del pecado del mundo y la misión redentora de Jesús.",
+        "reference": "Jn 1:29; 3:16–18; 8:34–36; 1 Jn 2:2; Is 53:4–12"
+      }
+    },
+    {
+      "id": "testimonio-juan-cordero-de-dios-rve-04",
+      "title": "Antes que Juan",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-04.webp",
+        "alt": "Antes que Juan. Compara la cronología humana de Juan y Jesús con la preexistencia del Verbo y analiza las tres expresiones de Juan 1:30.",
+        "description": "Compara la cronología humana de Juan y Jesús con la preexistencia del Verbo y analiza las tres expresiones de Juan 1:30.",
+        "reference": "Jn 1:30; Lc 1:26–36,57; Jn 1:1–3,14; 17:5"
+      }
+    },
+    {
+      "id": "testimonio-juan-cordero-de-dios-rve-05",
+      "title": "El Espíritu que permanece",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/testimonio-juan-cordero-de-dios/rve-05.webp",
+        "alt": "El Espíritu que permanece. La señal del descenso y la permanencia del Espíritu, sus antecedentes bíblicos y la comparación de los ministerios de Juan y Jesús.",
+        "description": "La señal del descenso y la permanencia del Espíritu, sus antecedentes bíblicos y la comparación de los ministerios de Juan y Jesús.",
+        "reference": "Jn 1:32–34; 1 S 16:13–14; Is 11:1–2; 42:1; Jn 7:39; 20:22"
+      }
+    }
+  ],
+  "bannerImage": "images/estudios/testimonio-juan-cordero-de-dios/banner.webp",
+  "bannerConTitulo": true
+}

@@ -64,5 +64,12 @@
     }
   ],
   "bannerImage": "images/estudios/visita-magos-oriente/banner.webp",
-  "bannerConTitulo": true
+  "bannerConTitulo": true,
+  "ensenanza": [
+    {
+      "id": "visita-magos-oriente-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ]
 }

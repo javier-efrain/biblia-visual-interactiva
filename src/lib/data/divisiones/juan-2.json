@@ -1,0 +1,14 @@
+{
+  "book": "JHN",
+  "chapter": 2,
+  "sections": [
+    {
+      "id": "jhn-2-bodas-de-cana-1",
+      "startVerse": 1,
+      "endVerse": 12,
+      "title": "Las bodas de Caná y la estancia en Capernaúm",
+      "estudioId": "bodas-de-cana",
+      "afterVerse": 6
+    }
+  ]
+}

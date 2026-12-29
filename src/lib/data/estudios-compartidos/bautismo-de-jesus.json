@@ -1,0 +1,99 @@
+{
+  "id": "bautismo-de-jesus",
+  "title": "El bautismo de Jesús por Juan en el río Jordán",
+  "contexto": [
+    {
+      "id": "bautismo-de-jesus-contexto",
+      "title": "El contexto del bautismo de Jesús",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "bautismo-de-jesus-ensenanza",
+      "title": "Vivir desde nuestra identidad en Cristo",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "bautismo-de-jesus-exegesis",
+      "title": "La revelación del Hijo de Dios",
+      "type": "exegesis"
+    },
+    {
+      "id": "bautismo-de-jesus-rve-01",
+      "title": "De Nazaret al Jordán",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-01.webp",
+        "alt": "De Nazaret al Jordán. Mapa experiencial: corredor hipotético, entorno, distancias y localización tradicional del bautismo.",
+        "description": "Mapa experiencial: corredor hipotético, entorno, distancias y localización tradicional del bautismo.",
+        "reference": "Mc 1:9; Mt 3:13"
+      }
+    },
+    {
+      "id": "bautismo-de-jesus-rve-02",
+      "title": "Jesús y Juan: cumplir toda justicia",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-02.webp",
+        "alt": "Jesús y Juan: cumplir toda justicia. Diálogo previo al bautismo y significado de cumplir toda justicia.",
+        "description": "Diálogo previo al bautismo y significado de cumplir toda justicia.",
+        "reference": "Mt 3:13–15; 21:32"
+      }
+    },
+    {
+      "id": "bautismo-de-jesus-rve-03",
+      "title": "Un acontecimiento, tres evangelios",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-03.webp",
+        "alt": "Un acontecimiento, tres evangelios. Comparación sinóptica y matices propios de Mateo, Marcos y Lucas.",
+        "description": "Comparación sinóptica y matices propios de Mateo, Marcos y Lucas.",
+        "reference": "Mt 3:13–17; Mc 1:9–11; Lc 3:21–22"
+      }
+    },
+    {
+      "id": "bautismo-de-jesus-rve-04",
+      "title": "Los cielos rasgados sobre el Jordán",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-04.webp",
+        "alt": "Los cielos rasgados sobre el Jordán. Descenso del Espíritu, ecos veterotestamentarios y dos rasgamientos en Marcos.",
+        "description": "Descenso del Espíritu, ecos veterotestamentarios y dos rasgamientos en Marcos.",
+        "reference": "Mc 1:10; 15:38; Is 64:1; Gn 1:2"
+      }
+    },
+    {
+      "id": "bautismo-de-jesus-rve-05",
+      "title": "La voz del Padre: Rey y Siervo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-05.webp",
+        "alt": "La voz del Padre: Rey y Siervo. Filiación real y Siervo, alusiones y matiz textual de Lucas.",
+        "description": "Filiación real y Siervo, alusiones y matiz textual de Lucas.",
+        "reference": "Mt 3:17; Sal 2:7; Is 42:1–4; Mt 12:18–21"
+      }
+    },
+    {
+      "id": "bautismo-de-jesus-rve-06",
+      "title": "La identidad antes de la misión",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bautismo-de-jesus/rve-06.webp",
+        "alt": "La identidad antes de la misión. Identidad, gracia, adopción, buenas obras y tres aplicaciones prácticas.",
+        "description": "Identidad, gracia, adopción, buenas obras y tres aplicaciones prácticas.",
+        "reference": "Mt 3:17; 4:1,17; Gá 4:4–7; Ef 2:8–10"
+      }
+    }
+  ],
+  "bannerImage": "images/estudios/bautismo-de-jesus/banner.webp",
+  "bannerConTitulo": true
+}
