@@ -1,0 +1,92 @@
+{
+  "versionLote": 1,
+  "id": "primeros-discipulos-visuales-20261229",
+  "destino": "develop",
+  "aprobado": true,
+  "entregas": [
+    {
+      "versionPaquete": 1,
+      "id": "juan-1-35-51",
+      "lote": "primeros-discipulos-de-jesus",
+      "aprobado": true,
+      "soloVisual": true,
+      "formatoImagen": "webp95",
+      "bannerConTitulo": true,
+      "imagenes": [
+        {
+          "role": "rve-01",
+          "bytes": 564396,
+          "sha256": "71270db281b97b2a64ef23fe707c3fc0eca044e8b84b7b0b9385626fdeabe434"
+        },
+        {
+          "role": "rve-02",
+          "bytes": 726616,
+          "sha256": "4669b6fefac9b625d7eb306cbd8fda3e03f860d09a90e88f3558d898e22ff8e9"
+        },
+        {
+          "role": "rve-03",
+          "bytes": 582982,
+          "sha256": "3e3f233de370e99cb8237941344795dda29212859918cdf1c3ab430e7cffc516"
+        },
+        {
+          "role": "rve-04",
+          "bytes": 695258,
+          "sha256": "1a48962086d165d14faff9710020a3f83a54a70668b7f2cc9ba349f36de70d4d"
+        },
+        {
+          "role": "rve-05",
+          "bytes": 815906,
+          "sha256": "af4f234da3958979b3a73bab9e59c0306cb4883559d74e27da774bfa507e5584"
+        },
+        {
+          "role": "rve-06",
+          "bytes": 568696,
+          "sha256": "b47903c119c5fa7766b5e16cf94ca4b9497046d4f95963b4ce06696b79ca4ddf"
+        },
+        {
+          "role": "banner",
+          "bytes": 551242,
+          "sha256": "7cbd2d5761586ca0e2cfef608ec3528179e79251c8a683b41d62b835300dda8b"
+        }
+      ],
+      "rve": [
+        {
+          "role": "rve-01",
+          "title": "Una cadena de encuentros",
+          "description": "La sucesión de testimonios y encuentros personales que conduce a los primeros discípulos a Jesús.",
+          "reference": "Juan 1:35–51"
+        },
+        {
+          "role": "rve-02",
+          "title": "Del Jordán a Galilea: un cambio de escenario",
+          "description": "Cartografía experiencial del cambio de escenario y del contexto de Betsaida y Nazaret, distinguiendo datos e hipótesis.",
+          "reference": "Juan 1:35–51"
+        },
+        {
+          "role": "rve-03",
+          "title": "¿Fueron llamados dos veces los discípulos?",
+          "description": "Comparación del primer encuentro joánico con los llamados narrados por los sinópticos, sin imponer una cronología única.",
+          "reference": "Juan 1:35–51; Mateo 4:12–22; Marcos 1:14–20; Lucas 5:1–11"
+        },
+        {
+          "role": "rve-04",
+          "title": "De Simón a Pedro: el significado de una nueva identidad",
+          "description": "El significado de Cefas y Pedro y el desarrollo de la vocación de Simón durante su seguimiento de Jesús.",
+          "reference": "Juan 1:40–42"
+        },
+        {
+          "role": "rve-05",
+          "title": "¿Quién es realmente Jesús? Los títulos de Juan 1:35–51",
+          "description": "Los títulos y confesiones cristológicas que revelan la identidad de Jesús en el relato.",
+          "reference": "Juan 1:35–51"
+        },
+        {
+          "role": "rve-06",
+          "title": "De la escalera de Jacob a Jesús: el cielo y la tierra",
+          "description": "Correspondencias entre la visión de Jacob y la promesa de Jesús acerca del Hijo del hombre.",
+          "reference": "Génesis 28:10–22; Juan 1:43–51"
+        }
+      ]
+    }
+  ]
+}
