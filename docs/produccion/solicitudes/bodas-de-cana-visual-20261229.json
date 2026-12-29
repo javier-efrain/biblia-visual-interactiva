@@ -1,0 +1,84 @@
+{
+  "versionPaquete": 1,
+  "id": "bodas-de-cana",
+  "lote": "bodas-de-cana-rve-banner-20261229",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "rve-01",
+      "bytes": 808612,
+      "sha256": "7fc1f8aeb97a73df4043043a41d5b6df344558f6ecbdaf62b8de5edf4d7d1b57"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 750838,
+      "sha256": "8865dfb90c08ae9fd380d70842b5314718d631b0667276c3a5ae3de37064b435"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 682588,
+      "sha256": "5b450b73946b1281f5f5e03890ee7866197ef3cabd74e660278b7d3d25932161"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 702586,
+      "sha256": "0c2045de693f6e27e849a41f585668e50f5bd99039a9ae6770dda2fe65e753d1"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 794140,
+      "sha256": "ecce7508dd6f3b34e99b54fb53ad3a98fa749d5e369413d227c38069f904a07b"
+    },
+    {
+      "role": "rve-07",
+      "bytes": 636440,
+      "sha256": "8e92fcf912daf1bd45db7037c83ca6c7ab9bcbb59c627a218afa5c96ce4e74a7"
+    },
+    {
+      "role": "banner",
+      "bytes": 471440,
+      "sha256": "27f0e65b25f0488b331284663235bc2115efe97d480ebef3c75128e0f76e3e27"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "De Caná a Capernaúm",
+      "description": "Cartografía experiencial de dos itinerarios orientativos entre Caná y Capernaúm; distancias y tiempos estimados según la identificación de Khirbet Qana.",
+      "reference": "Juan 2:1–12"
+    },
+    {
+      "role": "rve-02",
+      "title": "¿Por qué era tan grave quedarse sin vino?",
+      "description": "Contexto cultural del banquete nupcial, hospitalidad y honor familiar.",
+      "reference": "Juan 2:1–3, 9–10"
+    },
+    {
+      "role": "rve-03",
+      "title": "Aún no ha llegado mi hora",
+      "description": "Recorrido literario y teológico del motivo de la hora de Jesús en el Evangelio de Juan.",
+      "reference": "Juan 2:4; 7:30; 8:20; 12:23–33; 13:1; 17:1; 19–20"
+    },
+    {
+      "role": "rve-04",
+      "title": "El secreto de las seis tinajas",
+      "description": "Contexto arqueológico de las vasijas de caliza, pureza ritual y magnitud de la provisión estimada.",
+      "reference": "Juan 2:6–11"
+    },
+    {
+      "role": "rve-06",
+      "title": "El vino prometido por los profetas",
+      "description": "Resonancias temáticas de las promesas de restauración y salvación con el signo de Caná, sin confundirlas con predicciones directas.",
+      "reference": "Juan 2:6–11; Amós 9:11–15; Joel 3:16–18; Jeremías 31:10–14; Isaías 25:6–9"
+    },
+    {
+      "role": "rve-07",
+      "title": "Los siete signos de Juan",
+      "description": "Recorrido de descubrimiento estático: Caná revelado como primer signo de la selección tradicional, los seis siguientes por descubrir con sus referencias. Interactividad real pendiente de desarrollo.",
+      "reference": "Juan 2:1–11; 4:54; 20:30–31"
+    }
+  ]
+}
