@@ -15,6 +15,90 @@
       "title": "El Hijo de Dios frente al adversario",
       "type": "exegesis",
       "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-exegesis.webp"
+    },
+    {
+      "id": "tentacion-de-jesus-rve-01",
+      "title": "Del Jordán al desierto de Judea",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-01.webp",
+        "alt": "Del Jordán al desierto de Judea. Mapa experiencial del entorno y recorrido ilustrativo desde el Jordán hacia el desierto; ubicación y ruta no exactas.",
+        "description": "Mapa experiencial del entorno y recorrido ilustrativo desde el Jordán hacia el desierto; ubicación y ruta no exactas.",
+        "reference": "Mt 4:1–2; Mc 1:12–13; Lc 4:1–2"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-02",
+      "title": "Cuarenta días y cuarenta años",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-02.webp",
+        "alt": "Cuarenta días y cuarenta años. Comparación de Israel, Moisés, Elías y Jesús; Deuteronomio como vínculo principal.",
+        "description": "Comparación de Israel, Moisés, Elías y Jesús; Deuteronomio como vínculo principal.",
+        "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13; Dt 8:2–3"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-03",
+      "title": "Convertir piedras en pan",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-03.webp",
+        "alt": "Convertir piedras en pan. Versión B aprobada, contraste entre el desierto y la multiplicación de los panes; Deuteronomio 8:3.",
+        "description": "Versión B aprobada, contraste entre el desierto y la multiplicación de los panes; Deuteronomio 8:3.",
+        "reference": "Mt 4:3–4; Lc 4:3–4"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-04",
+      "title": "El pináculo del templo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-04.webp",
+        "alt": "El pináculo del templo. Reconstrucción orientativa del templo; Salmo 91, Deuteronomio 6:16 y Masá.",
+        "description": "Reconstrucción orientativa del templo; Salmo 91, Deuteronomio 6:16 y Masá.",
+        "reference": "Mt 4:5–7; Lc 4:9–12"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-05",
+      "title": "Los reinos del mundo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-05.webp",
+        "alt": "Los reinos del mundo. Dos montañas, dos caminos: oferta condicionada frente a servicio y autoridad tras la resurrección; visión simbólica.",
+        "description": "Dos montañas, dos caminos: oferta condicionada frente a servicio y autoridad tras la resurrección; visión simbólica.",
+        "reference": "Mt 4:8–10; Lc 4:5–8; Mt 20:25–28; 28:16–20"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-06",
+      "title": "Entre las fieras y los ángeles",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-06.webp",
+        "alt": "Entre las fieras y los ángeles. Fauna regional posible, sin identificar animales del episodio; servicio angelical y comparación con Elías.",
+        "description": "Fauna regional posible, sin identificar animales del episodio; servicio angelical y comparación con Elías.",
+        "reference": "Mc 1:12–13; Mt 4:11; 1 R 19:5–8"
+      }
+    },
+    {
+      "id": "tentacion-de-jesus-rve-07",
+      "title": "Tres evangelios, un mismo acontecimiento",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-07.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/tentacion-de-jesus/rve-07.webp",
+        "alt": "Tres evangelios, un mismo acontecimiento. Comparación sinóptica: secuencia narrativa de Mateo y Lucas, sumario de Marcos y respuestas desde Deuteronomio.",
+        "description": "Comparación sinóptica: secuencia narrativa de Mateo y Lucas, sumario de Marcos y respuestas desde Deuteronomio.",
+        "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13"
+      }
     }
   ],
   "ensenanza": [
@@ -32,5 +116,7 @@
       "type": "devocional",
       "image": "/biblia-visual-interactiva/miniaturas/marcos-01-03-devocional.webp"
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/tentacion-de-jesus/banner.webp",
+  "bannerConTitulo": true
 }
