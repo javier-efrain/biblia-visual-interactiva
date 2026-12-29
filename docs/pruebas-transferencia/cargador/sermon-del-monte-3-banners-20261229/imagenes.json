@@ -1,0 +1,23 @@
+{
+  "id": "sermon-del-monte-3-banners-20261229",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/sermon-del-monte-3-banners-20261229/banner.webp",
+      "original": "banner.webp",
+      "bytes": 609956,
+      "sha256": "59dac652fdba1475b261282b5589d58ae5748668655593a8a1a9470a10e70d12"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/sermon-del-monte-3-banners-20261229/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 520882,
+      "sha256": "3afbe64f99f9811f2a097cd7dbd529512c78d2385b2b259e5d17865e131dcfa6"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/sermon-del-monte-3-banners-20261229/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 546964,
+      "sha256": "e4c48cdd73e442c5c7f4907a818d75a1d537971581244e9bad0cd48871571d9d"
+    }
+  ]
+}
