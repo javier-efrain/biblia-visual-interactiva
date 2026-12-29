@@ -1,0 +1,95 @@
+{
+  "versionPaquete": 1,
+  "id": "tentacion-de-jesus",
+  "lote": "tentacion-de-jesus-renovacion-20261228",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "banner",
+      "bytes": 361676,
+      "sha256": "c42bf1494a6a6a6d87fdfc43076e00b99c20969d081181e994d8e7fc5c8c488a"
+    },
+    {
+      "role": "rve-01",
+      "bytes": 880782,
+      "sha256": "b29064900e4b03f6ab1a33e2ba1c12eb9878d52e098dd3fce12d591c69fcb8ed"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 641462,
+      "sha256": "9b697d661527a4bbedcde1072f71a223c4a6e83e98172b140330f240dbe5766d"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 608222,
+      "sha256": "353d6bd6119c780c18e3e1ad009399a25eb7fb7c9a02f5d6f1e684d0545dba87"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 667620,
+      "sha256": "09affef6f485cf9a04c1e97736f82fcaed87f7a0a06d03b9841a530aed2becc4"
+    },
+    {
+      "role": "rve-05",
+      "bytes": 592014,
+      "sha256": "399441ee9969ae2f7a7480a42887b2fe8c6d4a7ec1b2406d6c86e143217e7750"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 607978,
+      "sha256": "1daf06713653ef13b12a7afea2db5eb42d32aceb031af82fa708720b17c33cda"
+    },
+    {
+      "role": "rve-07",
+      "bytes": 715544,
+      "sha256": "824c93dea6503976dba06a6f331bd01580fa3ba32173fee6d0637c4e719df982"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "Del Jordán al desierto de Judea",
+      "description": "Mapa experiencial del entorno y recorrido ilustrativo desde el Jordán hacia el desierto; ubicación y ruta no exactas.",
+      "reference": "Mt 4:1–2; Mc 1:12–13; Lc 4:1–2"
+    },
+    {
+      "role": "rve-02",
+      "title": "Cuarenta días y cuarenta años",
+      "description": "Comparación de Israel, Moisés, Elías y Jesús; Deuteronomio como vínculo principal.",
+      "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13; Dt 8:2–3"
+    },
+    {
+      "role": "rve-03",
+      "title": "Convertir piedras en pan",
+      "description": "Versión B aprobada, contraste entre el desierto y la multiplicación de los panes; Deuteronomio 8:3.",
+      "reference": "Mt 4:3–4; Lc 4:3–4"
+    },
+    {
+      "role": "rve-04",
+      "title": "El pináculo del templo",
+      "description": "Reconstrucción orientativa del templo; Salmo 91, Deuteronomio 6:16 y Masá.",
+      "reference": "Mt 4:5–7; Lc 4:9–12"
+    },
+    {
+      "role": "rve-05",
+      "title": "Los reinos del mundo",
+      "description": "Dos montañas, dos caminos: oferta condicionada frente a servicio y autoridad tras la resurrección; visión simbólica.",
+      "reference": "Mt 4:8–10; Lc 4:5–8; Mt 20:25–28; 28:16–20"
+    },
+    {
+      "role": "rve-06",
+      "title": "Entre las fieras y los ángeles",
+      "description": "Fauna regional posible, sin identificar animales del episodio; servicio angelical y comparación con Elías.",
+      "reference": "Mc 1:12–13; Mt 4:11; 1 R 19:5–8"
+    },
+    {
+      "role": "rve-07",
+      "title": "Tres evangelios, un mismo acontecimiento",
+      "description": "Comparación sinóptica: secuencia narrativa de Mateo y Lucas, sumario de Marcos y respuestas desde Deuteronomio.",
+      "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13"
+    }
+  ]
+}
