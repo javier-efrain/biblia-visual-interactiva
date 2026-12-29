@@ -19,3 +19,6 @@
 | INVESTIGACION.md | https://docs.google.com/document/d/1UWi-vhPw5BHXjKHFZnr28P4uL12vJprlsDkn7vqIrF0 | `0ee6e80549855d13338699b370ab97e16f915ad028e2d3e1e668b70edb73acaa` |
 
 Siguiente: confirmar despliegue del laboratorio, revisión del usuario, planificación RVE y aprobación.
+
+## Despliegue comprobado
+Reintento de la ejecución [52524984420](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52524984420) sobre develop actualizado: build y deploy completados con éxito; sincronización de índices superada. Pendiente prueba visual por el usuario. No se modificó main. Investigación recuperada y verificada exactamente. Siguiente: planificar RVE y banner tras revisión del laboratorio.
