@@ -1,0 +1,11 @@
+{
+  "id": "tentacion-de-jesus",
+  "solicitud": "tentacion-de-jesus-visuales-20261228",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52434926985,
+  "artefacto": {
+    "id": 18108012769,
+    "digest": "sha256:3aa9e721b5ed47d75cc57ad9c8c322b8443ae430815a72c2f027f95dd8e5d047"
+  }
+}
