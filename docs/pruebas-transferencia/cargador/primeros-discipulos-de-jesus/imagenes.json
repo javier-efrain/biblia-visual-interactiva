@@ -1,0 +1,47 @@
+{
+  "id": "primeros-discipulos-de-jesus",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 564396,
+      "sha256": "71270db281b97b2a64ef23fe707c3fc0eca044e8b84b7b0b9385626fdeabe434"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 726616,
+      "sha256": "4669b6fefac9b625d7eb306cbd8fda3e03f860d09a90e88f3558d898e22ff8e9"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 582982,
+      "sha256": "3e3f233de370e99cb8237941344795dda29212859918cdf1c3ab430e7cffc516"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 695258,
+      "sha256": "1a48962086d165d14faff9710020a3f83a54a70668b7f2cc9ba349f36de70d4d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 815906,
+      "sha256": "af4f234da3958979b3a73bab9e59c0306cb4883559d74e27da774bfa507e5584"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 568696,
+      "sha256": "b47903c119c5fa7766b5e16cf94ca4b9497046d4f95963b4ce06696b79ca4ddf"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/primeros-discipulos-de-jesus/banner.webp",
+      "original": "banner.webp",
+      "bytes": 551242,
+      "sha256": "7cbd2d5761586ca0e2cfef608ec3528179e79251c8a683b41d62b835300dda8b"
+    }
+  ]
+}
