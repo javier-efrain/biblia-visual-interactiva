@@ -10,12 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 3393d015a5b7ea6d2ef687cdee8dea988316f2b6
+          ref: 6147a202936b358a33b159ff118326fa25966915
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Verificar SHA exacto del candidato
-        run: test "$(git rev-parse HEAD)" = "3393d015a5b7ea6d2ef687cdee8dea988316f2b6"
+        run: test "$(git rev-parse HEAD)" = "6147a202936b358a33b159ff118326fa25966915"
       - name: Comprobar sellos de los originales y las imágenes aprobadas
         run: |
           set -euo pipefail
