@@ -1,0 +1,47 @@
+{
+  "id": "bodas-de-cana-rve-banner-20261229",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 808612,
+      "sha256": "7fc1f8aeb97a73df4043043a41d5b6df344558f6ecbdaf62b8de5edf4d7d1b57"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 750838,
+      "sha256": "8865dfb90c08ae9fd380d70842b5314718d631b0667276c3a5ae3de37064b435"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 682588,
+      "sha256": "5b450b73946b1281f5f5e03890ee7866197ef3cabd74e660278b7d3d25932161"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 702586,
+      "sha256": "0c2045de693f6e27e849a41f585668e50f5bd99039a9ae6770dda2fe65e753d1"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 794140,
+      "sha256": "ecce7508dd6f3b34e99b54fb53ad3a98fa749d5e369413d227c38069f904a07b"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/rve-07.webp",
+      "original": "rve-07.webp",
+      "bytes": 636440,
+      "sha256": "8e92fcf912daf1bd45db7037c83ca6c7ab9bcbb59c627a218afa5c96ce4e74a7"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/bodas-de-cana-rve-banner-20261229/banner.webp",
+      "original": "banner.webp",
+      "bytes": 471440,
+      "sha256": "27f0e65b25f0488b331284663235bc2115efe97d480ebef3c75128e0f76e3e27"
+    }
+  ]
+}
