@@ -1,82 +1,25 @@
-# De buscar a Jesús a descubrir quién es
+# **Los Primeros Discípulos en el Evangelio de Juan**
 
-Los primeros discípulos llegan a Jesús mediante caminos distintos, pero todos encuentran algo mayor que aquello que inicialmente podían comprender. El relato avanza desde el testimonio del Bautista hasta una promesa extraordinaria: el cielo abierto sobre el Hijo del Hombre.
+# **Bloque 1: El señalamiento junto al Jordán y la primera permanencia (Juan 1:35–39)**
 
-## 1. ¿Qué buscan? (35–39)
+Al día siguiente del testimonio público sobre el Espíritu que descendía y permanecía sobre Jesús, el cuarto Evangelio abre una escena íntima junto al río Jordán con un encuadre muy preciso: Juan está de pie con dos de sus discípulos y, al ver pasar a Jesús, vuelve a fijar su mirada en él (*emblépsas*, una observación atenta y deliberada) para repetir la proclamación del «Cordero de Dios». El detalle de que los dos discípulos escuchan y siguen a Jesús sin que Juan proteste muestra la coherencia total del precursor: el testimonio cumple su propósito justo cuando deja de retener seguidores para sí. Al oír sus pasos, Jesús se vuelve y les dirige la primera pregunta que pronuncia en todo el Evangelio: *tís zēteîte* («¿qué buscáis?»), una fórmula que no indaga por un dato circunstancial, sino por el deseo hondo que mueve su búsqueda. La respuesta de ellos —llamarlo *Rabí* («maestro») y preguntar *poû méneis* («¿dónde moras?» o «¿dónde permaneces?»)— conecta de manera directa con el verbo joánico *ménein*, que a lo largo del libro describe mucho más que una dirección postal: apunta a un espacio de comunión y de estancia compartida. Jesús no les entrega un programa doctrinal ni les dicta condiciones, sino que responde con una invitación abierta: *érchesthe kaì ópsesthe* («venid y veréis»). El narrador conserva el recuerdo preciso de que era «como la hora décima» —cerca de las cuatro de la tarde en el cómputo romano-palestino más habitual—, un rasgo de memoria vívida que explica por qué se quedaron con él aquel día entero hasta caer la tarde. Frente a las lecturas que ven en la hora un código numérico oculto, el consenso exegético lee el dato ante todo como marca de testimonio ocular y de permanencia concreta en la casa donde Jesús se alojaba.
 
-Juan vuelve a señalar a Jesús como el Cordero de Dios. La expresión recibe su contenido inmediato del versículo 29, donde el Bautista relaciona a Jesús con la eliminación del pecado del mundo.
+**Para recordar:** El primer encuentro discipular en Juan nace del testimonio del Bautista y de una pregunta honesta que Jesús responde invitando a permanecer y a ver por propia experiencia.
 
-La imagen puede evocar diferentes tradiciones bíblicas, entre ellas la Pascua y el siervo sufriente de Isaías 53. No es necesario decidir que una sola explica exhaustivamente el título. Lo decisivo aquí es que el Bautista dirige la atención hacia la misión salvadora de Jesús.
+# **Bloque 2: La mediación de Andrés y el nuevo nombre de Simón (Juan 1:40–42)**
 
-Dos discípulos lo oyen y comienzan a seguirlo. Jesús se vuelve y pregunta qué buscan. El verbo griego ζητέω significa buscar; la pregunta puede entenderse inicialmente como una petición sencilla de saber qué desean. Dentro del Evangelio, también invita al lector a considerar qué espera encontrar en Jesús.
+El relato identifica entonces a uno de aquellos dos primeros seguidores como Andrés, hermano de Simón Pedro —dejando en el anonimato al otro, que la tradición identifica con frecuencia como el propio evangelista, aunque el texto no lo explicite—. Lo primero que hace Andrés tras aquella tarde con Jesús es buscar a su hermano Simón para anunciarle una convicción que ya ha madurado en el encuentro: «Hemos hallado al Mesías», término que Juan traduce para sus lectores griegos como *Christós*, el ungido prometido. La acción de Andrés es sencilla pero decisiva: no da una lección compleja ni discute genealogías, sino que conduce a Simón hasta Jesús. En cuanto Simón queda frente a él, Jesús vuelve a ejercer esa mirada penetrante que atraviesa las apariencias y lo renombra sin pedirle explicaciones: siendo Simón hijo de Juan, será llamado *Kēphâs*, voz aramea que significa «roca» o «piedra» y que el evangelista vierte al griego como *Pétros*. Aquí aparece una fricción cronológica bien conocida al cotejar con los Evangelios sinópticos: en Mateo 16:17–18, el renombre de Pedro ocurre más adelante en Cesarea de Filipo, y en Marcos 1:16–20 o Lucas 5:1–11 el llamado decisivo acontece junto al mar de Galilea. En vez de forzar una armonización mecánica, el consenso literario advierte que Juan condensa en el capítulo 1 la identidad programática de los discípulos: desde el primer contacto, Jesús no solo recibe a Simón tal como llega, sino que pronuncia sobre él el nombre de la firmeza que irá cobrando forma a lo largo del ministerio.
 
-Los discípulos lo llaman Rabí, título que Juan traduce como maestro, y preguntan dónde se aloja. Jesús no les ofrece una descripción distante: los invita a acompañarlo.
+**Para recordar:** Andrés lleva a su hermano mediante un testimonio directo, y Jesús confirma desde el inicio su autoridad redefiniendo la identidad de Simón con el nombre de Roca.
 
-El verbo μένω, permanecer, aparece varias veces en esta escena. En ese momento describe una estancia concreta. Más adelante, especialmente en Juan 15, el mismo verbo expresará la relación duradera entre Jesús y sus discípulos. No debemos confundir ambos niveles, pero la repetición adquiere una resonancia significativa al leer el Evangelio completo.
+# **Bloque 3: El llamado en Galilea y el prejuicio sobre Nazaret (Juan 1:43–46)**
 
-Pensá en la diferencia entre recibir la dirección de una casa y ser invitado a entrar. Los discípulos no reciben únicamente información sobre Jesús: pasan tiempo con él.
+Al día siguiente, la geografía del relato da un giro hacia el norte: Jesús resuelve salir rumbo a Galilea y encuentra a Felipe, a quien convoca sin rodeos con el único imperativo directo de seguimiento de todo el pasaje: *akoloúthei moi* («sígueme»). El evangelista añade la nota precisa de que Felipe era de Betsaida, la misma ciudad de Andrés y Pedro, lo que sugiere una red previa de conocidos y vínculos locales que facilita la propagación inmediata del encuentro. Apenas responde al llamado, Felipe reproduce exactamente el gesto de Andrés: busca a Natanael y le comunica el hallazgo con el lenguaje de la promesa escrita: «Hemos hallado a aquel de quien escribió Moisés en la ley, así como los profetas: a Jesús, el hijo de José, de Nazaret». La reacción de Natanael expone una tensión cultural e histórica real de su tiempo: «¿De Nazaret puede salir algo bueno?». Aquella pregunta no nace necesariamente de cinismo espiritual, sino del contraste entre el peso de las expectativas mesiánicas —vinculadas a Jerusalén, al linaje real y a los grandes centros de estudio de la Torá— y la insignificancia de una pequeña aldea agrícola galilea sin mención en las Escrituras hebreas. Felipe no intenta ganar la discusión con argumentos teóricos ni se ofende ante el escepticismo; repite exactamente la pedagogía que Jesús había usado el día anterior: «Ven y ve». En el diseño narrativo del pasaje, la fe no vence al prejuicio imponiendo una etiqueta, sino abriendo el paso al encuentro directo.
 
-La décima hora indica probablemente aproximadamente las cuatro de la tarde según el cómputo diurno habitual. El texto dice que era aproximadamente esa hora. No explica por qué la recuerda ni identifica al segundo discípulo. Aunque se ha propuesto que fuera el autor del Evangelio, esa identificación no puede establecerse a partir de estos versículos.
+**Para recordar:** En Galilea, el llamado directo a Felipe desata una nueva mediación hacia Natanael, donde el prejuicio frente al origen humilde de Nazaret se desarma con una invitación a venir y ver.
 
-## 2. Hemos encontrado al Mesías (40–42)
+# **Bloque 4: El verdadero israelita y los cielos abiertos sobre el Hijo del hombre (Juan 1:47–51)**
 
-Uno de los discípulos es Andrés. Su siguiente acción consiste en buscar a su hermano Simón y comunicarle su descubrimiento.
+Cuando Jesús ve acercarse a Natanael, pronuncia una frase que sorprende por su agudeza: lo define como un verdadero israelita (*alēthōs Israelítēs*) en quien no hay engaño (*dólos*). La expresión activa la memoria del patriarca Jacob —cuyo nombre evocaba astucia y suplantación antes de recibir el nombre de Israel— y reconoce en Natanael una honestidad sin doblez, capaz de decir en voz alta lo que piensa de Nazaret. Desconcertado, Natanael pregunta de dónde lo conoce, y Jesús responde que lo vio antes de que Felipe lo llamara, cuando estaba debajo de la higuera. Aunque la piedad posterior ha debatido si la higuera alude al estudio de la Torá o a una escena íntima de oración, el texto no explicita el contenido; lo que importa en el relato es la certeza de ser conocido en lo secreto. Ese reconocimiento desborda de golpe las dudas de Natanael y provoca la confesión más alta de todo el capítulo: «Rabí, tú eres el Hijo de Dios; tú eres el Rey de Israel». Sin embargo, Jesús no se detiene en esos títulos —todavía teñidos de expectativas nacionales y terrenales— y responde con una fórmula solemne (*amḕn, amḕn*, «de cierto, de cierto») que proyecta la mirada hacia adelante: verán el cielo abierto y a los ángeles de Dios subiendo y bajando sobre el Hijo del hombre (ho hyiòs toû anthrṓpou). En eco directo con la escalera del sueño de Jacob en Génesis 28:12, Jesús revela que el punto de encuentro entre el cielo y la tierra ya no será un santuario fijo ni una montaña sagrada, sino su propia persona.
 
-Juan conserva el término Mesías y lo explica mediante su equivalente griego, Cristo. Ambos remiten a la idea de un ungido. La unción podía señalar una función concedida por Dios, especialmente en relación con la realeza. Aquí Andrés reconoce en Jesús al esperado, aunque su comprensión todavía deberá desarrollarse.
-
-El testimonio conduce a Simón hasta Jesús. Entonces cambia el centro de la escena. Andrés ha presentado a su hermano, pero es Jesús quien lo mira y anuncia que será llamado Cefas.
-
-Cefas procede del arameo y Pedro es su equivalente griego, relacionado con la imagen de una piedra. El pasaje no desarrolla todavía todas las implicaciones del nombre. Tampoco corresponde trasladar automáticamente a esta escena toda la discusión acerca de Pedro en Mateo 16.
-
-Lo que sí está claro es que Jesús no se limita a recibir a Simón tal como llega: pronuncia sobre él una identidad futura. La narración pone la iniciativa en Jesús y anticipa una transformación cuyo desarrollo será visible a lo largo del Evangelio.
-
-## 3. Ven y ve (43–46)
-
-Al día siguiente, Jesús decide dirigirse hacia Galilea. Encuentra a Felipe y le ordena seguirlo. El relato no menciona ninguna preparación previa de Felipe ni explica cuánto sabía acerca de Jesús.
-
-La iniciativa es significativa. Hasta ahora algunos discípulos habían llegado mediante el testimonio de otros. Felipe, en cambio, recibe directamente el llamado de Jesús.
-
-Después encuentra a Natanael y le dice que han hallado a aquel acerca de quien escribieron Moisés y los Profetas. Felipe interpreta su encuentro dentro del horizonte de las Escrituras de Israel. Su afirmación no identifica una sola profecía concreta: abarca la expectativa bíblica que encuentra cumplimiento en Jesús.
-
-Sin embargo, su descripción incluye un dato que provoca resistencia: Jesús procede de Nazaret.
-
-El lector sabe por el prólogo que Jesús tiene un origen más profundo que el sugerido por su procedencia geográfica. Natanael todavía juzga a partir de la información disponible. Su pregunta expresa escepticismo, pero el texto no permite atribuirle una teoría particular sobre el lugar de nacimiento del Mesías ni un conflicto regional específico.
-
-Felipe responde con una invitación que recuerda la de Jesús en el versículo 39. No intenta resolver todas las objeciones antes del encuentro. Natanael tendrá la oportunidad de confrontar su juicio inicial con la persona de Jesús.
-
-El movimiento narrativo también cambia: Felipe afirma haber encontrado al esperado, aunque previamente fue Jesús quien lo encontró a él. El descubrimiento humano y la iniciativa divina no se excluyen.
-
-## 4. Un israelita sin engaño (47–50)
-
-Cuando Natanael se acerca, Jesús lo describe como un israelita en quien no hay engaño. El término δόλος se refiere al engaño o la astucia fraudulenta.
-
-La afirmación resulta particularmente interesante a la luz de la historia de Jacob. Este patriarca obtuvo mediante engaño la bendición de su padre y posteriormente recibió el nombre de Israel (Génesis 27; 32). La referencia a un israelita sin engaño puede preparar la alusión a Jacob que aparece al final del episodio. También es posible reconocer afinidad con el lenguaje del Salmo 32:2.
-
-Jesús no declara que Natanael sea moralmente perfecto. Describe una característica que contrasta con la falsedad y que adquiere importancia en el desarrollo de la conversación.
-
-Natanael pregunta cómo lo conoce. Jesús responde que lo había visto debajo de la higuera antes de que Felipe lo llamara.
-
-¿Qué estaba haciendo allí? El evangelista no lo dice. La higuera posee asociaciones bíblicas con la seguridad y la paz, como en Miqueas 4:4. Sin embargo, esa asociación no demuestra que Natanael estuviera orando, leyendo las Escrituras o meditando precisamente en Jacob.
-
-El significado narrativo seguro está en el conocimiento previo de Jesús, que sorprende a Natanael y provoca su confesión: lo reconoce como Hijo de Dios y Rey de Israel.
-
-La unión de ambos títulos puede evocar el Salmo 2, donde el rey ungido recibe una designación filial. No obstante, el prólogo permite al lector comprender que la identidad del Hijo supera una función política o dinástica.
-
-Jesús anuncia entonces que Natanael verá cosas mayores. Su confesión es un comienzo, no la conclusión de todo lo que necesita descubrir.
-
-## 5. El cielo abierto (51)
-
-La última declaración transforma el alcance de la historia. Jesús pasa de dirigirse a Natanael en singular a emplear el plural ὄψεσθε, verán. La promesa incluye a otros además de él.
-
-La imagen de los ángeles que suben y bajan remite claramente a Génesis 28. Jacob había soñado con una estructura que comunicaba tierra y cielo mientras viajaba hacia Harán. Dios le reafirmó las promesas hechas a Abraham y le aseguró su compañía (Génesis 28:13–15). Al despertar, reconoció aquel lugar como casa de Dios y puerta del cielo.
-
-En Juan, sin embargo, no aparece una escalera explícita. Los ángeles ascienden y descienden sobre el Hijo del Hombre. La atención ya no se concentra en una ubicación sagrada, sino en Jesús.
-
-La analogía no significa que Jesús sea meramente un intermediario impersonal. El Evangelio lo presenta como aquel en quien Dios se da a conocer. La conexión con Daniel 7:13–14 aporta otro horizonte al título Hijo del Hombre, aunque la imagen angélica procede especialmente de Génesis.
-
-Juan no narra posteriormente una visión literal de esta escena. La promesa puede entenderse dentro del desarrollo de la revelación de Jesús mediante sus signos, palabras y glorificación.
-
-El relato comenzó con hombres que deseaban saber dónde permanecía un maestro. Termina revelando que aquel maestro es el lugar personal del encuentro entre Dios y la humanidad. Los discípulos han iniciado un camino cuya grandeza todavía desconocen.
-
-## Fuentes
-SBLGNT (2010), Juan 1, https://biblehub.com/sbl/john/1.htm; Génesis 27; 28:10–22; 32:22–32; Salmos 2 y 32; Isaías 53; Miqueas 4:4; Daniel 7:13–14; Juan 1:14–18; 15:1–10. Cotejo directo de Génesis 27–28, Salmo 2 y Miqueas 4 en BSB: https://biblehub.com/genesis/27.htm ; https://biblehub.com/genesis/28.htm ; https://biblehub.com/psalms/2.htm ; https://biblehub.com/micah/4.htm . Las alusiones secundarias son posibilidades interpretativas.
+**Para recordar:** El cierre del capítulo lleva a Natanael de la duda a la confesión, pero Jesús amplía sus títulos anunciando que el verdadero vínculo entre el cielo y la tierra es el Hijo del hombre.

@@ -1,0 +1,23 @@
+{
+  "id": "sermon-monte-apertura",
+  "title": "El Sermón del Monte y del Llano",
+  "referencia": "Mateo 5–7 · Lucas 6:17–49",
+  "estado": "aprobado",
+  "soloBanner": true,
+  "bannerConTitulo": true,
+  "bannerImage": "images/estudios/sermon-del-monte/banner-apertura.webp",
+  "anclas": [
+    {
+      "book": "MAT",
+      "chapter": 5,
+      "beforeVerse": 1,
+      "orden": 0
+    },
+    {
+      "book": "LUK",
+      "chapter": 6,
+      "beforeVerse": 20,
+      "orden": 0
+    }
+  ]
+}

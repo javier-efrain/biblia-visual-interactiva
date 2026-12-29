@@ -1,85 +1,99 @@
 {
   "id": "juan-1-35-51",
   "title": "Los primeros discípulos de Jesús",
-  "bannerImage": "images/estudios/juan-1-35-51/banner.webp",
   "contexto": [
     {
       "id": "juan-1-35-51-contexto",
       "title": "Contexto histórico y literario",
-      "type": "contexto",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/contexto.webp"
-    }
-  ],
-  "central": [
-    {
-      "id": "juan-1-35-51-exegesis",
-      "title": "Exégesis de Juan 1:35–51",
-      "type": "exegesis",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/exegesis.webp"
-    },
-    {
-      "id": "juan-1-35-51-rve-01",
-      "title": "Los primeros discípulos",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
-      "visual": {
-        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
-        "alt": "Los primeros discípulos. Red de encuentros",
-        "description": "Red de encuentros",
-        "reference": "Juan 1:35–51"
-      }
-    },
-    {
-      "id": "juan-1-35-51-rve-02",
-      "title": "Del Jordán a Galilea",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
-      "visual": {
-        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
-        "alt": "Del Jordán a Galilea. Geografía y cronología",
-        "description": "Geografía y cronología",
-        "reference": "Juan 1:35–51"
-      }
-    },
-    {
-      "id": "juan-1-35-51-rve-03",
-      "title": "¿Quién es Jesús?",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
-      "visual": {
-        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
-        "alt": "¿Quién es Jesús?. Títulos cristológicos",
-        "description": "Títulos cristológicos",
-        "reference": "Juan 1:35–51"
-      }
-    },
-    {
-      "id": "juan-1-35-51-rve-04",
-      "title": "De Jacob a Jesús",
-      "type": "rve",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
-      "visual": {
-        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
-        "alt": "De Jacob a Jesús. La conexión con Génesis",
-        "description": "La conexión con Génesis",
-        "reference": "Génesis 28; Juan 1:47–51"
-      }
+      "type": "contexto"
     }
   ],
   "ensenanza": [
     {
       "id": "juan-1-35-51-ensenanza",
       "title": "Enseñanza",
-      "type": "ensenanza",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/ensenanza.webp"
+      "type": "ensenanza"
     }
   ],
-  "devocional": [
+  "central": [
     {
-      "id": "juan-1-35-51-devocional",
-      "title": "Devocional",
-      "type": "devocional",
-      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/devocional.webp"
+      "id": "juan-1-35-51-exegesis",
+      "title": "Exégesis de Juan 1:35–51",
+      "type": "exegesis"
+    },
+    {
+      "id": "juan-1-35-51-rve-01",
+      "title": "Una cadena de encuentros",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-01.webp",
+        "alt": "Una cadena de encuentros. La sucesión de testimonios y encuentros personales que conduce a los primeros discípulos a Jesús.",
+        "description": "La sucesión de testimonios y encuentros personales que conduce a los primeros discípulos a Jesús.",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-02",
+      "title": "Del Jordán a Galilea: un cambio de escenario",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-02.webp",
+        "alt": "Del Jordán a Galilea: un cambio de escenario. Cartografía experiencial del cambio de escenario y del contexto de Betsaida y Nazaret, distinguiendo datos e hipótesis.",
+        "description": "Cartografía experiencial del cambio de escenario y del contexto de Betsaida y Nazaret, distinguiendo datos e hipótesis.",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-03",
+      "title": "¿Fueron llamados dos veces los discípulos?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-03.webp",
+        "alt": "¿Fueron llamados dos veces los discípulos?. Comparación del primer encuentro joánico con los llamados narrados por los sinópticos, sin imponer una cronología única.",
+        "description": "Comparación del primer encuentro joánico con los llamados narrados por los sinópticos, sin imponer una cronología única.",
+        "reference": "Juan 1:35–51; Mateo 4:12–22; Marcos 1:14–20; Lucas 5:1–11"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-04",
+      "title": "De Simón a Pedro: el significado de una nueva identidad",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-04.webp",
+        "alt": "De Simón a Pedro: el significado de una nueva identidad. El significado de Cefas y Pedro y el desarrollo de la vocación de Simón durante su seguimiento de Jesús.",
+        "description": "El significado de Cefas y Pedro y el desarrollo de la vocación de Simón durante su seguimiento de Jesús.",
+        "reference": "Juan 1:40–42"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-05",
+      "title": "¿Quién es realmente Jesús? Los títulos de Juan 1:35–51",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-05.webp",
+        "alt": "¿Quién es realmente Jesús? Los títulos de Juan 1:35–51. Los títulos y confesiones cristológicas que revelan la identidad de Jesús en el relato.",
+        "description": "Los títulos y confesiones cristológicas que revelan la identidad de Jesús en el relato.",
+        "reference": "Juan 1:35–51"
+      }
+    },
+    {
+      "id": "juan-1-35-51-rve-06",
+      "title": "De la escalera de Jacob a Jesús: el cielo y la tierra",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/juan-1-35-51/rve-06.webp",
+        "alt": "De la escalera de Jacob a Jesús: el cielo y la tierra. Correspondencias entre la visión de Jacob y la promesa de Jesús acerca del Hijo del hombre.",
+        "description": "Correspondencias entre la visión de Jacob y la promesa de Jesús acerca del Hijo del hombre.",
+        "reference": "Génesis 28:10–22; Juan 1:43–51"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/juan-1-35-51/banner.webp",
+  "bannerConTitulo": true
 }

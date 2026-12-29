@@ -1,52 +1,32 @@
-# Una fe que abre caminos
+# **1\. Verdad teológica central**
 
-A veces queremos que alguien conozca a Jesús, pero terminamos intentando convencerlo de todo antes de que haya tenido la oportunidad de considerar seriamente quién es él. Otras veces somos nosotros quienes creemos conocerlo suficientemente y dejamos de permitir que cuestione nuestras ideas.
+La adhesión a Jesús no se inaugura con un espectáculo público ni con una credencial institucional, sino mediante el testimonio que abre paso al encuentro personal y a una revelación progresiva que culmina en el Hijo del hombre.
 
-Los primeros discípulos muestran una forma diferente de crecer en la fe: una que conduce hacia Cristo, acepta aprender y reconoce que todavía hay mucho por descubrir.
+* La iniciativa de Dios se despliega a través de testigos transparentes (Juan el Bautista, Andrés, Felipe) que ceden el centro sin retener seguidores.  
+* La búsqueda humana se orienta hacia una comunión real (*ménein*, «permanecer») y no hacia una curiosidad pasajera.  
+* La identidad conferida por Jesús (Cefas/Pedro) precede y desborda el mérito previo o el prestigio local de los discípulos.  
+* El escepticismo cultural o el prejuicio de origen (como frente a Nazaret) no anulan la fe cuando se someten a la experiencia directa de «venir y ver».  
+* Las confesiones iniciales («Rabí», «Mesías», «Hijo de Dios», «Rey de Israel») son ampliadas por Jesús hacia la mediación escatológica del Hijo del hombre.
 
-## Aprender a señalar más allá de nosotros
+# **2\. Devocional**
 
-Juan el Bautista tenía discípulos que escuchaban sus enseñanzas. Sin embargo, cuando Jesús apareció, dirigió la atención hacia él.
+Suele resultarnos más cómodo imaginar el comienzo de la fe como una ruptura dramática o como una certeza ya terminada, donde nadie duda y todo encaja desde el primer minuto. En **Juan 1:35–51**, el inicio es mucho más humano y gradual: dos discípulos escuchan un señalamiento junto al Jordán, preguntan dónde mora Jesús, pasan la tarde con él, y a partir de ahí se arma una cadena de voces que se buscan entre hermanos y amigos. La fricción aparece cuando el entusiasmo de los títulos choca con el mapa real: «¿De Nazaret puede salir algo bueno?».
 
-Esta actitud confronta una tentación muy humana: medir nuestro valor por la cantidad de personas que dependen de nosotros. Puede aparecer en el servicio de una iglesia, en una amistad o incluso dentro de la familia. Nos resulta gratificante ser consultados, reconocidos y necesarios.
+Esa pregunta desnuda una resistencia cotidiana. A veces medimos la credibilidad de Dios por el prestigio del entorno, por la simetría de los relatos o por la velocidad con que se resuelven nuestras sospechas. Sin embargo, el Cuarto Evangelio no responde con un discurso defensivo ni con una exhibición de poder, sino con una pedagogía sobria: «Ven y ve», seguida por la mirada que conoce en lo secreto y por la promesa de cielos abiertos sobre el Hijo del hombre. Permanecer con Él no exige fingir ausencia de preguntas; exige sostener la honestidad mientras la revelación ensancha lo que creíamos saber.
 
-Pero acompañar espiritualmente a alguien implica ayudarlo a desarrollar una relación con Cristo que no dependa exclusivamente de nosotros.
+# **3\. Preguntas de confrontación**
 
-Esto no significa abandonar a quienes necesitan apoyo. Significa acompañarlos sin apropiarnos de su proceso. Un buen maestro no busca que sus alumnos permanezcan siempre incapaces de avanzar sin él. Del mismo modo, un creyente maduro desea que otros aprendan a reconocer la voz de Cristo en las Escrituras y a responderle responsablemente.
+* ¿En qué medida mi testimonio hacia otros busca convencer con argumentos o proteger mi propia imagen, en lugar de invitar con sencillez a un encuentro real con Jesús?  
+* ¿Qué prejuicios culturales, sociales o de origen sigo arrastrando que me hacen descartar de antemano dónde o a través de quién puede obrar Dios?  
+* Cuando confieso títulos altos sobre Jesús, ¿estoy dispuesto a que Él corrija y amplíe mis expectativas en vez de encerrarlo en mis propios proyectos?  
+* ¿Qué espacios de permanencia tranquila y escucha real estoy descuidando por priorizar el ruido o la urgencia?
 
-## Compartir sin controlar
+# **4\. Aplicación**
 
-Andrés lleva a su hermano hasta Jesús. Felipe invita a Natanael a comprobar aquello que inicialmente rechaza.
+* **Practicar el testimonio sin acaparar:** Compartí lo que descubriste de Jesús con claridad y brevedad, orientando la conversación hacia Él y no hacia tu propio protagonismo.  
+* **Someter el escepticismo al encuentro:** Frente a dudas tuyas o de alguien cercano, evitá las respuestas automáticas y abrí lugar a la lectura directa del Evangelio y al diálogo honesto.  
+* **Revisar los mapas de pertenencia:** Identificá un «Nazaret» de tu entorno —una persona, grupo o lugar subestimado— y tratálo con respeto concreto.
 
-Ninguno de ellos puede producir por sí mismo el reconocimiento que finalmente surge del encuentro. Esto nos ayuda a distinguir nuestra responsabilidad de aquello que no podemos controlar.
+# **5\. Desafío**
 
-Podemos explicar el evangelio, responder preguntas, reconocer nuestras propias dudas y mostrar coherencia entre nuestras palabras y decisiones. Pero no podemos fabricar la fe de otra persona mediante presión.
-
-Pensá en alguien de tu entorno que tiene objeciones frente al cristianismo. Quizás su resistencia nace de una experiencia dolorosa, una pregunta intelectual o una imagen equivocada de lo que significa creer. En lugar de clasificarlo inmediatamente, escuchalo. Una conversación respetuosa puede ofrecer un espacio donde sus preguntas reciban una respuesta verdadera, sin que tenga que fingir estar convencido.
-
-## Dejarnos sorprender por Jesús
-
-Natanael se acerca con una opinión ya formada. Sin embargo, está dispuesto a ir y termina descubriendo que su juicio inicial era insuficiente.
-
-También nosotros podemos reducir a Jesús a nuestras expectativas. Quizás esperamos que confirme todas nuestras opiniones, que resuelva nuestros problemas de una determinada manera o que nunca cuestione nuestras prioridades.
-
-El discipulado verdadero requiere disposición a corregirnos. Si solamente aceptamos las enseñanzas que coinciden con nuestras preferencias, estamos usando nuestra propia opinión como autoridad final.
-
-No se trata de abandonar el pensamiento crítico, sino de ejercerlo con humildad. Podemos estudiar un pasaje difícil, reconocer que inicialmente lo interpretamos mal y ajustar nuestra práctica a una comprensión más fiel.
-
-Esta semana elegí una enseñanza de Jesús que te resulte incómoda. Considerá su contexto, preguntate qué exige realmente y buscá una decisión concreta que responda a ella.
-
-## Una fe que sigue creciendo
-
-Los primeros discípulos realizaron confesiones importantes sin haber comprendido todavía toda la misión de Jesús. Esto recuerda que una fe verdadera puede estar en proceso de maduración.
-
-No necesitamos simular que tenemos todas las respuestas. Sí necesitamos permanecer abiertos a aprender, reconocer nuestros errores y avanzar en obediencia.
-
-Preguntate: ¿estoy ayudando a otros a acercarse a Cristo o a depender de mi aprobación? ¿Qué expectativa personal me cuesta someter a su enseñanza? ¿Dónde necesito pasar de las palabras a una decisión?
-
-La madurez cristiana no consiste en dejar de descubrir quién es Jesús, sino en permitir que lo que descubrimos transforme cada vez más nuestra manera de vivir.
-
-**Frase para recordar:** acompañar a otros hacia Cristo y seguir aprendiendo de él son dos expresiones de una misma fe.
-
-## Base bíblica
-Juan 1:35–51; 1 Corintios 3:5–9; Juan 15:1–10.
+Durante los próximos siete días, leé **Juan 1:35–51** en una sola sentada cada mañana y anotá en una frase qué título o palabra de Jesús te exige soltar una expectativa previa; luego, hacé una invitación concreta a una persona de tu entorno para conversar o leer juntas ese pasaje.

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "bodas-de-cana-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9ef9df7066e48180e8e477581ceeb29bb1eb1d21bc86a86fc31edcec6585e467"
+    },
+    {
+      "id": "bodas-de-cana-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "cb31ce590772cd1b82725313a0b12b5fb39150a58ac3002377e9c4d3d5dabeeb"
+    },
+    {
+      "id": "bodas-de-cana-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9246f8187f8910e3644a6869cae4faddaa72e813a66c2ac6f83f9ff1977cbfad"
+    }
+  ]
+}
