@@ -1,0 +1,53 @@
+{
+  "id": "tentacion-de-jesus-renovacion-20261228",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/banner.webp",
+      "original": "banner.webp",
+      "bytes": 361676,
+      "sha256": "c42bf1494a6a6a6d87fdfc43076e00b99c20969d081181e994d8e7fc5c8c488a"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 880782,
+      "sha256": "b29064900e4b03f6ab1a33e2ba1c12eb9878d52e098dd3fce12d591c69fcb8ed"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 641462,
+      "sha256": "9b697d661527a4bbedcde1072f71a223c4a6e83e98172b140330f240dbe5766d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 608222,
+      "sha256": "353d6bd6119c780c18e3e1ad009399a25eb7fb7c9a02f5d6f1e684d0545dba87"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 667620,
+      "sha256": "09affef6f485cf9a04c1e97736f82fcaed87f7a0a06d03b9841a530aed2becc4"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 592014,
+      "sha256": "399441ee9969ae2f7a7480a42887b2fe8c6d4a7ec1b2406d6c86e143217e7750"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 607978,
+      "sha256": "1daf06713653ef13b12a7afea2db5eb42d32aceb031af82fa708720b17c33cda"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/tentacion-de-jesus-renovacion-20261228/rve-07.webp",
+      "original": "rve-07.webp",
+      "bytes": 715544,
+      "sha256": "824c93dea6503976dba06a6f331bd01580fa3ba32173fee6d0637c4e719df982"
+    }
+  ]
+}
