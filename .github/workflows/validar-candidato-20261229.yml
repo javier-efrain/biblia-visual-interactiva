@@ -1,0 +1,150 @@
+name: BVI - validar candidato oficial 2026-12-29
+on:
+  push:
+    branches: ['auditoria/publicacion-20261229']
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3393d015a5b7ea6d2ef687cdee8dea988316f2b6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verificar SHA exacto del candidato
+        run: test "$(git rev-parse HEAD)" = "3393d015a5b7ea6d2ef687cdee8dea988316f2b6"
+      - name: Comprobar sellos de los originales y las imágenes aprobadas
+        run: |
+          set -euo pipefail
+          sha256sum -c <<'EOF'
+          d15020cd2e99b09e86a8878eecfe76a3fb223784ae9ea3710070430815b09636  contenido-editorial/compartidos/bautismo-de-jesus/contexto.md
+          93a3abb0d7e4d99c5cbcca91dbcfbe13db7c109016fb040e56b058f4874a3ce8  contenido-editorial/compartidos/bautismo-de-jesus/exegesis.md
+          17b99fff9fb599dd53beed0121e0623d748ed84874c183fd6f617e955e4eebf2  contenido-editorial/compartidos/bautismo-de-jesus/ensenanza.md
+          9ef9df7066e48180e8e477581ceeb29bb1eb1d21bc86a86fc31edcec6585e467  contenido-editorial/compartidos/bodas-de-cana/contexto.md
+          cb31ce590772cd1b82725313a0b12b5fb39150a58ac3002377e9c4d3d5dabeeb  contenido-editorial/compartidos/bodas-de-cana/exegesis.md
+          9246f8187f8910e3644a6869cae4faddaa72e813a66c2ac6f83f9ff1977cbfad  contenido-editorial/compartidos/bodas-de-cana/ensenanza.md
+          1eec85cdc12b8072b07bd71469031033e7a8c04128da174c8a1f64e7230aaa31  contenido-editorial/compartidos/interrogatorio-juan-bautista/contexto.md
+          2a6ecaf059dc2d138bc90fc28095a0b6161bd72f8aa1d6fb620760b382d55759  contenido-editorial/compartidos/interrogatorio-juan-bautista/exegesis.md
+          0e368438aec322ece604d1b494cf72345725e3d821085f9cc662045f5f1f9966  contenido-editorial/compartidos/interrogatorio-juan-bautista/ensenanza.md
+          95caa79e64b23c9c153a354444436ea7bf07ba86a84ba3775de92ce46d7488d2  contenido-editorial/compartidos/juan-1-35-51/contexto.md
+          9ff38c58f5f680eac334728e28e37b696d0f36b5847d188026c8a0a0dae70dd9  contenido-editorial/compartidos/juan-1-35-51/exegesis.md
+          a4b02d63940180b563324bfa119c570e74e6713ccf5b4f85e861edeb2d6c130b  contenido-editorial/compartidos/juan-1-35-51/ensenanza.md
+          df4340e0badbacd7e0d1fb74fce10afddc729448911a4658df85b70e456117d7  contenido-editorial/compartidos/tentacion-de-jesus/contexto.md
+          26df31b8febfaa01a0701a28c091d53970754a6d469a03f911758cacb5af9668  contenido-editorial/compartidos/tentacion-de-jesus/exegesis.md
+          58ebf4158c0e9980d63b0b575ca39be25441176ad3eb6b14a8a7d21469d1d64f  contenido-editorial/compartidos/tentacion-de-jesus/ensenanza.md
+          72f93119a686d606f9fa1b2caba32da8e4148a6c8da01115b7b87252a8e2c2ed  contenido-editorial/compartidos/tentacion-de-jesus/devocional.md
+          dceadbb74d46949ce9e366a2317a7f2b26b857120e0f38d09709193d27e75d33  contenido-editorial/compartidos/testimonio-juan-cordero-de-dios/contexto.md
+          1b436a0679f85b104c7088f7e027d56f28b3ad2cc5652031614abe3cdd537ff8  contenido-editorial/compartidos/testimonio-juan-cordero-de-dios/exegesis.md
+          40b962c488962694becaa42297c310a9018bf2afae52f4473b43cb2b0ba54e05  contenido-editorial/compartidos/testimonio-juan-cordero-de-dios/ensenanza.md
+          1c463b3aef6bd4ab3cd2ce7bd5de7e32186af1691b91980ba506e8aebd2f3a5f  contenido-editorial/compartidos/visita-magos-oriente/contexto.md
+          5ca78035c87323f0314706ea196f3a5e636d2245da0f8f6771e49ad01458f814  contenido-editorial/compartidos/visita-magos-oriente/exegesis.md
+          20b87de93bd14c7537ecd5a441b895607b2a6de78b2e04805591d0912495cb8e  contenido-editorial/compartidos/visita-magos-oriente/ensenanza.md
+          2a411ea6a04ff4f6ddf57ef36b4102a29877f7c6bf917eb31745a0ad6d54222c  static/images/estudios/interrogatorio-juan-bautista/banner.webp
+          4db5dfe3e21b69200cfd637ec0169011c8eb705ec6a3fdde1eedbf18c5d5cd01  static/images/estudios/interrogatorio-juan-bautista/rve-01.webp
+          1b64b4bdc216eb232f9b73c60042379685e818b46b1f2b88c4cff0241fc379e0  static/images/estudios/interrogatorio-juan-bautista/rve-02.webp
+          03e84e15ad5f0c5afdfc7136ae718caad7db86329582e5db27206b8c825bf824  static/images/estudios/interrogatorio-juan-bautista/rve-03.webp
+          6e5d0309817b7caaafcf423754cc770c3179653da1155bced8cd4617dc32ed64  static/images/estudios/interrogatorio-juan-bautista/rve-04.webp
+          770e81c1caa570f6a98ab61436051ad66931053b145edbe35c57607f946631bb  static/images/estudios/interrogatorio-juan-bautista/rve-05.webp
+          cc3a527f382819739bfd121c633ecc007111652e279750f6feb2f2b9fbf9be91  static/images/estudios/bautismo-de-jesus/banner.webp
+          b33ea046df7bcf98363add7392501a30458170c593cf60a4d7a3dcbe2044f400  static/images/estudios/bautismo-de-jesus/rve-01.webp
+          f8f797a26909b52eb80a99f509ba6bbf379825c227ecbe8cfddd5f808745d02f  static/images/estudios/bautismo-de-jesus/rve-02.webp
+          51ba67084eeaacc80cf0772f676dc9f2c681cc0a5c94010a2980ae93e98c2ffe  static/images/estudios/bautismo-de-jesus/rve-03.webp
+          11b4c276752256b30920af533b009e1a6f49762e2fceae3e84c7d32b35fb3ea8  static/images/estudios/bautismo-de-jesus/rve-04.webp
+          604477cee6a40e2010907b01dd962da53a5edeefe6069cccc453e1a84c56407d  static/images/estudios/bautismo-de-jesus/rve-05.webp
+          287f26cfc91da398cef2856497fc5c093194fb44f967c77ddd13dae37e76af32  static/images/estudios/bautismo-de-jesus/rve-06.webp
+          19ab9942303209d5ec368923224e67189c4ec4c5674e09d6ae54e16b0b0143a5  static/images/estudios/testimonio-juan-cordero-de-dios/banner.webp
+          3610ee12aa4ecfa885ddcaa0418d78c191cfdb2d49f205e086a4ebb13f5739cc  static/images/estudios/testimonio-juan-cordero-de-dios/rve-01.webp
+          9d4fd88dd90eb6a65e251f4fb953046b4488060f92226b44f9c7f7acfcf88e00  static/images/estudios/testimonio-juan-cordero-de-dios/rve-02.webp
+          c00435d9e7570e14274901f30a69855b0bf0dbcd18eef23a0086d90f1622fcab  static/images/estudios/testimonio-juan-cordero-de-dios/rve-03.webp
+          05964205090b70c60114e33c8b456f27e4f8acb76e2717474f08dda5910a07ea  static/images/estudios/testimonio-juan-cordero-de-dios/rve-04.webp
+          abc9870fb498ceb4f1aaeefb4287a5534e2e2d7d6742f53d210ddac427275c23  static/images/estudios/testimonio-juan-cordero-de-dios/rve-05.webp
+          c42bf1494a6a6a6d87fdfc43076e00b99c20969d081181e994d8e7fc5c8c488a  static/images/estudios/tentacion-de-jesus/banner.webp
+          b29064900e4b03f6ab1a33e2ba1c12eb9878d52e098dd3fce12d591c69fcb8ed  static/images/estudios/tentacion-de-jesus/rve-01.webp
+          9b697d661527a4bbedcde1072f71a223c4a6e83e98172b140330f240dbe5766d  static/images/estudios/tentacion-de-jesus/rve-02.webp
+          353d6bd6119c780c18e3e1ad009399a25eb7fb7c9a02f5d6f1e684d0545dba87  static/images/estudios/tentacion-de-jesus/rve-03.webp
+          09affef6f485cf9a04c1e97736f82fcaed87f7a0a06d03b9841a530aed2becc4  static/images/estudios/tentacion-de-jesus/rve-04.webp
+          399441ee9969ae2f7a7480a42887b2fe8c6d4a7ec1b2406d6c86e143217e7750  static/images/estudios/tentacion-de-jesus/rve-05.webp
+          1daf06713653ef13b12a7afea2db5eb42d32aceb031af82fa708720b17c33cda  static/images/estudios/tentacion-de-jesus/rve-06.webp
+          824c93dea6503976dba06a6f331bd01580fa3ba32173fee6d0637c4e719df982  static/images/estudios/tentacion-de-jesus/rve-07.webp
+          71270db281b97b2a64ef23fe707c3fc0eca044e8b84b7b0b9385626fdeabe434  static/images/estudios/juan-1-35-51/rve-01.webp
+          4669b6fefac9b625d7eb306cbd8fda3e03f860d09a90e88f3558d898e22ff8e9  static/images/estudios/juan-1-35-51/rve-02.webp
+          3e3f233de370e99cb8237941344795dda29212859918cdf1c3ab430e7cffc516  static/images/estudios/juan-1-35-51/rve-03.webp
+          1a48962086d165d14faff9710020a3f83a54a70668b7f2cc9ba349f36de70d4d  static/images/estudios/juan-1-35-51/rve-04.webp
+          af4f234da3958979b3a73bab9e59c0306cb4883559d74e27da774bfa507e5584  static/images/estudios/juan-1-35-51/rve-05.webp
+          b47903c119c5fa7766b5e16cf94ca4b9497046d4f95963b4ce06696b79ca4ddf  static/images/estudios/juan-1-35-51/rve-06.webp
+          7cbd2d5761586ca0e2cfef608ec3528179e79251c8a683b41d62b835300dda8b  static/images/estudios/juan-1-35-51/banner.webp
+          7fc1f8aeb97a73df4043043a41d5b6df344558f6ecbdaf62b8de5edf4d7d1b57  static/images/estudios/bodas-de-cana/rve-01.webp
+          8865dfb90c08ae9fd380d70842b5314718d631b0667276c3a5ae3de37064b435  static/images/estudios/bodas-de-cana/rve-02.webp
+          5b450b73946b1281f5f5e03890ee7866197ef3cabd74e660278b7d3d25932161  static/images/estudios/bodas-de-cana/rve-03.webp
+          0c2045de693f6e27e849a41f585668e50f5bd99039a9ae6770dda2fe65e753d1  static/images/estudios/bodas-de-cana/rve-04.webp
+          ecce7508dd6f3b34e99b54fb53ad3a98fa749d5e369413d227c38069f904a07b  static/images/estudios/bodas-de-cana/rve-06.webp
+          8e92fcf912daf1bd45db7037c83ca6c7ab9bcbb59c627a218afa5c96ce4e74a7  static/images/estudios/bodas-de-cana/rve-07.webp
+          27f0e65b25f0488b331284663235bc2115efe97d480ebef3c75128e0f76e3e27  static/images/estudios/bodas-de-cana/banner.webp
+          59dac652fdba1475b261282b5589d58ae5748668655593a8a1a9470a10e70d12  static/images/estudios/sermon-del-monte/banner-apertura.webp
+          3afbe64f99f9811f2a097cd7dbd529512c78d2385b2b259e5d17865e131dcfa6  static/images/estudios/sermon-del-monte/banner-bienaventuranzas.webp
+          e4c48cdd73e442c5c7f4907a818d75a1d537971581244e9bad0cd48871571d9d  static/images/estudios/sermon-del-monte/banner-cierre.webp
+          EOF
+      - name: Generar y verificar WebP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y webp
+          bash scripts/optimizar-imagenes.sh
+      - name: Instalar y verificar candidato
+        run: |
+          npm ci
+          npm run check
+          npm test
+          npm run build
+      - name: Verificar imágenes publicadas en la compilación
+        working-directory: build
+        run: |
+          set -euo pipefail
+          sha256sum -c <<'EOF'
+          2a411ea6a04ff4f6ddf57ef36b4102a29877f7c6bf917eb31745a0ad6d54222c  images/estudios/interrogatorio-juan-bautista/banner.webp
+          4db5dfe3e21b69200cfd637ec0169011c8eb705ec6a3fdde1eedbf18c5d5cd01  images/estudios/interrogatorio-juan-bautista/rve-01.webp
+          1b64b4bdc216eb232f9b73c60042379685e818b46b1f2b88c4cff0241fc379e0  images/estudios/interrogatorio-juan-bautista/rve-02.webp
+          03e84e15ad5f0c5afdfc7136ae718caad7db86329582e5db27206b8c825bf824  images/estudios/interrogatorio-juan-bautista/rve-03.webp
+          6e5d0309817b7caaafcf423754cc770c3179653da1155bced8cd4617dc32ed64  images/estudios/interrogatorio-juan-bautista/rve-04.webp
+          770e81c1caa570f6a98ab61436051ad66931053b145edbe35c57607f946631bb  images/estudios/interrogatorio-juan-bautista/rve-05.webp
+          cc3a527f382819739bfd121c633ecc007111652e279750f6feb2f2b9fbf9be91  images/estudios/bautismo-de-jesus/banner.webp
+          b33ea046df7bcf98363add7392501a30458170c593cf60a4d7a3dcbe2044f400  images/estudios/bautismo-de-jesus/rve-01.webp
+          f8f797a26909b52eb80a99f509ba6bbf379825c227ecbe8cfddd5f808745d02f  images/estudios/bautismo-de-jesus/rve-02.webp
+          51ba67084eeaacc80cf0772f676dc9f2c681cc0a5c94010a2980ae93e98c2ffe  images/estudios/bautismo-de-jesus/rve-03.webp
+          11b4c276752256b30920af533b009e1a6f49762e2fceae3e84c7d32b35fb3ea8  images/estudios/bautismo-de-jesus/rve-04.webp
+          604477cee6a40e2010907b01dd962da53a5edeefe6069cccc453e1a84c56407d  images/estudios/bautismo-de-jesus/rve-05.webp
+          287f26cfc91da398cef2856497fc5c093194fb44f967c77ddd13dae37e76af32  images/estudios/bautismo-de-jesus/rve-06.webp
+          19ab9942303209d5ec368923224e67189c4ec4c5674e09d6ae54e16b0b0143a5  images/estudios/testimonio-juan-cordero-de-dios/banner.webp
+          3610ee12aa4ecfa885ddcaa0418d78c191cfdb2d49f205e086a4ebb13f5739cc  images/estudios/testimonio-juan-cordero-de-dios/rve-01.webp
+          9d4fd88dd90eb6a65e251f4fb953046b4488060f92226b44f9c7f7acfcf88e00  images/estudios/testimonio-juan-cordero-de-dios/rve-02.webp
+          c00435d9e7570e14274901f30a69855b0bf0dbcd18eef23a0086d90f1622fcab  images/estudios/testimonio-juan-cordero-de-dios/rve-03.webp
+          05964205090b70c60114e33c8b456f27e4f8acb76e2717474f08dda5910a07ea  images/estudios/testimonio-juan-cordero-de-dios/rve-04.webp
+          abc9870fb498ceb4f1aaeefb4287a5534e2e2d7d6742f53d210ddac427275c23  images/estudios/testimonio-juan-cordero-de-dios/rve-05.webp
+          c42bf1494a6a6a6d87fdfc43076e00b99c20969d081181e994d8e7fc5c8c488a  images/estudios/tentacion-de-jesus/banner.webp
+          b29064900e4b03f6ab1a33e2ba1c12eb9878d52e098dd3fce12d591c69fcb8ed  images/estudios/tentacion-de-jesus/rve-01.webp
+          9b697d661527a4bbedcde1072f71a223c4a6e83e98172b140330f240dbe5766d  images/estudios/tentacion-de-jesus/rve-02.webp
+          353d6bd6119c780c18e3e1ad009399a25eb7fb7c9a02f5d6f1e684d0545dba87  images/estudios/tentacion-de-jesus/rve-03.webp
+          09affef6f485cf9a04c1e97736f82fcaed87f7a0a06d03b9841a530aed2becc4  images/estudios/tentacion-de-jesus/rve-04.webp
+          399441ee9969ae2f7a7480a42887b2fe8c6d4a7ec1b2406d6c86e143217e7750  images/estudios/tentacion-de-jesus/rve-05.webp
+          1daf06713653ef13b12a7afea2db5eb42d32aceb031af82fa708720b17c33cda  images/estudios/tentacion-de-jesus/rve-06.webp
+          824c93dea6503976dba06a6f331bd01580fa3ba32173fee6d0637c4e719df982  images/estudios/tentacion-de-jesus/rve-07.webp
+          71270db281b97b2a64ef23fe707c3fc0eca044e8b84b7b0b9385626fdeabe434  images/estudios/juan-1-35-51/rve-01.webp
+          4669b6fefac9b625d7eb306cbd8fda3e03f860d09a90e88f3558d898e22ff8e9  images/estudios/juan-1-35-51/rve-02.webp
+          3e3f233de370e99cb8237941344795dda29212859918cdf1c3ab430e7cffc516  images/estudios/juan-1-35-51/rve-03.webp
+          1a48962086d165d14faff9710020a3f83a54a70668b7f2cc9ba349f36de70d4d  images/estudios/juan-1-35-51/rve-04.webp
+          af4f234da3958979b3a73bab9e59c0306cb4883559d74e27da774bfa507e5584  images/estudios/juan-1-35-51/rve-05.webp
+          b47903c119c5fa7766b5e16cf94ca4b9497046d4f95963b4ce06696b79ca4ddf  images/estudios/juan-1-35-51/rve-06.webp
+          7cbd2d5761586ca0e2cfef608ec3528179e79251c8a683b41d62b835300dda8b  images/estudios/juan-1-35-51/banner.webp
+          7fc1f8aeb97a73df4043043a41d5b6df344558f6ecbdaf62b8de5edf4d7d1b57  images/estudios/bodas-de-cana/rve-01.webp
+          8865dfb90c08ae9fd380d70842b5314718d631b0667276c3a5ae3de37064b435  images/estudios/bodas-de-cana/rve-02.webp
+          5b450b73946b1281f5f5e03890ee7866197ef3cabd74e660278b7d3d25932161  images/estudios/bodas-de-cana/rve-03.webp
+          0c2045de693f6e27e849a41f585668e50f5bd99039a9ae6770dda2fe65e753d1  images/estudios/bodas-de-cana/rve-04.webp
+          ecce7508dd6f3b34e99b54fb53ad3a98fa749d5e369413d227c38069f904a07b  images/estudios/bodas-de-cana/rve-06.webp
+          8e92fcf912daf1bd45db7037c83ca6c7ab9bcbb59c627a218afa5c96ce4e74a7  images/estudios/bodas-de-cana/rve-07.webp
+          27f0e65b25f0488b331284663235bc2115efe97d480ebef3c75128e0f76e3e27  images/estudios/bodas-de-cana/banner.webp
+          59dac652fdba1475b261282b5589d58ae5748668655593a8a1a9470a10e70d12  images/estudios/sermon-del-monte/banner-apertura.webp
+          3afbe64f99f9811f2a097cd7dbd529512c78d2385b2b259e5d17865e131dcfa6  images/estudios/sermon-del-monte/banner-bienaventuranzas.webp
+          e4c48cdd73e442c5c7f4907a818d75a1d537971581244e9bad0cd48871571d9d  images/estudios/sermon-del-monte/banner-cierre.webp
+          EOF
