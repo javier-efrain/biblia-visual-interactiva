@@ -22,3 +22,7 @@ Siguiente: confirmar despliegue del laboratorio, revisión del usuario, planific
 
 ## Despliegue comprobado
 Reintento de la ejecución [52524984420](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52524984420) sobre develop actualizado: build y deploy completados con éxito; sincronización de índices superada. Pendiente prueba visual por el usuario. No se modificó main. Investigación recuperada y verificada exactamente. Siguiente: planificar RVE y banner tras revisión del laboratorio.
+
+## Producción visual — planificación aprobada (29/12/2026)
+Siete RVE aprobados para producción secuencial: 01 De Caná a Capernaúm; 02 ¿Por qué era tan grave quedarse sin vino?; 03 Aún no ha llegado mi hora; 04 El secreto de las seis tinajas; 05 Un milagro, diferentes perspectivas; 06 El vino prometido por los profetas; 07 Mucho más que un milagro.
+RVE 01: investigación y ficha cartográfica registrada en `investigacion-rve-01.md`, commit `7dfaae5e0d50b4b1f705182cfbe2c86880b722e3`, recuperación exacta comprobada. Modelos GIS de 2025, 28 km/7 h por Nahal Tsalmon y 30 km/8 h por Arbel, condicionados a Khirbet Qana; recorrido real desconocido. Pendiente verificar visualmente la base geográfica y generar el RVE individual. No hay imágenes aprobadas ni cambios en main.
