@@ -1,7 +1,9 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import type { Division } from '../../data/biblia/registro-capitulos';
-  let { division, estilo, imagen }: { division: Division; estilo: 'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'; libro: string; capitulo: number; imagen?: string } = $props();
+  type Cabecera = Pick<Division, 'title' | 'bannerConTitulo'> & ({ startVerse: number; endVerse: number } | { referencia: string });
+  let { division, estilo, imagen }: { division: Cabecera; estilo: 'Editorial' | 'Minimalista' | 'Banner CSS' | 'Banner imagen'; libro: string; capitulo: number; imagen?: string } = $props();
+  let referencia = $derived('referencia' in division ? division.referencia : division.startVerse === division.endVerse ? `Versículo ${division.startVerse}` : `Versículos ${division.startVerse}–${division.endVerse}`);
   let fondo = $derived(imagen ? `${resolve('/').replace(/\/+$/, '')}/${imagen.replace(/^\/+/, '')}` : undefined);
 </script>
 
@@ -12,7 +14,7 @@
     {#if estilo === 'Banner imagen' && fondo}<img class="banner-fondo" src={fondo} alt="" aria-hidden="true" />{/if}
     
     <h3>{division.title}</h3>
-    <span class="banner-referencia">{division.startVerse === division.endVerse ? `Versículo ${division.startVerse}` : `Versículos ${division.startVerse}–${division.endVerse}`}</span>
+    <span class="banner-referencia">{referencia}</span>
   </div>
 {:else}
   <h3 class="titulo-division" class:editorial={estilo === 'Editorial'} class:minimalista={estilo === 'Minimalista'}>{division.title}</h3>

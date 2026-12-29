@@ -1,0 +1,70 @@
+{
+  "id": "sermon-monte-introduccion-demo",
+  "title": "Introducción al Sermón del Monte y del Llano · Prueba de laboratorio",
+  "referencia": "Mateo 5–7 · Lucas 6:17–49",
+  "estado": "demostracion",
+  "anclas": [
+    {
+      "book": "MAT",
+      "chapter": 5,
+      "beforeVerse": 1
+    },
+    {
+      "book": "LUK",
+      "chapter": 6,
+      "beforeVerse": 20
+    }
+  ],
+  "contexto": [
+    {
+      "id": "sermon-monte-introduccion-demo-contexto",
+      "title": "Panorama de los dos discursos",
+      "type": "contexto",
+      "paragraphs": [
+        "Demostración funcional, no estudio editorial definitivo. Mateo 5–7 presenta un discurso extenso de Jesús; Lucas 6:20–49 reúne enseñanzas afines en el Sermón del Llano. El bloque general precede a las bienaventuranzas en ambos accesos."
+      ]
+    }
+  ],
+  "central": [
+    {
+      "id": "sermon-monte-introduccion-demo-exegesis",
+      "title": "Cómo leer el conjunto de enseñanzas",
+      "type": "exegesis",
+      "paragraphs": [
+        "Demostración del visor. La lectura comparada permite estudiar los énfasis de cada Evangelio sin presuponer que las dos presentaciones narrativas describan necesariamente una misma ocasión. El análisis específico de cada pasaje se elaborará en sus respectivos estudios."
+      ]
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-01",
+      "title": "El Reino y la vida del discípulo (RVE reutilizado para la prueba)",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/imagenes/introducciones/mateo/rve-05.webp",
+        "alt": "El Reino y la vida del discípulo",
+        "description": "Recurso de la introducción al Evangelio de Mateo, reutilizado exclusivamente para probar la apertura de imágenes.",
+        "reference": "Introducción al Evangelio de Mateo"
+      }
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sermon-monte-introduccion-demo-ensenanza",
+      "title": "Un recorrido de formación discipular",
+      "type": "ensenanza",
+      "paragraphs": [
+        "Demostración del visor de enseñanza. El recorrido propone leer las enseñanzas de Jesús como una unidad de formación y estudiar cada pasaje en profundidad, preservando su lugar en el discurso."
+      ]
+    }
+  ],
+  "devocional": [
+    {
+      "id": "sermon-monte-introduccion-demo-devocional",
+      "title": "Preparar el corazón para escuchar",
+      "type": "devocional",
+      "paragraphs": [
+        "Demostración del modo Devocional. Antes de continuar la lectura, dispongamos nuestro corazón para escuchar las palabras de Jesús y reflexionar sobre su aplicación."
+      ]
+    }
+  ]
+}
