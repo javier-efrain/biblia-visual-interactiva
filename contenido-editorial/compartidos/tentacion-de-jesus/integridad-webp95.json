@@ -1,0 +1,200 @@
+{
+  "study": "Etapa 2B · estudios 09–13",
+  "id": "tentacion-de-jesus",
+  "pasajes": [
+    "Mateo 4:1–11",
+    "Marcos 1:12–13",
+    "Lucas 4:1–13"
+  ],
+  "title": "Jesús en el desierto",
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "calidad": 95,
+  "fecha": "2026-12-28",
+  "lote": "tentacion-de-jesus-renovacion-20261228",
+  "zip": {
+    "file": "tentacion-de-jesus-rve-banner-webp95.zip",
+    "bytes": 5076104,
+    "sha256": "194adb809a28f6d7dd56e77e9c9cdf9f66848c6daf56cbfac238282217a3f9b3",
+    "entries": 8
+  },
+  "imagenes": [
+    {
+      "role": "banner",
+      "file": "banner.webp",
+      "title": "Jesús en el desierto",
+      "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13",
+      "description": "Banner narrativo panorámico con título y tres referencias integradas; reconstrucción artística.",
+      "bytes": 361676,
+      "sha256": "c42bf1494a6a6a6d87fdfc43076e00b99c20969d081181e994d8e7fc5c8c488a",
+      "width": 2172,
+      "height": 724,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "banner.png",
+        "library_file_id": "libfile_5101b2d7c5d88191930ec7ff8de418f0",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_5101b2d7c5d88191930ec7ff8de418f0&account_id=personal",
+        "bytes": 2294490,
+        "sha256": "dd787c28385b7d518375adf3c333a658d06f8ef545255dfa0caaf6c3abb8d4c7"
+      },
+      "psnr_db": 41.87
+    },
+    {
+      "role": "rve-01",
+      "file": "rve-01.webp",
+      "title": "Del Jordán al desierto de Judea",
+      "reference": "Mt 4:1–2; Mc 1:12–13; Lc 4:1–2",
+      "description": "Mapa experiencial del entorno y recorrido ilustrativo desde el Jordán hacia el desierto; ubicación y ruta no exactas.",
+      "bytes": 880782,
+      "sha256": "b29064900e4b03f6ab1a33e2ba1c12eb9878d52e098dd3fce12d591c69fcb8ed",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-01.png",
+        "library_file_id": "libfile_01969c7501548191a877af8227d672bf",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_01969c7501548191a877af8227d672bf&account_id=personal",
+        "bytes": 3672629,
+        "sha256": "b8a50ee0b73c5070d5fca630e65fcdf98837bbadef99c57e653e12a690f736ff"
+      },
+      "psnr_db": 34.37
+    },
+    {
+      "role": "rve-02",
+      "file": "rve-02.webp",
+      "title": "Cuarenta días y cuarenta años",
+      "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13; Dt 8:2–3",
+      "description": "Comparación de Israel, Moisés, Elías y Jesús; Deuteronomio como vínculo principal.",
+      "bytes": 641462,
+      "sha256": "9b697d661527a4bbedcde1072f71a223c4a6e83e98172b140330f240dbe5766d",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-02.png",
+        "library_file_id": "libfile_3b1e9d78bbb48191afb18e9d2df30c22",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_3b1e9d78bbb48191afb18e9d2df30c22&account_id=personal",
+        "bytes": 2824028,
+        "sha256": "4f089babba0afb59cd0a1766774cb288b6c55e03042d8d0513e75b708a7b6321"
+      },
+      "psnr_db": 35.62
+    },
+    {
+      "role": "rve-03",
+      "file": "rve-03.webp",
+      "title": "Convertir piedras en pan",
+      "reference": "Mt 4:3–4; Lc 4:3–4",
+      "description": "Versión B aprobada, contraste entre el desierto y la multiplicación de los panes; Deuteronomio 8:3.",
+      "bytes": 608222,
+      "sha256": "353d6bd6119c780c18e3e1ad009399a25eb7fb7c9a02f5d6f1e684d0545dba87",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-03.png",
+        "library_file_id": "libfile_d3bbba36a5e0819198dccaaf5e48a2e2",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_d3bbba36a5e0819198dccaaf5e48a2e2&account_id=personal",
+        "bytes": 2812602,
+        "sha256": "fe38707544b1f98c8bedbe79e5f81c27e3dc732c9078a127e52f9f09a5111ee5"
+      },
+      "psnr_db": 36.72
+    },
+    {
+      "role": "rve-04",
+      "file": "rve-04.webp",
+      "title": "El pináculo del templo",
+      "reference": "Mt 4:5–7; Lc 4:9–12",
+      "description": "Reconstrucción orientativa del templo; Salmo 91, Deuteronomio 6:16 y Masá.",
+      "bytes": 667620,
+      "sha256": "09affef6f485cf9a04c1e97736f82fcaed87f7a0a06d03b9841a530aed2becc4",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-04.png",
+        "library_file_id": "libfile_6c5ff449037081919f94b101547c7b94",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_6c5ff449037081919f94b101547c7b94&account_id=personal",
+        "bytes": 2890366,
+        "sha256": "bff1185057e519712fa00cfa21b4d53ab4285a49be5ca9327e764da0c01049ae"
+      },
+      "psnr_db": 37.45
+    },
+    {
+      "role": "rve-05",
+      "file": "rve-05.webp",
+      "title": "Los reinos del mundo",
+      "reference": "Mt 4:8–10; Lc 4:5–8; Mt 20:25–28; 28:16–20",
+      "description": "Dos montañas, dos caminos: oferta condicionada frente a servicio y autoridad tras la resurrección; visión simbólica.",
+      "bytes": 592014,
+      "sha256": "399441ee9969ae2f7a7480a42887b2fe8c6d4a7ec1b2406d6c86e143217e7750",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-05.png",
+        "library_file_id": "libfile_f5d5bd0232548191b19b461a01b93981",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_f5d5bd0232548191b19b461a01b93981&account_id=personal",
+        "bytes": 2705422,
+        "sha256": "c762e2869f65128f5e0c32273f5a196dd99f87106ae5b662a9507c7334393f0a"
+      },
+      "psnr_db": 36.27
+    },
+    {
+      "role": "rve-06",
+      "file": "rve-06.webp",
+      "title": "Entre las fieras y los ángeles",
+      "reference": "Mc 1:12–13; Mt 4:11; 1 R 19:5–8",
+      "description": "Fauna regional posible, sin identificar animales del episodio; servicio angelical y comparación con Elías.",
+      "bytes": 607978,
+      "sha256": "1daf06713653ef13b12a7afea2db5eb42d32aceb031af82fa708720b17c33cda",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-06.png",
+        "library_file_id": "libfile_7543ef41c7988191903ef149b377a828",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_7543ef41c7988191903ef149b377a828&account_id=personal",
+        "bytes": 2909329,
+        "sha256": "d8aa442491fb4896d7c32cb632cb7c850a78e6c1afb39b5881f6608cc040e680"
+      },
+      "psnr_db": 38.56
+    },
+    {
+      "role": "rve-07",
+      "file": "rve-07.webp",
+      "title": "Tres evangelios, un mismo acontecimiento",
+      "reference": "Mt 4:1–11; Mc 1:12–13; Lc 4:1–13",
+      "description": "Comparación sinóptica: secuencia narrativa de Mateo y Lucas, sumario de Marcos y respuestas desde Deuteronomio.",
+      "bytes": 715544,
+      "sha256": "824c93dea6503976dba06a6f331bd01580fa3ba32173fee6d0637c4e719df982",
+      "width": 1536,
+      "height": 1024,
+      "quality": 95,
+      "source": {
+        "version": "PNG maestro aprobado (local)",
+        "format": "PNG",
+        "file": "rve-07.png",
+        "library_file_id": "libfile_7c2b06c0afa081919aa30164909c10e2",
+        "library_url": "https://chatgpt.com/library?file_id=libfile_7c2b06c0afa081919aa30164909c10e2&account_id=personal",
+        "bytes": 3049897,
+        "sha256": "9015368932954d3bf44ca61cc2a0195f2ac08e17cb29450b9f8548a39b9d5681"
+      },
+      "psnr_db": 35.17
+    }
+  ],
+  "verificacion": "PNG maestros cotejados con sellos previamente registrados; WebP decodificados y comparados, dimensiones conservadas, CRC y SHA-256 de ZIP comprobados. Binarios Library no redescargados. Pendiente prueba de lectura en visor móvil. No incluye miniaturas ni textos."
+}
