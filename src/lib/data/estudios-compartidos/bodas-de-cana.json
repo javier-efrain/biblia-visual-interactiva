@@ -20,6 +20,80 @@
       "id": "bodas-de-cana-exegesis",
       "title": "Exégesis de Juan 2:1–12",
       "type": "exegesis"
+    },
+    {
+      "id": "bodas-de-cana-rve-01",
+      "title": "De Caná a Capernaúm",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-01.webp",
+        "alt": "De Caná a Capernaúm. Cartografía experiencial de dos itinerarios orientativos entre Caná y Capernaúm; distancias y tiempos estimados según la identificación de Khirbet Qana.",
+        "description": "Cartografía experiencial de dos itinerarios orientativos entre Caná y Capernaúm; distancias y tiempos estimados según la identificación de Khirbet Qana.",
+        "reference": "Juan 2:1–12"
+      }
+    },
+    {
+      "id": "bodas-de-cana-rve-02",
+      "title": "¿Por qué era tan grave quedarse sin vino?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-02.webp",
+        "alt": "¿Por qué era tan grave quedarse sin vino?. Contexto cultural del banquete nupcial, hospitalidad y honor familiar.",
+        "description": "Contexto cultural del banquete nupcial, hospitalidad y honor familiar.",
+        "reference": "Juan 2:1–3, 9–10"
+      }
+    },
+    {
+      "id": "bodas-de-cana-rve-03",
+      "title": "Aún no ha llegado mi hora",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-03.webp",
+        "alt": "Aún no ha llegado mi hora. Recorrido literario y teológico del motivo de la hora de Jesús en el Evangelio de Juan.",
+        "description": "Recorrido literario y teológico del motivo de la hora de Jesús en el Evangelio de Juan.",
+        "reference": "Juan 2:4; 7:30; 8:20; 12:23–33; 13:1; 17:1; 19–20"
+      }
+    },
+    {
+      "id": "bodas-de-cana-rve-04",
+      "title": "El secreto de las seis tinajas",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-04.webp",
+        "alt": "El secreto de las seis tinajas. Contexto arqueológico de las vasijas de caliza, pureza ritual y magnitud de la provisión estimada.",
+        "description": "Contexto arqueológico de las vasijas de caliza, pureza ritual y magnitud de la provisión estimada.",
+        "reference": "Juan 2:6–11"
+      }
+    },
+    {
+      "id": "bodas-de-cana-rve-06",
+      "title": "El vino prometido por los profetas",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-06.webp",
+        "alt": "El vino prometido por los profetas. Resonancias temáticas de las promesas de restauración y salvación con el signo de Caná, sin confundirlas con predicciones directas.",
+        "description": "Resonancias temáticas de las promesas de restauración y salvación con el signo de Caná, sin confundirlas con predicciones directas.",
+        "reference": "Juan 2:6–11; Amós 9:11–15; Joel 3:16–18; Jeremías 31:10–14; Isaías 25:6–9"
+      }
+    },
+    {
+      "id": "bodas-de-cana-rve-07",
+      "title": "Los siete signos de Juan",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-07.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/bodas-de-cana/rve-07.webp",
+        "alt": "Los siete signos de Juan. Recorrido de descubrimiento estático: Caná revelado como primer signo de la selección tradicional, los seis siguientes por descubrir con sus referencias. Interactividad real pendiente de desarrollo.",
+        "description": "Recorrido de descubrimiento estático: Caná revelado como primer signo de la selección tradicional, los seis siguientes por descubrir con sus referencias. Interactividad real pendiente de desarrollo.",
+        "reference": "Juan 2:1–11; 4:54; 20:30–31"
+      }
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/bodas-de-cana/banner.webp",
+  "bannerConTitulo": true
 }
