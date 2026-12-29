@@ -59,3 +59,12 @@ Originales PNG archivados individualmente en [RVE y banner — Originales PNG](h
 | banner | `68544502ac63781caa40a0bbffb4259097fa0256cda58f5aa2f184f238976d81` | [PNG](https://drive.google.com/file/d/1x_59Nw1FiuHgXQkF49Os9YPA1Iy-1DQK/view) | 471440 | `27f0e65b25f0488b331284663235bc2115efe97d480ebef3c75128e0f76e3e27` |
 
 Siguiente: usuario carga ZIP en modalidad parcial del cargador; verificar commit y contenido, integrar en develop, revisar visor, banner con texto incrustado, navegación y móvil. Interactividad de recorrido aún no implementada. No se ha publicado en main.
+
+## Integración visual en laboratorio — 29/12/2026
+
+- Carga del usuario: commit `de69f06814688651112186012782b4d25450937d`, lote `bodas-de-cana-rve-banner-20261229`. Los siete archivos WebP y sus tamaños y SHA-256 coinciden con el manifiesto aprobado; las identidades de los blobs Git de las siete imágenes integradas también coinciden con las del paquete.
+- Solicitud exclusivamente visual: `9bbc1dc9d4f8662a7987a9adb15da745bf975bb8`. [Recepción 52591298167](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52591298167) exitosa; artefacto candidato `18175820022`, digest `sha256:ade0c81f41ce0902d8edbe27302ac9285c1b3a924a84a621924313838654a557`.
+- Solicitud de promoción: `61a178a1626288f4f3a6e8667b1b77413d518025`; [promoción 52591525863](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52591525863) exitosa. Commit integrado en develop: `3b83f041dacb29690462bcb31fd24b5e923ac7fe`.
+- Validación: seis RVE (01, 02, 03, 04, 06, 07B) y banner; `bannerConTitulo: true`. Contexto, exégesis, enseñanza, formato23 y división de Juan 2 conservados con sus blobs originales. 39 pruebas aprobadas (33 Node + 6 Vitest), Svelte: 0 errores, 0 advertencias; compilación exitosa. Advertencias no bloqueantes de tamaño de fragmentos de Vite y deprecación de Node.js en Actions.
+- [Despliegue 52591685586](https://github.com/javier-efrain/biblia-visual-interactiva/actions/runs/52591685586): build y deploy exitosos; GitHub Pages confirmó el despliegue correspondiente al commit integrado. Main no modificado (`903a89c91afa1fe9e4efe3573df42a7fba339212`).
+- Pendiente: revisión funcional del usuario en laboratorio (visor, banner, navegación y móvil). Los siete signos de Juan se presentan como recurso visual estático de descubrimiento; interactividad real pendiente. No autorizado publicar en main.
