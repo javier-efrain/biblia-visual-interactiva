@@ -1,0 +1,9 @@
+# PROGRESO — La purificación del Templo (Juan 2:13–22)
+
+- Estudio 18 de la Etapa 2C; carpeta editorial provisional `purificacion-del-templo`. La división activa de Juan 2 en develop cubre solo 2:1–12; no se da de alta aún el estudio ni se modifica su navegación.
+- Carpeta editorial entregada: https://drive.google.com/drive/folders/1Nz06fVh-2SclWA6mcsdcZuPulR97lkUX . Planificación aprobada: seis RVE y banner, producción secuencial. La carpeta recibida contiene investigación, dos contextos y enseñanza; no se identificó exégesis independiente.
+- RVE 01 — El Templo de Jerusalén en tiempos de Jesús: **segunda versión aprobada por el usuario (30/12/2026)**. Primera descartada para el paquete, por relación espacial errónea del Pórtico Real con el comercio. PNG aprobado: 1536 × 1024, 2.962.690 bytes, SHA-256 `eeaff67e52abe003ab210830beb2b74cbc9134ac73bb93c4b1106a3dd6fb913c`, verificados localmente. Archivo maestro en [Library](https://chatgpt.com/library?file_id=libfile_94917e33dc58819197714e38e4f38d6c&account_id=personal). Investigación 01 previamente conservada en Drive y Library, antes del cambio de instrucción. Por orden expresa del usuario, **no archivar ahora el PNG en Drive**: se subirán todos los originales aprobados al final del lote. Prueba móvil pendiente de integración.
+- RVE 02 — La economía del Templo: investigación y guion visual en [investigacion-rve-02.md](investigacion-rve-02.md), exclusivamente GitHub, pendiente de aprobación y generación. Discriminación de evidencia bíblica, arqueológica, tradición rabínica e hipótesis; figura de 37 % limitada a ovinos/caprinos consumidos en Jerusalén; uso frecuente no necesariamente exclusivo de moneda tiria; sin imputar tarifas a Juan 2.
+- No se sube ninguna investigación nueva a Drive ni Library. No se modifican main, divisiones, índices, textos editoriales ni publicación.
+
+Siguiente: generar exclusivamente RVE 02 tras indicación del usuario.
