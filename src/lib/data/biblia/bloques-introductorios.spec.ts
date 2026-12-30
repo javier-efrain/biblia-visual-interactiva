@@ -73,7 +73,14 @@ describe('Bloques editoriales introductorios', () => {
     expect(mateo).toHaveLength(1);
     expect(lucas[0]).toBe(mateo[0]);
     expect(mateo[0].estado).toBe('demostracion');
-    expect(mateo[0].central?.map(t => t.type)).toEqual(['exegesis', 'rve']);
+    expect(mateo[0].central?.map(t => t.type)).toEqual(['exegesis', 'rve', 'rve', 'rve', 'rve', 'rve']);
+    const rves = mateo[0].central?.filter(t => t.type === 'rve') ?? [];
+    expect(rves.map(t => t.id)).toEqual(Array.from({ length: 5 }, (_, i) => 'sermon-monte-introduccion-demo-rve-0' + (i + 1)));
+    for (const [i, tarjeta] of rves.entries()) {
+      expect(tarjeta.image).toBe('/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-0' + (i + 1) + '.webp');
+      expect(tarjeta.visual?.src).toBe(tarjeta.image);
+      expect(tarjeta.visual?.reference).toBeTruthy();
+    }
     expect(mateo[0].bannerImage).toContain('banner-apertura.webp');
     expect(lucas.map(b => b.id)).toEqual(['sermon-monte-introduccion-demo', 'sermon-monte-bienaventuranzas-demo']);
     expect(obtenerIntroduccionesAntesDe('MAT', 5, 1, false, 'Estudio')).toEqual([]);
