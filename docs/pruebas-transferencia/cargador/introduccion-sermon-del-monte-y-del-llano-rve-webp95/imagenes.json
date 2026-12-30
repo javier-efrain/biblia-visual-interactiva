@@ -1,0 +1,35 @@
+{
+  "id": "introduccion-sermon-del-monte-y-del-llano-rve-webp95",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/introduccion-sermon-del-monte-y-del-llano-rve-webp95/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 731798,
+      "sha256": "9e48e04ea721505de9424860880607b0bb328bb550385b82d5df982cae977406"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/introduccion-sermon-del-monte-y-del-llano-rve-webp95/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 799974,
+      "sha256": "72ca2888095994983761013cb26f28e5bf357d9b2d5a7794829c32938d41245d"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/introduccion-sermon-del-monte-y-del-llano-rve-webp95/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 719056,
+      "sha256": "f4d4b8eb7688124847d1099e97aab9d5a596e4d3a484c13cec882cdd24764550"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/introduccion-sermon-del-monte-y-del-llano-rve-webp95/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 654166,
+      "sha256": "913233e7c1c46a312f9557e02d309ef826db98d892c29a8c180e59cf52155ebd"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/introduccion-sermon-del-monte-y-del-llano-rve-webp95/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 843582,
+      "sha256": "fe9520889330941600ced2a27eb98e1cec0e96d18d4180530c2d630897908002"
+    }
+  ]
+}
