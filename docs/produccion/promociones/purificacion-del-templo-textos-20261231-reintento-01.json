@@ -1,0 +1,11 @@
+{
+  "id": "purificacion-del-templo",
+  "solicitud": "purificacion-del-templo-textos-20261231-reintento-01",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52972750728,
+  "artefacto": {
+    "id": 18332208897,
+    "digest": "sha256:5a8444fb5865e910176047d17d28d30363525fd0f1546dff493f135bbb25c57f"
+  }
+}
