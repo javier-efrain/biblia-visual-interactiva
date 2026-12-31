@@ -1,0 +1,84 @@
+{
+  "versionPaquete": 1,
+  "id": "purificacion-del-templo",
+  "lote": "purificacion-del-templo",
+  "aprobado": true,
+  "soloVisual": true,
+  "formatoImagen": "webp95",
+  "bannerConTitulo": true,
+  "imagenes": [
+    {
+      "role": "rve-01",
+      "bytes": 726750,
+      "sha256": "79bf65d26fa4de258895f163196911cc5cbbb5538b5c114204597f6c7f039c9a"
+    },
+    {
+      "role": "rve-02",
+      "bytes": 745312,
+      "sha256": "33c1a9f3d7f031ad64479c333422a48b781f5bbeea3a48b89f658c193581d433"
+    },
+    {
+      "role": "rve-03",
+      "bytes": 760532,
+      "sha256": "821552690420f08a7f7f905323f753e9b77dfa1fa524e03bf998104dd9ffc31a"
+    },
+    {
+      "role": "rve-04",
+      "bytes": 540516,
+      "sha256": "3aebe221f00c3606b4c6cdfb3c2e2ac122f0c1ce5481261008471d574c24099b"
+    },
+    {
+      "role": "rve-05",
+      "bytes": 600724,
+      "sha256": "0a962c0216edb872f178e66981795bd529874b6e088e2babaaae91c4d326cbcb"
+    },
+    {
+      "role": "rve-06",
+      "bytes": 752360,
+      "sha256": "dfb50eac1b96c556e368c321b485acf3965bb580a9bb2389751c7234df865113"
+    },
+    {
+      "role": "banner",
+      "bytes": 580322,
+      "sha256": "d6c068f18fdeaa390d3edf7627080332866e44c8d54cabd7c3ebad8b5bbb7457"
+    }
+  ],
+  "rve": [
+    {
+      "role": "rve-01",
+      "title": "El Templo de Jerusalén en tiempos de Jesús",
+      "description": "Reconstrucción orientativa del recinto herodiano, sus áreas y niveles de acceso.",
+      "reference": "Juan 2:13–16"
+    },
+    {
+      "role": "rve-02",
+      "title": "La economía del Templo",
+      "description": "Comercio, sacrificios, cambio monetario y organización cultual durante la Pascua.",
+      "reference": "Juan 2:13–16"
+    },
+    {
+      "role": "rve-03",
+      "title": "¿Qué estaba denunciando Jesús?",
+      "description": "Diferencia entre servicio religioso y transformación de la casa del Padre en mercado, sin atribuir al texto acusaciones no explícitas.",
+      "reference": "Juan 2:14–16"
+    },
+    {
+      "role": "rve-04",
+      "title": "¿Jesús purificó el Templo una o dos veces?",
+      "description": "Comparación de los cuatro relatos, su ubicación narrativa y tres hipótesis históricas sin imponer una conclusión.",
+      "reference": "Juan 2:13–22; Mateo 21:12–17; Marcos 11:15–19; Lucas 19:45–48"
+    },
+    {
+      "role": "rve-05",
+      "title": "El celo por la casa de Dios",
+      "description": "Contexto del Salmo 69, comparación textual hebreo y griego, variantes y resonancias neotestamentarias.",
+      "reference": "Juan 2:17; Salmo 69:9; Romanos 15:3; Juan 15:25; 19:28–30"
+    },
+    {
+      "role": "rve-06",
+      "title": "46 años y tres días",
+      "description": "Cronología de la obra herodiana, hierón y naós; el cuerpo de Jesús y la resurrección como clave de la señal.",
+      "reference": "Juan 2:18–22"
+    }
+  ]
+}
