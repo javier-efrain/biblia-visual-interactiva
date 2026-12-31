@@ -14,5 +14,81 @@
       "title": "Enseñanza",
       "type": "ensenanza"
     }
-  ]
+  ],
+  "central": [
+    {
+      "id": "purificacion-del-templo-rve-01",
+      "title": "El Templo de Jerusalén en tiempos de Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-01.webp",
+        "alt": "El Templo de Jerusalén en tiempos de Jesús. Reconstrucción orientativa del recinto herodiano, sus áreas y niveles de acceso.",
+        "description": "Reconstrucción orientativa del recinto herodiano, sus áreas y niveles de acceso.",
+        "reference": "Juan 2:13–16"
+      }
+    },
+    {
+      "id": "purificacion-del-templo-rve-02",
+      "title": "La economía del Templo",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-02.webp",
+        "alt": "La economía del Templo. Comercio, sacrificios, cambio monetario y organización cultual durante la Pascua.",
+        "description": "Comercio, sacrificios, cambio monetario y organización cultual durante la Pascua.",
+        "reference": "Juan 2:13–16"
+      }
+    },
+    {
+      "id": "purificacion-del-templo-rve-03",
+      "title": "¿Qué estaba denunciando Jesús?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-03.webp",
+        "alt": "¿Qué estaba denunciando Jesús?. Diferencia entre servicio religioso y transformación de la casa del Padre en mercado, sin atribuir al texto acusaciones no explícitas.",
+        "description": "Diferencia entre servicio religioso y transformación de la casa del Padre en mercado, sin atribuir al texto acusaciones no explícitas.",
+        "reference": "Juan 2:14–16"
+      }
+    },
+    {
+      "id": "purificacion-del-templo-rve-04",
+      "title": "¿Jesús purificó el Templo una o dos veces?",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-04.webp",
+        "alt": "¿Jesús purificó el Templo una o dos veces?. Comparación de los cuatro relatos, su ubicación narrativa y tres hipótesis históricas sin imponer una conclusión.",
+        "description": "Comparación de los cuatro relatos, su ubicación narrativa y tres hipótesis históricas sin imponer una conclusión.",
+        "reference": "Juan 2:13–22; Mateo 21:12–17; Marcos 11:15–19; Lucas 19:45–48"
+      }
+    },
+    {
+      "id": "purificacion-del-templo-rve-05",
+      "title": "El celo por la casa de Dios",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-05.webp",
+        "alt": "El celo por la casa de Dios. Contexto del Salmo 69, comparación textual hebreo y griego, variantes y resonancias neotestamentarias.",
+        "description": "Contexto del Salmo 69, comparación textual hebreo y griego, variantes y resonancias neotestamentarias.",
+        "reference": "Juan 2:17; Salmo 69:9; Romanos 15:3; Juan 15:25; 19:28–30"
+      }
+    },
+    {
+      "id": "purificacion-del-templo-rve-06",
+      "title": "46 años y tres días",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-06.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/purificacion-del-templo/rve-06.webp",
+        "alt": "46 años y tres días. Cronología de la obra herodiana, hierón y naós; el cuerpo de Jesús y la resurrección como clave de la señal.",
+        "description": "Cronología de la obra herodiana, hierón y naós; el cuerpo de Jesús y la resurrección como clave de la señal.",
+        "reference": "Juan 2:18–22"
+      }
+    }
+  ],
+  "bannerImage": "images/estudios/purificacion-del-templo/banner.webp",
+  "bannerConTitulo": true
 }
