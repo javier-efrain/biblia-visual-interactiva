@@ -1,0 +1,11 @@
+{
+  "id": "purificacion-del-templo",
+  "solicitud": "purificacion-del-templo-visual-20261231",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 52973160413,
+  "artefacto": {
+    "id": 18331919229,
+    "digest": "sha256:d28afe6c5214de7f656f4c8693a72d2895359de7e820127e2be5a84cf5394348"
+  }
+}
