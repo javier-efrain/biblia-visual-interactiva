@@ -1,0 +1,23 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "purificacion-del-templo-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "24c8e04bf0d7601591c129ae935c2c17fe6b240301b9b622780710f443f35179"
+    },
+    {
+      "id": "purificacion-del-templo-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ae645792c811b531941c3273e6178257c48387f485fa7a812125081afa228358"
+    }
+  ]
+}

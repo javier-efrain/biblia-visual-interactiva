@@ -1,0 +1,18 @@
+{
+  "id": "purificacion-del-templo",
+  "title": "La purificación del Templo",
+  "contexto": [
+    {
+      "id": "purificacion-del-templo-contexto",
+      "title": "Contexto histórico y literario",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "purificacion-del-templo-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ]
+}

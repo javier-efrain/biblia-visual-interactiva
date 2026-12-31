@@ -9,6 +9,14 @@
       "title": "Las bodas de Caná y la estancia en Capernaúm",
       "estudioId": "bodas-de-cana",
       "afterVerse": 6
+    },
+    {
+      "id": "jhn-2-purificacion-del-templo-13",
+      "startVerse": 13,
+      "endVerse": 22,
+      "title": "La purificación del Templo",
+      "estudioId": "purificacion-del-templo",
+      "afterVerse": 17
     }
   ]
 }
