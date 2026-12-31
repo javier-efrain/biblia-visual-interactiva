@@ -1,0 +1,44 @@
+{
+  "versionPaquete": 1,
+  "id": "purificacion-del-templo",
+  "title": "La purificación del Templo",
+  "aprobado": true,
+  "soloTexto": true,
+  "formatoImagen": "webp95",
+  "pasajes": [
+    {
+      "book": "JHN",
+      "chapter": 2,
+      "startVerse": 13,
+      "endVerse": 22
+    }
+  ],
+  "titulos": {
+    "contexto": "Contexto histórico y literario",
+    "ensenanza": "Enseñanza"
+  },
+  "textos": [
+    {
+      "role": "contexto",
+      "markdown": "#### **Bloque 1: El lugar del Estudio \\#18 en la Etapa 2 y el giro hacia Jerusalén**\n\nEn la cronología de Biblia Visual Interactiva (BVI), este episodio ocupa el **Estudio \\#18** (separado del Estudio \\#19, Juan 2:23–25) y marca el primer desplazamiento explícito de Jesús a Jerusalén tras la señal de Caná y la breve transición en Capernaúm (Juan 2:1–12). Mientras el ciclo inicial en Galilea mostró la manifestación de su gloria en un marco nupcial y doméstico, este tramo traslada el conflicto al centro institucional de Israel.\n\nA diferencia de los Evangelios sinópticos —que ubican la confrontación en el Templo hacia el cierre del ministerio público—, el cuarto Evangelio la coloca en el umbral mismo del recorrido de señales. Ese emplazamiento no es un mero detalle de agenda: prepara el choque temprano con las autoridades de Judea y anticipa el horizonte pascual que atraviesa todo el libro.\n\n#### **Bloque 2: La Pascua del Segundo Templo, la afluencia de peregrinos y la economía cultual**\n\nLa cercanía de la Pascua transformaba por completo la dinámica cotidiana de Jerusalén. Miles de peregrinos procedentes de Judea, Galilea y la diáspora convergían en la ciudad para cumplir con los ritos prescritos, lo que generaba una demanda concentrada de animales sacrificables, ofrendas accesibles —como aves para familias de menores recursos— y conversión monetaria.\n\nEn el judaísmo del Segundo Templo, el intercambio de monedas respondía a exigencias prácticas de la administración del santuario y a las restricciones iconográficas de las monedas imperiales y provinciales. Al mismo tiempo, la instalación de puestos y transacciones dentro del perímetro sagrado creaba una zona gris entre servicio logístico, lucro y jerarquía social, volviendo sensible cualquier cuestionamiento sobre el uso legítimo del espacio dedicado a Dios.\n\n#### **Bloque 3: Topografía de los atrios, jurisdicción sacerdotal y autoridad romana**\n\nEl complejo herodiano del Segundo Templo estaba organizado por círculos concéntricos de acceso y santidad, desde los amplios patios exteriores hasta el santuario interior reservado al sacerdocio. Los espacios periféricos concentraban el movimiento de multitudes, las circulaciones de peregrinos y las actividades auxiliares vinculadas a la logística ritual.\n\nEn ese escenario coexistían dos esferas de poder: la administración sacerdotal local —con sus redes familiares y control económico sobre el culto— y la supervisión imperial romana, interesada ante todo en el orden público durante las fiestas multitudinarias. Cualquier gesto disruptivo en los atrios tenía, por tanto, una lectura simultáneamente religiosa y política.\n\n#### **Bloque 4: La memoria profética del santuario y la expectativa de renovación**\n\nPara un lector formado en las Escrituras de Israel, el Templo no era solo un edificio monumental sino el signo visible de la presencia de Dios entre su pueblo, pero también un lugar susceptible de crítica profética cuando el rito se desconectaba de la justicia y la fidelidad. En la tradición bíblica, las denuncias contra el comercio o la corrupción cultual convivían con la esperanza de una purificación escatológica.\n\nEse trasfondo explica por qué el episodio funciona como umbral teológico en Juan: antes de que se desarrolle la controversia sobre las fiestas posteriores o la hora de la cruz, el relato ya instala la pregunta por el verdadero lugar de encuentro entre Dios y la humanidad.\n",
+      "sha256": "24c8e04bf0d7601591c129ae935c2c17fe6b240301b9b622780710f443f35179",
+      "origen": {
+        "documento": "https://docs.google.com/document/d/1rn6Uhg6IXwkL_8JGAbAsMwYt7NRaYGk2mGxNXGSezVE",
+        "revision": "AIABs5827qzs1VeQS9-CXNpgxPFCZKUdLBpan-uJXcIQoo5dWOOprp4TUS4Oh5j-9WOCwYjvSOFGcugPTfJzBg",
+        "titulo": "02_contexto_purificacion_templo_juan_2_13_22"
+      }
+    },
+    {
+      "role": "ensenanza",
+      "markdown": "#### **1\\. Verdad teológica central**\n\n**La autoridad de Jesús sobre el culto no busca maquillar la costumbre religiosa sino purificarla hacia el encuentro verdadero con Dios, que se consuma en su muerte y resurrección.**\n\n- **El celo filial desarma la naturalización del tráfico:** La acción en los atrios denuncia cuando el servicio sagrado se vuelve rutina comercial administrada sin reverencia.\n- **La fidelidad de Dios tiene un costo real:** El eco del Salmo 69:9 reubica la indignación de Jesús no en un arrebato pasajero, sino en el camino de entrega que lo consumirá.\n- **La señal definitiva es pascual, no edilicia:** Ante el pedido de legitimación institucional, Jesús desplaza la mirada del edificio de piedra hacia el santuario de su cuerpo levantado de entre los muertos.\n\n#### **2\\. Devocional**\n\nNos resulta cómodo confundir la proximidad a lo sagrado con la estabilidad de nuestras rutinas. Cuando algo funciona, tiene prestigio y parece responder a una necesidad práctica, dejamos de preguntar si el centro sigue siendo Dios o si ya nos acomodamos a administrar el decorado. En Jerusalén, la Pascua estaba llena de movimiento y de justificaciones atendibles, pero el gesto de Jesús interrumpe exactamente esa zona gris donde lo legítimo se vuelve intocable.\n\nLa incomodidad del pasaje no está en imaginar un estallido teatral, sino en aceptar que el amor de Dios por su casa no se conforma con una fachada prolija. Jesús no entra al atrio para negociar cuotas ni para defender un sistema que le resulte rentable; entra con un celo que lo compromete hasta el fondo, anticipando que la verdadera purificación no ocurrirá por decretos sino por su propia entrega. Cuando el Evangelio nos coloca frente a esa escena, la pregunta deja de ser quién tenía razón en el patio y pasa a ser si estamos dispuestos a que su presencia desordene lo que habíamos dado por seguro.\n\n#### **3\\. Preguntas de confrontación**\n\n- ¿En qué áreas de mi vida espiritual o comunitaria confundí el mantenimiento de una rutina con una relación viva con Dios?\n- ¿Qué «comodidades justificables» —prestigio, control, costumbre o conveniencia— me cuesta someter al señorío de Jesús?\n- Cuando recibo una corrección que toca mi reputación o mis planes, ¿busco una «señal» o credencial externa para descalificarla, o reviso si hay verdad en el fondo?\n- ¿Cómo se refleja en mi obediencia cotidiana la certeza de que el encuentro con Dios ya no depende de un lugar físico sino de Cristo resucitado?\n\n#### **4\\. Aplicación**\n\n- **Revisá el motivo detrás del hábito:** Identificá una práctica religiosa, laboral o familiar que hoy hacés por inercia y volvé a anclarla en el honor a Dios y en el servicio real al prójimo.\n- **Separá celo de soberbia:** Si te indigna una incoherencia ajena, examiná si tu reacción busca restauración y fidelidad o solo superioridad moral.\n- **Sostené la mirada en la cruz y la resurrección:** Frente a las crisis institucionales o personales, no pongas tu esperanza en estructuras intactas sino en la obra consumada de Jesús.\n\n#### **5\\. Desafío**\n\nDurante esta semana, elegí un espacio concreto de tu agenda o de tu vida de fe que se haya vuelto automático y hacé un ajuste deliberado —renunciar a un gasto superfluo, corregir un tono defensivo o dedicar un tiempo real de oración sin prisa— como señal de que el centro de tu culto sigue siendo Cristo.\n",
+      "sha256": "ae645792c811b531941c3273e6178257c48387f485fa7a812125081afa228358",
+      "origen": {
+        "documento": "https://docs.google.com/document/d/185XWmUaCI67BBAQbm-XdMjD8Y_oDfdO4u5eYnq_xBKM",
+        "revision": "AIABs58wrwnIFOac-AaELn-msG4cVMMGhQ3F0VlssQ-4D7VTl5Smk1Fs5fY63SKdcfPwj7tUvPMCIqC0UcDM6g",
+        "titulo": "04_ensenanza_purificacion_templo_juan_2_13_22"
+      }
+    }
+  ],
+  "imagenes": [],
+  "rve": []
+}
