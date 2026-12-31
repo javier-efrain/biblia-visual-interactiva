@@ -1,0 +1,47 @@
+{
+  "id": "purificacion-del-templo",
+  "files": [
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-01.webp",
+      "original": "rve-01.webp",
+      "bytes": 726750,
+      "sha256": "79bf65d26fa4de258895f163196911cc5cbbb5538b5c114204597f6c7f039c9a"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-02.webp",
+      "original": "rve-02.webp",
+      "bytes": 745312,
+      "sha256": "33c1a9f3d7f031ad64479c333422a48b781f5bbeea3a48b89f658c193581d433"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-03.webp",
+      "original": "rve-03.webp",
+      "bytes": 760532,
+      "sha256": "821552690420f08a7f7f905323f753e9b77dfa1fa524e03bf998104dd9ffc31a"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-04.webp",
+      "original": "rve-04.webp",
+      "bytes": 540516,
+      "sha256": "3aebe221f00c3606b4c6cdfb3c2e2ac122f0c1ce5481261008471d574c24099b"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-05.webp",
+      "original": "rve-05.webp",
+      "bytes": 600724,
+      "sha256": "0a962c0216edb872f178e66981795bd529874b6e088e2babaaae91c4d326cbcb"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/rve-06.webp",
+      "original": "rve-06.webp",
+      "bytes": 752360,
+      "sha256": "dfb50eac1b96c556e368c321b485acf3965bb580a9bb2389751c7234df865113"
+    },
+    {
+      "path": "docs/pruebas-transferencia/cargador/purificacion-del-templo/banner.webp",
+      "original": "banner.webp",
+      "bytes": 580322,
+      "sha256": "d6c068f18fdeaa390d3edf7627080332866e44c8d54cabd7c3ebad8b5bbb7457"
+    }
+  ]
+}
