@@ -7,5 +7,19 @@
       "title": "Contexto",
       "type": "contexto"
     }
+  ],
+  "central": [
+    {
+      "id": "fe-senales-discernimiento-jesus-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "fe-senales-discernimiento-jesus-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
   ]
 }
