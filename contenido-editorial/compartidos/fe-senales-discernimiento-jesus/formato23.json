@@ -10,6 +10,22 @@
       "tablas": "tabla",
       "estado": "aprobado",
       "sha256": "557e9806305df77815038f73fac253e204410027b84499f42322ebd662c469ae"
+    },
+    {
+      "id": "fe-senales-discernimiento-jesus-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "d0183f532076a969394c891f5ca46f73303e55781f3d763418878da4a0e057cb"
+    },
+    {
+      "id": "fe-senales-discernimiento-jesus-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9641d21b1e9d39fb3194e4165bc57220b14ea008366435be2ebc179325181416"
     }
   ]
 }
