@@ -29,6 +29,66 @@
       "id": "sermon-monte-apertura-exegesis",
       "title": "Exégesis",
       "type": "exegesis"
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-01",
+      "title": "Dos escenarios, una enseñanza",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-01.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-01.webp",
+        "alt": "Dos escenarios, una enseñanza. Comparación del Sermón del Monte y del Llano, sus escenarios, enfoques y el paralelo contextual de Marcos.",
+        "description": "Comparación del Sermón del Monte y del Llano, sus escenarios, enfoques y el paralelo contextual de Marcos.",
+        "reference": "Mateo 5–7 · Lucas 6:17–49 · Marcos 3:7–19"
+      }
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-02",
+      "title": "El monte como anfiteatro natural",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-02.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-02.webp",
+        "alt": "El monte como anfiteatro natural. Reconstrucción orientativa de la zona tradicional, la posición hipotética de Jesús, el relieve y la posible acústica natural. No identifica un emplazamiento comprobado.",
+        "description": "Reconstrucción orientativa de la zona tradicional, la posición hipotética de Jesús, el relieve y la posible acústica natural. No identifica un emplazamiento comprobado.",
+        "reference": "Mateo 5:1–2 · 7:28–29"
+      }
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-03",
+      "title": "Las multitudes que acudían a Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-03.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-03.webp",
+        "alt": "Las multitudes que acudían a Jesús. Mapa de las procedencias y las distancias orientativas, con el esfuerzo humano de viajar a Galilea.",
+        "description": "Mapa de las procedencias y las distancias orientativas, con el esfuerzo humano de viajar a Galilea.",
+        "reference": "Mateo 4:23–25 · Marcos 3:7–8 · Lucas 6:17–19"
+      }
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-04",
+      "title": "La arquitectura del sermón",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-04.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-04.webp",
+        "alt": "La arquitectura del sermón. Guía de lectura comparativa de ambos discursos y de sus enseñanzas en paralelo.",
+        "description": "Guía de lectura comparativa de ambos discursos y de sus enseñanzas en paralelo.",
+        "reference": "Mateo 5–7 · Lucas 6:17–49"
+      }
+    },
+    {
+      "id": "sermon-monte-introduccion-demo-rve-05",
+      "title": "El mundo que escuchaba a Jesús",
+      "type": "rve",
+      "image": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-05.webp",
+      "visual": {
+        "src": "/biblia-visual-interactiva/images/estudios/sermon-del-monte/rve-05.webp",
+        "alt": "El mundo que escuchaba a Jesús. Contexto político, económico, religioso y social del siglo I y su relación con las enseñanzas.",
+        "description": "Contexto político, económico, religioso y social del siglo I y su relación con las enseñanzas.",
+        "reference": "Mateo 5–7 · Lucas 6:17–49"
+      }
     }
   ],
   "ensenanza": [
@@ -37,5 +97,7 @@
       "title": "Enseñanza",
       "type": "ensenanza"
     }
-  ]
+  ],
+  "bannerImage": "images/estudios/sermon-del-monte/banner-apertura.webp",
+  "bannerConTitulo": true
 }

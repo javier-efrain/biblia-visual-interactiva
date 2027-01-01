@@ -67,12 +67,16 @@ describe('Bloques editoriales introductorios', () => {
     expect(() => crearRegistroIntroducciones([crear(), crear()], librosCanonicos)).toThrow('Introducción duplicada');
     expect(() => crearRegistroIntroducciones([crear('x', { central: [{ id: 'x-rve', type: 'rve', title: 'Pendiente' }] })], librosCanonicos)).toThrow('RVE introductorio sin imagen');
   });
-  it('descubre automáticamente el piloto y comparte recursos; no lo presenta como aprobado', () => {
+  it('descubre una sola introducción aprobada y comparte sus textos y visuales entre ambos evangelios', () => {
     const mateo = obtenerIntroduccionesAntesDe('MAT', 5, 1, true, 'Estudio');
     const lucas = obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Estudio');
     expect(mateo).toHaveLength(1);
     expect(lucas[0]).toBe(mateo[0]);
-    expect(mateo[0].estado).toBe('demostracion');
+    expect(mateo[0].id).toBe('sermon-monte-apertura');
+    expect(mateo[0].estado).toBe('aprobado');
+    expect(mateo[0].contexto?.map(t => t.id)).toEqual(['sermon-monte-apertura-contexto']);
+    expect(mateo[0].central?.[0].id).toBe('sermon-monte-apertura-exegesis');
+    expect(mateo[0].ensenanza?.map(t => t.id)).toEqual(['sermon-monte-apertura-ensenanza']);
     expect(mateo[0].central?.map(t => t.type)).toEqual(['exegesis', 'rve', 'rve', 'rve', 'rve', 'rve']);
     const rves = mateo[0].central?.filter(t => t.type === 'rve') ?? [];
     expect(rves.map(t => t.id)).toEqual(Array.from({ length: 5 }, (_, i) => 'sermon-monte-introduccion-demo-rve-0' + (i + 1)));
@@ -82,10 +86,12 @@ describe('Bloques editoriales introductorios', () => {
       expect(tarjeta.visual?.reference).toBeTruthy();
     }
     expect(mateo[0].bannerImage).toContain('banner-apertura.webp');
-    expect(lucas.map(b => b.id)).toEqual(['sermon-monte-introduccion-demo', 'sermon-monte-bienaventuranzas-demo']);
-    expect(obtenerIntroduccionesAntesDe('MAT', 5, 1, false, 'Estudio')).toEqual([]);
+    expect(mateo[0].bannerConTitulo).toBe(true);
+    expect(lucas.map(b => b.id)).toEqual(['sermon-monte-apertura', 'sermon-monte-bienaventuranzas-demo']);
+    expect(obtenerIntroduccionesAntesDe('MAT', 5, 1, false, 'Estudio')).toEqual([mateo[0]]);
+    expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, false, 'Estudio')).toEqual([mateo[0]]);
     expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Lectura')).toEqual([]);
-    expect(obtenerIntroduccionesAntesDe('LUK', 6, 20, true, 'Devocional')[0].devocional?.[0].type).toBe('devocional');
+    expect(obtenerIntroduccionesAntesDe('MAT', 5, 1, true, 'Devocional')).toEqual([]);
   });
   it('admite anclas de cierre después del versículo real, incluso al final del capítulo', () => {
     const cierre = crear('cierre', { contexto: [], soloBanner: true,
