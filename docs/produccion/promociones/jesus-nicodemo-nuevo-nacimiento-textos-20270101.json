@@ -1,0 +1,11 @@
+{
+  "id": "jesus-nicodemo-nuevo-nacimiento",
+  "solicitud": "jesus-nicodemo-nuevo-nacimiento-textos-20270101",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 53151669060,
+  "artefacto": {
+    "id": 18406054668,
+    "digest": "sha256:a344d41b37fa22db73d50311ec89de687838ae1adc932bc610f9565c9fdda1fd"
+  }
+}
