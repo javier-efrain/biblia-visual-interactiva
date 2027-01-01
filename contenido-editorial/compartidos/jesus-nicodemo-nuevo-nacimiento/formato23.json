@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "7d9e7508bdabe593912832ca484cb50921d8df92fa1b97df4861b380d41edba8"
+    },
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "e0f866fa4af1cfc0cff54e09eb98c65d557c4229a49bc9cc2997e777f977045d"
+    },
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "8727aa5af0fb8d3f2052f4fcbb6cec8a3154701b97328a80d1d8567fcbe531b9"
+    }
+  ]
+}

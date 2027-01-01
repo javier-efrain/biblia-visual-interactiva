@@ -1,0 +1,25 @@
+{
+  "id": "jesus-nicodemo-nuevo-nacimiento",
+  "title": "Jesús y Nicodemo: el nuevo nacimiento",
+  "contexto": [
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "jesus-nicodemo-nuevo-nacimiento-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
