@@ -38,31 +38,41 @@
       "id": "mrk-1-5",
       "startVerse": 16,
       "endVerse": 20,
-      "title": "Jesús llama a los primeros discípulos"
+      "title": "Jesús llama a los primeros discípulos",
+      "estudioId": "llamado-primeros-pescadores",
+      "afterVerse": 18
     },
     {
       "id": "mrk-1-6",
       "startVerse": 21,
       "endVerse": 28,
-      "title": "Jesús enseña con autoridad"
+      "title": "Jesús enseña con autoridad",
+      "estudioId": "sinagoga-capernaum",
+      "afterVerse": 24
     },
     {
       "id": "mrk-1-7",
       "startVerse": 29,
       "endVerse": 34,
-      "title": "Jesús sana a muchos enfermos"
+      "title": "Jesús sana a muchos enfermos",
+      "estudioId": "sanidades-casa-pedro",
+      "afterVerse": 31
     },
     {
       "id": "mrk-1-8",
       "startVerse": 35,
       "endVerse": 39,
-      "title": "Jesús ora y predica en Galilea"
+      "title": "Jesús ora y predica en Galilea",
+      "estudioId": "oracion-gira-galilea",
+      "afterVerse": 37
     },
     {
       "id": "mrk-1-9",
       "startVerse": 40,
       "endVerse": 45,
-      "title": "Jesús limpia a un leproso"
+      "title": "Jesús limpia a un leproso",
+      "estudioId": "sanidad-leproso-galilea",
+      "afterVerse": 42
     }
   ]
 }

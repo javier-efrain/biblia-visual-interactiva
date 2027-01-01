@@ -1,0 +1,265 @@
+{
+  "fecha": "2027-01-01",
+  "destino": "develop",
+  "modo": "lote textual selectivo (5 estudios)",
+  "estudios": [
+    {
+      "id": "llamado-primeros-pescadores",
+      "pasajes": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "startVerse": 18,
+          "endVerse": 22
+        },
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 16,
+          "endVerse": 20
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "startVerse": 1,
+          "endVerse": 11
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1mnc5DWzGaoWsFeXVUlBxFBOoro9Ev2cWEkrhPcsk96o",
+            "revision": "AIABs5-CM0p4cUBfPu_EhCwc0bt0mxEtsNfBNxtpDVUkN8Eoe5uDJUa2OtRV2XOJ_W_kFkk1ky2JA2YH0kIEmQ",
+            "titulo": "contexto"
+          },
+          "sha256": "e9cb3f44430213b48e077bbc21a7daf8c1a7f9a6f901a449bd9b367f4954f94d"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1ehasov3DX6uaYpbR-oeR_1V-YMwFw_waLVGr_2kWQ38",
+            "revision": "AIABs5-iip2M3DnaUYVTYfQMk5LhFKluDbLxztvjlhYsgSCkfRG3V8WtNcN29CnYuqpOTDWykaze9BXTEa_rQw",
+            "titulo": "exégesis "
+          },
+          "sha256": "1d643d465f5f46c806160d201e7a452b9bef381a4436eaae0900b7e1a123881b"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1YI-tdxQIL5_tY_PiL20cC9bgAKCRGBxAF5Oa1Saz2l8",
+            "revision": "AIABs5_hgGcOEm1SlZY6XwqBTMn40mt8BCClpl8Azdxh-iaNNjS86Byeppe26BvFjMmt6_KvWvB0_mQjsqhXUg",
+            "titulo": "Enseñanza "
+          },
+          "sha256": "6986d42978bd9f67d85ac10834bfa9d952bb5d012b9821b946dc6fce35271d90"
+        }
+      ]
+    },
+    {
+      "id": "sinagoga-capernaum",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 21,
+          "endVerse": 28
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "startVerse": 31,
+          "endVerse": 37
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1XGnzYml4Mc1R_bPdhA_FFXwYytIn4k8Dn4DlVOWJSjw",
+            "revision": "AIABs5_-bxo-X6vFJ7fzx8wL1l5A9QgTRaHT7pYakJrNAAj8ReOhdytmtixNdS5qvVPPOyG83hX4DEyTEIAa3w",
+            "titulo": "02_contexto_ensenanza_sinagoga_capernaum_mc_1_21_28"
+          },
+          "sha256": "76e3d658f5ee7de47bdc97566753b9d3cd6f0a62a152170a9a95c268fa9be9df"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/19WeMJx9S92PFsTzobCYTj6PBjZkg3Hw-eq7_lvfdepg",
+            "revision": "AIABs5-Ut9I6vZyBkPSJpH6p49lu6am__bY5kpEkipZk2BGRLeDzv0qU0f6ImKuC5X6EbQ7T2px7IB3DTIwpEw",
+            "titulo": "exégesis "
+          },
+          "sha256": "cb28dda1e5d4e76f514a77b8031109484b377d76b709f90ef72d63b9d1c435bf"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1zwEwEJmuiIxGrMavZsaNVLDAxIstVnvYZvCqZKLRiOU",
+            "revision": "AIABs58RI5NKEMmUxHTI2fgr7Zulj1ysJwNJg8sJbE-gAGpEAbCEA28gsCq9PHDhdlV6qN3mAvq4oso9SB5t9Q",
+            "titulo": "Enseñanza "
+          },
+          "sha256": "426be152759d7cefb47afe7f9c7d12d7e31bbe4b9bbecc4c6a4966ee9995aa7f"
+        }
+      ]
+    },
+    {
+      "id": "sanidades-casa-pedro",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 29,
+          "endVerse": 34
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "startVerse": 14,
+          "endVerse": 17
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "startVerse": 38,
+          "endVerse": 41
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1hcsurYq3m4tRa3XQWeC0yEUiz194aWAIitwyFNo29SQ",
+            "revision": "AIABs59OGzx1ASzopEinng7fxi6pJer6n5gY4HMURaPjEcjGWA9Nvr6wmdNOXerLIL5TGiQu1K1TUEuDhiMPkQ",
+            "titulo": "contéxto "
+          },
+          "sha256": "9315032f90536e0aea17a142d4406dc60e00c22801fa13c4889beb7474ad30a6"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1eouooWCJj7Ut9xoJuPc1vE29vOnOgwu55LpuoyEBsd8",
+            "revision": "AIABs58EESMaarFsGwCBLH5K14rjQGaTQAR_EXZtDLdXkHk8j0iaDY77Cn8Zk55KLMXclW1ez-Tln-FQZ18Gmg",
+            "titulo": "exégesis "
+          },
+          "sha256": "afb1cb9e46d05b6c2c89db6a1692d00793e09768abac4159e4225111971c15ac"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1W01Os3gv0HUHF3atGZ-zM4OHHxuOypaJ0rOrer-9Q3Y",
+            "revision": "AIABs58E2E76weN19j2niOPz1caFPJwc2xd-k32oehrzjoCeRc8EPrjBETPrLqCxJATQHfuN22K_dVdgmw5Vow",
+            "titulo": "Enseñanza "
+          },
+          "sha256": "487d29735e1f246085c32d5bd7cff22aab025629c444c33a97ef06125718d867"
+        }
+      ]
+    },
+    {
+      "id": "oracion-gira-galilea",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 35,
+          "endVerse": 39
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "startVerse": 42,
+          "endVerse": 44
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "startVerse": 23,
+          "endVerse": 25
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1ShfeILh_O150Nhz-ysOOExUfr3O-J_XyTzuiu6BccJs",
+            "revision": "AIABs5-rxw8_RzPzkbshDW25UnTMWfTCqzAbH6xsMQYAj1CM7jf87pmDkYeFWwjyxkD08mUtikje31AhozuqtA",
+            "titulo": "02_contexto_oracion_matutina_gira_galilea_mc_1_35_39.md"
+          },
+          "sha256": "44e5f3498f6d08193b5dc39d056b5dd982fa6c6f43e1975e1f6cfb3ffb207019"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1TexVKcWadnIqCJzY0cFTNnBdcF6zs5TWnqu3yCN-sG0",
+            "revision": "AIABs5_gou1G4YGAt_OdfeVoeb3kfZ6wcsi1GNYmd2fi8oi6Rd4wmV2KGj1EzOJNulc4h9igVZniQ7v5rwEZdQ",
+            "titulo": "03_exegesis_oracion_matutina_gira_galilea_mc_1_35_39.md"
+          },
+          "sha256": "2284309eda64b498b940827a866f01fc3645f0279ab769d2a3b6638ac1e7764c"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1rBIsrJYKPyKgG0nmA_cc6glXRWVz0-i-IKD7qqaFnrM",
+            "revision": "AIABs58C6GkphKrJ9PI_6w8FdGCvGZVYZxrGoZm6-A4-7I7lZRJGE7-N6-17TOcL2EL5wLPZtJ_5VIJevebEXg",
+            "titulo": "04_ensenanza_oracion_matutina_gira_galilea_mc_1_35_39_v1.2.md"
+          },
+          "sha256": "a4875068d5587a5f95ceb790df346e1a256aa61d1a92fa59664880a8f9105675"
+        }
+      ]
+    },
+    {
+      "id": "sanidad-leproso-galilea",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 40,
+          "endVerse": 45
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "startVerse": 1,
+          "endVerse": 4
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "startVerse": 12,
+          "endVerse": 16
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1_bpS_N996i7wNnD-Ia-auGdkwMJngaZOIUOnxCtAt_M",
+            "revision": "AIABs59bJZlVjh-KkhB10E2HtZWsAHJJm0TkrjW1uTT9Jb9uSdmGSpKRr0tuvqRkSZmvc1vJAohmftpoLV7aRA",
+            "titulo": "02_contexto_sanidad_hombre_lepra_galilea_mc_1_40_45.md"
+          },
+          "sha256": "1b231f0ccca739cf69e53dd1035f4844217eb9435b5a19d977fe0e11420afa4b"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1mcoTaXTqLlmLo2rqQ1gJ87yeZ1DgqyxtsXmsJ4Qq6OI",
+            "revision": "AIABs5_JtR2gMj0v8em-Vl2PfP-N-qZz9CN96K4UxpmngdnfRrQrR27GojPD--FOjCP--IEl4ee12jARJS13CA",
+            "titulo": "03_exegesis_sanidad_hombre_lepra_galilea_mc_1_40_45.md"
+          },
+          "sha256": "ad22be9d4e2e01faf0e4756924bc1a1149a6d5e101119016a4e570270eb8104a"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1lHUt16dMcmL6k0EEoCpUZGTcPhENwMXwgFKcapaBtjw",
+            "revision": "AIABs5-rfgbq5MTVoENJaTG2vM1OrMoIQtSVGMKs2-PfhKviUWy0lkA9_HS9gk3ZvcQh_7HMqx-ty5YBIPkzNQ",
+            "titulo": "04_ensenanza_sanidad_hombre_lepra_galilea_mc_1_40_45_v1.2.md"
+          },
+          "sha256": "b71772cedc72e03190b47fc5b519fbcc04ab4b48c150630d4fcf4b3bb61c65a3"
+        }
+      ]
+    }
+  ],
+  "incidencias": [
+    "Marcos 1 ya contenía cinco divisiones exactas sin estudioId: se vinculan manteniendo ID, rango y título. No se alteran recursos históricos ni visuales.",
+    "Los cinco paquetes contienen los tres roles distintos. No se integra investigación."
+  ]
+}

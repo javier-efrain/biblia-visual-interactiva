@@ -1,0 +1,22 @@
+{
+  "book": "LUK",
+  "chapter": 5,
+  "sections": [
+    {
+      "id": "luk-5-llamado-primeros-pescadores-1",
+      "startVerse": 1,
+      "endVerse": 11,
+      "title": "Llamado de los cuatro primeros pescadores y pesca milagrosa",
+      "estudioId": "llamado-primeros-pescadores",
+      "afterVerse": 6
+    },
+    {
+      "id": "luk-5-sanidad-leproso-galilea-12",
+      "startVerse": 12,
+      "endVerse": 16,
+      "title": "Sanidad de un hombre con lepra en Galilea",
+      "estudioId": "sanidad-leproso-galilea",
+      "afterVerse": 14
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sanidades-casa-pedro",
+  "title": "Sanidad de la suegra de Pedro y sanidades al atardecer",
+  "contexto": [
+    {
+      "id": "sanidades-casa-pedro-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sanidades-casa-pedro-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "sanidades-casa-pedro-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

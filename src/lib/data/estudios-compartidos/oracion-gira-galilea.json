@@ -1,0 +1,25 @@
+{
+  "id": "oracion-gira-galilea",
+  "title": "Oración matutina y primera gira por las sinagogas de Galilea",
+  "contexto": [
+    {
+      "id": "oracion-gira-galilea-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "oracion-gira-galilea-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "oracion-gira-galilea-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

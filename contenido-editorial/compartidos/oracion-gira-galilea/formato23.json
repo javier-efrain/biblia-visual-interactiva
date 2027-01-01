@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "oracion-gira-galilea-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "44e5f3498f6d08193b5dc39d056b5dd982fa6c6f43e1975e1f6cfb3ffb207019"
+    },
+    {
+      "id": "oracion-gira-galilea-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "2284309eda64b498b940827a866f01fc3645f0279ab769d2a3b6638ac1e7764c"
+    },
+    {
+      "id": "oracion-gira-galilea-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "a4875068d5587a5f95ceb790df346e1a256aa61d1a92fa59664880a8f9105675"
+    }
+  ]
+}

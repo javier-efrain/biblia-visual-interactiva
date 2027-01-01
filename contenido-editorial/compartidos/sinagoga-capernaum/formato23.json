@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "sinagoga-capernaum-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "76e3d658f5ee7de47bdc97566753b9d3cd6f0a62a152170a9a95c268fa9be9df"
+    },
+    {
+      "id": "sinagoga-capernaum-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "cb28dda1e5d4e76f514a77b8031109484b377d76b709f90ef72d63b9d1c435bf"
+    },
+    {
+      "id": "sinagoga-capernaum-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "426be152759d7cefb47afe7f9c7d12d7e31bbe4b9bbecc4c6a4966ee9995aa7f"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "sanidades-casa-pedro-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "9315032f90536e0aea17a142d4406dc60e00c22801fa13c4889beb7474ad30a6"
+    },
+    {
+      "id": "sanidades-casa-pedro-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "afb1cb9e46d05b6c2c89db6a1692d00793e09768abac4159e4225111971c15ac"
+    },
+    {
+      "id": "sanidades-casa-pedro-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "487d29735e1f246085c32d5bd7cff22aab025629c444c33a97ef06125718d867"
+    }
+  ]
+}

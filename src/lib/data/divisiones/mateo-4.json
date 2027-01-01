@@ -17,6 +17,22 @@
       "title": "El comienzo de la predicación de Jesús",
       "estudioId": "comienzo-predicacion-jesus",
       "afterVerse": 12
+    },
+    {
+      "id": "mat-4-llamado-primeros-pescadores-18",
+      "startVerse": 18,
+      "endVerse": 22,
+      "title": "Llamado de los cuatro primeros pescadores y pesca milagrosa",
+      "estudioId": "llamado-primeros-pescadores",
+      "afterVerse": 20
+    },
+    {
+      "id": "mat-4-oracion-gira-galilea-23",
+      "startVerse": 23,
+      "endVerse": 25,
+      "title": "Oración matutina y primera gira por las sinagogas de Galilea",
+      "estudioId": "oracion-gira-galilea",
+      "afterVerse": 24
     }
   ]
 }

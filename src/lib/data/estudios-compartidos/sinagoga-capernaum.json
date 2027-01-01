@@ -1,0 +1,25 @@
+{
+  "id": "sinagoga-capernaum",
+  "title": "Enseñanza en la sinagoga de Capernaúm y hombre con espíritu inmundo",
+  "contexto": [
+    {
+      "id": "sinagoga-capernaum-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sinagoga-capernaum-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "sinagoga-capernaum-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

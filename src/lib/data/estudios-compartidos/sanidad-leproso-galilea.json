@@ -1,0 +1,25 @@
+{
+  "id": "sanidad-leproso-galilea",
+  "title": "Sanidad de un hombre con lepra en Galilea",
+  "contexto": [
+    {
+      "id": "sanidad-leproso-galilea-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sanidad-leproso-galilea-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "sanidad-leproso-galilea-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

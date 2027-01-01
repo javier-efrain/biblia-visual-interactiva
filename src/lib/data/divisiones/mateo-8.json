@@ -3,6 +3,22 @@
   "chapter": 8,
   "sections": [
     {
+      "id": "mat-8-sanidad-leproso-galilea-1",
+      "startVerse": 1,
+      "endVerse": 4,
+      "title": "Sanidad de un hombre con lepra en Galilea",
+      "estudioId": "sanidad-leproso-galilea",
+      "afterVerse": 2
+    },
+    {
+      "id": "mat-8-sanidades-casa-pedro-14",
+      "startVerse": 14,
+      "endVerse": 17,
+      "title": "Sanidad de la suegra de Pedro y sanidades al atardecer",
+      "estudioId": "sanidades-casa-pedro",
+      "afterVerse": 15
+    },
+    {
       "id": "mat-8-tempestad",
       "startVerse": 23,
       "endVerse": 27,

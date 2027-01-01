@@ -17,6 +17,30 @@
       "title": "Jesús regresa a Galilea",
       "estudioId": "comienzo-predicacion-jesus",
       "afterVerse": 14
+    },
+    {
+      "id": "luk-4-sinagoga-capernaum-31",
+      "startVerse": 31,
+      "endVerse": 37,
+      "title": "Enseñanza en la sinagoga de Capernaúm y hombre con espíritu inmundo",
+      "estudioId": "sinagoga-capernaum",
+      "afterVerse": 34
+    },
+    {
+      "id": "luk-4-sanidades-casa-pedro-38",
+      "startVerse": 38,
+      "endVerse": 41,
+      "title": "Sanidad de la suegra de Pedro y sanidades al atardecer",
+      "estudioId": "sanidades-casa-pedro",
+      "afterVerse": 39
+    },
+    {
+      "id": "luk-4-oracion-gira-galilea-42",
+      "startVerse": 42,
+      "endVerse": 44,
+      "title": "Oración matutina y primera gira por las sinagogas de Galilea",
+      "estudioId": "oracion-gira-galilea",
+      "afterVerse": 43
     }
   ]
 }

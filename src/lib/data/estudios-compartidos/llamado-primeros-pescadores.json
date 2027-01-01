@@ -1,0 +1,25 @@
+{
+  "id": "llamado-primeros-pescadores",
+  "title": "Llamado de los cuatro primeros pescadores y pesca milagrosa",
+  "contexto": [
+    {
+      "id": "llamado-primeros-pescadores-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "llamado-primeros-pescadores-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "llamado-primeros-pescadores-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}
