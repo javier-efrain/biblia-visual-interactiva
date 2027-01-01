@@ -1,0 +1,22 @@
+{
+  "book": "LUK",
+  "chapter": 6,
+  "sections": [
+    {
+      "id": "luk-6-controversias-dia-reposo-1",
+      "startVerse": 1,
+      "endVerse": 11,
+      "title": "Controversias en día de reposo: sembrados y mano seca",
+      "estudioId": "controversias-dia-reposo",
+      "afterVerse": 6
+    },
+    {
+      "id": "luk-6-retirada-mar-multitudes-siervo-17",
+      "startVerse": 17,
+      "endVerse": 19,
+      "title": "Retirada junto al mar, multitudes y cumplimiento del Siervo",
+      "estudioId": "retirada-mar-multitudes-siervo",
+      "afterVerse": 18
+    }
+  ]
+}

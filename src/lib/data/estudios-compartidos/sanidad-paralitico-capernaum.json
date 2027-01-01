@@ -1,0 +1,25 @@
+{
+  "id": "sanidad-paralitico-capernaum",
+  "title": "Sanidad y perdón de pecados al paralítico de Capernaúm",
+  "contexto": [
+    {
+      "id": "sanidad-paralitico-capernaum-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sanidad-paralitico-capernaum-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "sanidad-paralitico-capernaum-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

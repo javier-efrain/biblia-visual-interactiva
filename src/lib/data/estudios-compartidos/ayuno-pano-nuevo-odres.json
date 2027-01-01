@@ -1,0 +1,25 @@
+{
+  "id": "ayuno-pano-nuevo-odres",
+  "title": "Pregunta sobre el ayuno, paño nuevo y odres nuevos",
+  "contexto": [
+    {
+      "id": "ayuno-pano-nuevo-odres-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "ayuno-pano-nuevo-odres-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "ayuno-pano-nuevo-odres-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

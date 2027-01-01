@@ -1,0 +1,25 @@
+{
+  "id": "llamado-levi-banquete",
+  "title": "Llamado de Leví y banquete en su casa",
+  "contexto": [
+    {
+      "id": "llamado-levi-banquete-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "llamado-levi-banquete-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "llamado-levi-banquete-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "fecha": "2027-01-01",
+  "destino": "develop",
+  "modo": "lote textual selectivo (5 estudios)",
+  "estudios": [
+    {
+      "id": "sanidad-paralitico-capernaum",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "startVerse": 1,
+          "endVerse": 12
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "startVerse": 1,
+          "endVerse": 8
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "startVerse": 17,
+          "endVerse": 26
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/18Xpg2FooNAkfOd1yISSpG2tmjDv_qzVXGw6e-UmXyvE",
+            "revision": "AIABs58scCK_zopiMRqTdHPni_WvRrmkbEpMcYlhoSfTGIEN_2GM7StUZlckcm6v93EwiXsC71Dtwc02DwV0nw",
+            "titulo": "02_contexto_sanidad_paralitico_capernaum_mc_2_1_12.md"
+          },
+          "sha256": "981cfbec1af284a906c6770f865e08e86c309dd643cb801e772f7f2ae86080d4"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1YUkOrJtLaeWMRYyTuOaIxjt6CklUPItJT_pICBM1dVo",
+            "revision": "AIABs58X1cIsdcmpANqUkqX6cIn4ZtUe9LrrtzfAwPeG9x2bqm0eA6ZxzIzxxa4p3aSuQ_sFHua6OCp9AOsgaA",
+            "titulo": "03_exegesis_sanidad_paralitico_capernaum_mc_2_1_12.md"
+          },
+          "sha256": "497fc41ed299f02eaeef65cf9c4ca224d505dcc71c1611ec58ec6fe776184973"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/13ZfW-KOGazN5gh2yd6p8mQQxSZZt25ExSe9kDaRXWt0",
+            "revision": "AIABs58nuMnugrnLIis_3n86aoJT92QKh711W2t45A_0ka7zhFCNQuyKNp4B3PxLLw1h5N9YcqiV6uWEIIM0-Q",
+            "titulo": "04_ensenanza_sanidad_paralitico_capernaum_mc_2_1_12_v1.2.md"
+          },
+          "sha256": "8fcb03ad6093082f89d8cd3cc697e464d87be37a552bca9cefb070a884e0339a"
+        }
+      ]
+    },
+    {
+      "id": "llamado-levi-banquete",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "startVerse": 13,
+          "endVerse": 17
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "startVerse": 9,
+          "endVerse": 13
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "startVerse": 27,
+          "endVerse": 32
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1Bw3DxcPujVkQIvETR2DqmkrWxvCGFCIbjnyRlRmBArU",
+            "revision": "AIABs5_BsxytzUwtJJjAQFqMQ8SJW3XhTxDzJ6VQ86IvQZ3RsHVo_rONdnyHwkBHCUOuH2AlcHyre79ehefMXA",
+            "titulo": "02_contexto_llamado_levi_banquete_mc_2_13_17.md"
+          },
+          "sha256": "6e4aec8eae86fd38a1795361195624382bc6db3ce2c8d67cfac4e8e65ab7b354"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1C5phqmZcfiM9FEwXBadumn5A_gLWQ-4sUHoST8j4UEc",
+            "revision": "AIABs5_Ge59cYIV5e6k0EYSljJKMyFDYgMHLjmZjRNLgxkqChunwxn5R5IxaorzrvgJvPCTk3iTXkQdRBnS_QA",
+            "titulo": "03_exegesis_llamado_levi_banquete_mc_2_13_17.md"
+          },
+          "sha256": "4391b89458b505e7aadfb285679cc6cd95804220fb00c4e026ded9a36f572b03"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1lnuHXoK03nz8p1-wIST27uMXvQtNRsM9lgJ9_rqJ2GE",
+            "revision": "AIABs58MRIy4IUxVIeZC9ZRBvH57cFX4YO4t9teHmgjwiJNVnkok_nejdjKEHMwqPBDu1d6FfhloVCAHa0PboQ",
+            "titulo": "04_ensenanza_llamado_levi_banquete_mc_2_13_17.md"
+          },
+          "sha256": "882cfbcd49b106da6988eacb52e3e46cbdd5e6d9229e03d9ba50dfe9e8b15904"
+        }
+      ]
+    },
+    {
+      "id": "ayuno-pano-nuevo-odres",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "startVerse": 18,
+          "endVerse": 22
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "startVerse": 14,
+          "endVerse": 17
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "startVerse": 33,
+          "endVerse": 39
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/15yhqfiEsyd9i0CJyP-72Fy8IxUv5FUtqfBw-xJt-lvk",
+            "revision": "AIABs5-PIOU83jhg2qiqwvYzmw2rM7Q3w8srxHAnc8AFeA0PfyZJm5WLG-Ky7CGHgaSG6VaWM3ANUDct9omTtQ",
+            "titulo": "02_contexto_ayuno_pano_nuevo_odres_mc_2_18_22.md"
+          },
+          "sha256": "cb458c886b4c83c1b5527afdb9572e04185d68404411a52ff0c106ee781ea297"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1eT62_ji2D0D6iZOjycxiWVwZpzFRiC1SKEAJzQzSDaQ",
+            "revision": "AIABs5-bwUlf_SNcI-IFXFxmAIZgkwXilxs3QFauLKCDT0S92iqLF6x5Y8bY0IzMkTj8eiyw_hM1g4T9uVjJNw",
+            "titulo": "03_exegesis_ayuno_pano_nuevo_odres_mc_2_18_22.md"
+          },
+          "sha256": "afd3b15ce876d3107b44bb04a06ee62d9d898969a95c1b19bc4a488921139f5d"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1F8T7ALIOIbE5wlzo5-mBf5Cqw08qy4vUjxkD5uPd0bk",
+            "revision": "AIABs59v2oKGA0ipRNUfZkakxcVegEPekVmowCE5lmUhM-Hnvm8QRXGUt5Hv1O7grlzutQutvzLDWBAwnw4x9Q",
+            "titulo": "04_ensenanza_ayuno_pano_nuevo_odres_mc_2_18_22_v1.2.md"
+          },
+          "sha256": "6a21cb8256033f0fb9b84e2cc36d837eafb35a6ebbce6112b44e27e9aceebc66"
+        }
+      ]
+    },
+    {
+      "id": "controversias-dia-reposo",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "startVerse": 23,
+          "endVerse": 28
+        },
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "startVerse": 1,
+          "endVerse": 6
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "startVerse": 1,
+          "endVerse": 14
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "startVerse": 1,
+          "endVerse": 11
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1IAoxmcr956OtJTo3c6yEsYuewkPF54i57tYl8UpllbA",
+            "revision": "AIABs58SG85CLidQAFyHoIf5Gkpe_7mQv6GfyTPjG0ibvH4WfxWI_ujEdGHhXzIoSd8Oga2t-BWSWOytej_idg",
+            "titulo": "02_contexto_controversias_reposo_sembrados_mano_seca_mc_2_23_3_6.md"
+          },
+          "sha256": "6da0dbba0c8d98688e6e7bf0ab90b6c13f19c35212c0fc08cf81a374bda5b7d0"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1Dy_NZdXaxJ2Y04N9dlTKzHUrmGnWc36n7nTgyLWaXH4",
+            "revision": "AIABs5_PWSZ6y1_8PzvenbDS4-BMR6LssIIAgxZ_IFxTbIhqLz8phNtDoiGOiBaQhFGN7LJihPhcFQ8-kNqq6A",
+            "titulo": "03_exegesis_controversias_reposo_sembrados_mano_seca_mc_2_23_3_6.md"
+          },
+          "sha256": "a037a0f4f5bc1e76bc3fed08d853371c0e48f791b485918d7c3dd99674b0b8ba"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1atu4LOgTxDFJ1ouaHWOZJjY8Huk2su113kPA44LZeQI",
+            "revision": "AIABs5-hFmvL426HMPo1cGCsb4ka3IIusBJtNewH0Zq81b7qpPicRzmYgnyVhYm_kKCMXWr7203SArQrRVHqkw",
+            "titulo": "04_ensenanza_controversias_reposo_sembrados_mano_seca_mc_2_23_3_6.md"
+          },
+          "sha256": "4c8964de00f33e29c174383a40dedfac2c755b9f64f613bac9d0aa9a88c7d86b"
+        }
+      ]
+    },
+    {
+      "id": "retirada-mar-multitudes-siervo",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "startVerse": 7,
+          "endVerse": 12
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "startVerse": 15,
+          "endVerse": 21
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "startVerse": 17,
+          "endVerse": 19
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1Jr2ol6kCvp3oOe-I5et0EbUTuem_VWD9FlwMy6r-eVY",
+            "revision": "AIABs5_JvFF8JX3sosFDgC7VXi8OFyNURvFvRn3_Kb7w0k1VhICFjCUFk5gm5FbBroqa4cn2dHANOxnVJ8oJkg",
+            "titulo": "02_contexto_retirada_mar_multitudes_siervo_mt_12_15_21_mc_3_7_12.md"
+          },
+          "sha256": "c5c0cc4b6b88567f90f54c86d0f61da604bd207821598b5e2081df1eff1d6f37"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1wf9MC8ZS1od4TQu_7JTqf5_Eh1aFjqFiWMA1T6lzOfk",
+            "revision": "AIABs58nN6pi-z-o3lSdGDo2WYdJcaB9svYCOCUNHbQXP0ettuePhcYHN94w5oeT2V5vWejPbMduBAGXh2U5cQ",
+            "titulo": "03_exegesis_retirada_mar_multitudes_siervo_mt_12_15_21_mc_3_7_12.md"
+          },
+          "sha256": "83244ad5c351683e70089bb5e26ac19c8e6a3743dfef20d40d1ffc1e1272666e"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1ruq5Fb15eVTqtIV0kabJeVrz7wmvMFuiV352F3leeWM",
+            "revision": "AIABs59lNDf5JRlejmzh54mjDu0WluJyQhtPECst5tsLavtY7s8sH-CrdRouBd0R94nH5f30GQs-PfxO3bOfwQ",
+            "titulo": "04_ensenanza_retirada_mar_multitudes_siervo_mt_12_15_21_mc_3_7_12.md"
+          },
+          "sha256": "caa325d25a492770e8e0e25589516b977d84dd521e0ebe9643668a5b7fdbfa35"
+        }
+      ]
+    }
+  ],
+  "incidencias": [
+    "Marcos 2: cuatro divisiones exactas sin estudioId se vinculan conservando ID, rango y título.",
+    "Los bloques piloto antiguos de Marcos 2 se retiran de la navegación para evitar duplicaciones; quedan preservados íntegramente abajo, con los recursos visuales históricos intactos en el repositorio.",
+    "Se conservan encabezados y listas de Drive, incluyendo encabezados semánticos escritos como texto normal en Leví y ayuno.",
+    "Los cinco paquetes contienen tres roles distintos. No se integra investigación ni visuales."
+  ],
+  "archivosPiloto": {
+    "src/lib/data/recursos/marcos-2.json": "{\n  \"book\": \"MRK\",\n  \"chapter\": 2,\n  \"blocks\": [\n    {\n      \"divisionId\": \"mrk-2-1\",\n      \"afterVerse\": 6,\n      \"contexto\": [\n        {\n          \"id\": \"ctx-paralitico\",\n          \"title\": \"Contexto del relato\",\n          \"type\": \"contexto\",\n          \"paragraphs\": [\n            \"Contenido piloto para probar el visor. Marcos sitúa este episodio en Capernaúm, donde la multitud se reúne para escuchar a Jesús (Marcos 2:1–2).\",\n            \"La llegada del paralítico y de quienes lo llevan prepara el conflicto central del relato: la autoridad de Jesús para perdonar pecados.\"\n          ],\n          \"sections\": [\n            {\n              \"id\": \"cultural\",\n              \"label\": \"Cultural\",\n              \"paragraphs\": [\n                \"En la escena de Marcos 2:1–12, una multitud llena la casa y dificulta el acceso de quienes llevan al paralítico. El relato muestra la importancia de las casas como espacios de reunión y enseñanza.\",\n                \"La apertura realizada en el techo llama la atención sobre la determinación de los acompañantes. La construcción exacta del techo no se describe en detalle; este ejemplo evita presentar como seguro un método arquitectónico específico.\"\n              ]\n            },\n            {\n              \"id\": \"religioso\",\n              \"label\": \"Religioso\",\n              \"paragraphs\": [\n                \"Los escribas se preguntan por qué Jesús declara perdonados los pecados del paralítico (Marcos 2:6–7). Su objeción parte de una convicción religiosa central: el perdón de los pecados corresponde a Dios.\",\n                \"El episodio no se limita a la curación física. Marcos presenta un debate sobre la autoridad de Jesús y sobre el significado de sus palabras.\"\n              ]\n            },\n            {\n              \"id\": \"historico\",\n              \"label\": \"Histórico\",\n              \"paragraphs\": [\n                \"Marcos sitúa el relato en Capernaúm, una localidad de Galilea vinculada con varias escenas del ministerio de Jesús (Marcos 1:21; 2:1).\",\n                \"El texto pertenece al contexto de la Galilea del siglo I, bajo dominio romano. Ese marco histórico ayuda a ubicar el relato, aunque Marcos 2:1–12 no desarrolla directamente la situación política.\"\n              ]\n            },\n            {\n              \"id\": \"teologico\",\n              \"label\": \"Teológico\",\n              \"paragraphs\": [\n                \"El punto decisivo es la afirmación de Jesús: «Tus pecados te son perdonados» (Marcos 2:5). Los escribas consideran que esa declaración invade una prerrogativa divina.\",\n                \"Jesús presenta la sanidad visible como demostración de que el Hijo del Hombre tiene autoridad en la tierra para perdonar pecados (Marcos 2:10–12). La pregunta por su identidad queda en el centro del episodio.\"\n              ]\n            },\n            {\n              \"id\": \"conexiones\",\n              \"label\": \"Conexiones AT/NT\",\n              \"paragraphs\": [\n                \"Antiguo Testamento: Isaías 43:25 presenta a Dios como quien borra las transgresiones; Salmo 103:3 reúne el perdón y la sanidad en una alabanza a Dios. Son conexiones temáticas, no citas explícitas de Marcos.\",\n                \"Nuevo Testamento: Mateo 9:1–8 y Lucas 5:17–26 narran episodios paralelos. Compararlos permite observar cómo cada evangelista presenta el perdón, la curación y la reacción de los presentes.\"\n              ]\n            }\n          ]\n        }\n      ],\n      \"central\": [\n        {\n          \"id\": \"exe-paralitico\",\n          \"title\": \"Exégesis del pasaje\",\n          \"type\": \"exegesis\",\n          \"paragraphs\": [\n            \"Contenido piloto para probar el visor. En Marcos 2:5, Jesús declara perdonados los pecados del paralítico antes de ordenar su sanidad.\",\n            \"La reacción de los escribas (2:6–7) muestra que el centro del debate es la autoridad para perdonar pecados, no solamente el milagro físico.\"\n          ],\n          \"sections\": [\n            {\n              \"id\": \"fe\",\n              \"label\": \"La fe de los amigos\",\n              \"reference\": \"Marcos 2:1–5\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Los acompañantes del paralítico superan el obstáculo de la multitud y lo acercan a Jesús. Marcos destaca que Jesús vio la fe de ellos (2:5).\",\n                \"El texto relaciona la fe con acciones concretas, pero no explica todos los pensamientos o motivaciones de cada acompañante.\"\n              ]\n            },\n            {\n              \"id\": \"perdon\",\n              \"label\": \"El perdón de los pecados\",\n              \"reference\": \"Marcos 2:5\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Antes de sanar al paralítico, Jesús declara perdonados sus pecados. El orden de sus palabras introduce el tema central del conflicto.\",\n                \"El pasaje no afirma que la parálisis sea consecuencia de un pecado específico del hombre.\"\n              ]\n            },\n            {\n              \"id\": \"escribas\",\n              \"label\": \"La reacción de los escribas\",\n              \"reference\": \"Marcos 2:6–7\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Los escribas consideran que la declaración de Jesús constituye una blasfemia porque solo Dios puede perdonar pecados.\",\n                \"Su reacción permite comprender por qué el relato gira en torno a la autoridad de Jesús y no solamente a una curación.\"\n              ]\n            },\n            {\n              \"id\": \"pregunta\",\n              \"label\": \"¿Qué es más fácil?\",\n              \"reference\": \"Marcos 2:8–9\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Jesús responde a los razonamientos de los escribas con una pregunta que contrasta una declaración de perdón con una orden de sanidad.\",\n                \"La pregunta prepara una señal visible que permitirá evaluar la autoridad que Jesús acaba de afirmar.\"\n              ]\n            },\n            {\n              \"id\": \"hijo\",\n              \"label\": \"El Hijo del Hombre\",\n              \"reference\": \"Marcos 2:10\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Jesús emplea el título «Hijo del Hombre» al afirmar su autoridad para perdonar pecados en la tierra.\",\n                \"El título merece un análisis más amplio en el conjunto del Evangelio de Marcos; aquí se utiliza como parte de la afirmación de autoridad de Jesús.\"\n              ]\n            },\n            {\n              \"id\": \"levantate\",\n              \"label\": \"Levántate y anda\",\n              \"reference\": \"Marcos 2:11–12\",\n              \"paragraphs\": [\n                \"Prueba de navegación. Jesús ordena al paralítico levantarse, tomar su camilla e irse a su casa. El hombre lo hace ante todos.\",\n                \"La curación visible funciona en la argumentación del relato como confirmación de la autoridad para perdonar pecados.\"\n              ]\n            }\n          ]\n        },\n        {\n          \"id\": \"rve-paralitico\",\n          \"title\": \"El paralítico ante Jesús — diagrama\",\n          \"type\": \"rve\",\n          \"image\": \"/biblia-visual-interactiva/visuales/marcos-2-paralitico.svg\",\n          \"visual\": {\n            \"src\": \"/biblia-visual-interactiva/visuales/marcos-2-paralitico.svg\",\n            \"alt\": \"Diagrama con la secuencia narrativa de Marcos 2:1–12: llegada del paralítico, perdón, objeción de los escribas, sanidad y reacción de la multitud.\",\n            \"reference\": \"Marcos 2:1–12\",\n            \"description\": \"Diagrama esquemático de prueba, no una reconstrucción histórica. Resume la secuencia del relato para comprobar el visor de imágenes.\",\n            \"infoHtml\": \"<h3>¿Qué representa?</h3><p>Este diagrama resume los momentos principales de <strong>Marcos 2:1–12</strong>, desde la llegada del paralítico hasta su sanidad.</p><h3>Clave de lectura</h3><p>La sanidad visible confirma la autoridad que Jesús afirma tener para <strong>perdonar pecados</strong> (Marcos 2:10–12).</p><p><em>Nota:</em> es un esquema narrativo, no una reconstrucción histórica.</p>\"\n          }\n        },\n        {\n          \"id\": \"rve-templo-prueba\",\n          \"title\": \"Templo de Jerusalén — prueba interactiva\",\n          \"type\": \"rve\",\n          \"image\": \"/biblia-visual-interactiva/visuales/Vista aérea del Segundo Templo de Jerusalén.png\",\n          \"visual\": {\n            \"src\": \"/biblia-visual-interactiva/visuales/Vista aérea del Segundo Templo de Jerusalén.png\",\n            \"alt\": \"Reconstrucción artística del templo herodiano\",\n            \"description\": \"Prototipo técnico. Imagen generada por IA, distribución arquitectónica y posiciones ilustrativas sin validación histórica. No corresponde al escenario de Marcos 2.\",\n            \"hotspots\": [\n              {\n                \"x\": 53,\n                \"y\": 23,\n                \"title\": \"Santuario\",\n                \"description\": \"Edificio central del culto, que contenía el Lugar Santo y el Lugar Santísimo. La representación exterior es aproximada.\",\n                \"reference\": \"Mateo 27:51\"\n              },\n              {\n                \"x\": 41,\n                \"y\": 40,\n                \"title\": \"Altar\",\n                \"description\": \"Los sacrificios formaban parte del culto del templo. Aquí se representa un altar con humo.\",\n                \"reference\": \"Lucas 1:9–11 (altar del incienso, distinto del altar de sacrificios)\"\n              },\n              {\n                \"x\": 60,\n                \"y\": 44,\n                \"title\": \"Recinto interior\",\n                \"description\": \"El acceso a los recintos interiores estaba regulado. La posición exacta de los patios no se ha validado en esta imagen.\"\n              },\n              {\n                \"x\": 32,\n                \"y\": 57,\n                \"title\": \"Entrada monumental\",\n                \"description\": \"Las puertas y escaleras comunicaban diferentes espacios del complejo. No se identifica esta puerta con una puerta histórica específica.\"\n              },\n              {\n                \"x\": 17,\n                \"y\": 72,\n                \"title\": \"Explanada\",\n                \"description\": \"Los espacios abiertos permitían la circulación de visitantes y peregrinos.\"\n              },\n              {\n                \"x\": 13,\n                \"y\": 29,\n                \"title\": \"Pórticos\",\n                \"description\": \"Las galerías columnadas ofrecían espacios de circulación y reunión.\",\n                \"reference\": \"Juan 10:23\"\n              },\n              {\n                \"x\": 83,\n                \"y\": 45,\n                \"title\": \"Pasaje exterior\",\n                \"description\": \"Representación ilustrativa de una zona de circulación junto a los muros.\"\n              },\n              {\n                \"x\": 87,\n                \"y\": 16,\n                \"title\": \"Ciudad\",\n                \"description\": \"Jerusalén era el centro del culto judío y recibía peregrinos durante las fiestas.\",\n                \"reference\": \"Lucas 2:41–42\"\n              },\n              {\n                \"x\": 70,\n                \"y\": 68,\n                \"title\": \"Muros\",\n                \"description\": \"La arquitectura monumental del complejo impresionaba a los visitantes.\",\n                \"reference\": \"Marcos 13:1–2\"\n              },\n              {\n                \"x\": 30,\n                \"y\": 85,\n                \"title\": \"Terraza\",\n                \"description\": \"Detalle ilustrativo de la plataforma y sus desniveles. No debe utilizarse como plano arqueológico.\"\n              }\n            ]\n          }\n        }\n      ],\n      \"ensenanza\": [\n        {\n          \"id\": \"ens-paralitico\",\n          \"title\": \"Enseñanza del relato\",\n          \"type\": \"ensenanza\",\n          \"paragraphs\": [\n            \"Contenido piloto para probar el visor. El relato invita a considerar la identidad y autoridad de Jesús, que ocupa el centro de la narración.\",\n            \"La curación visible confirma ante los presentes la autoridad que Jesús había afirmado para perdonar pecados (Marcos 2:10–12).\"\n          ],\n          \"sections\": [\n            {\n              \"id\": \"tension\",\n              \"label\": \"Punto de tensión\",\n              \"paragraphs\": [\n                \"Un hombre paralítico llega ante Jesús buscando ayuda, pero la primera respuesta que recibe no es una orden de sanidad: Jesús declara perdonados sus pecados (Marcos 2:5). ¿Por qué comienza por el perdón?\",\n                \"Esa declaración despierta la objeción de los escribas: ¿quién puede perdonar pecados sino solo Dios? El relato conduce al lector a preguntarse quién es Jesús y qué autoridad tiene.\"\n              ]\n            },\n            {\n              \"id\": \"verdad\",\n              \"label\": \"Verdad exegética central\",\n              \"paragraphs\": [\n                \"Marcos 2:1–12 presenta la sanidad del paralítico como una demostración visible de la autoridad del Hijo del Hombre para perdonar pecados en la tierra (2:10–12).\",\n                \"La enseñanza central del episodio no es que toda enfermedad provenga de un pecado personal, sino que Jesús posee una autoridad que los escribas cuestionan y que el milagro confirma ante los presentes.\"\n              ]\n            },\n            {\n              \"id\": \"devocional\",\n              \"label\": \"Devocional\",\n              \"paragraphs\": [\n                \"Los amigos del paralítico encontraron obstáculos, pero no dejaron de acercarlo a Jesús. Su perseverancia invita a reflexionar sobre la fe que se expresa en acciones concretas.\",\n                \"Al mismo tiempo, Jesús sorprende a todos al hablar primero del perdón. A veces llegamos con una necesidad muy visible, mientras el relato nos recuerda que nuestra relación con Dios también merece atención.\"\n              ]\n            },\n            {\n              \"id\": \"preguntas\",\n              \"label\": \"Preguntas de reflexión\",\n              \"paragraphs\": [\n                \"¿Qué aspecto del relato te sorprende más: la perseverancia de los amigos, las palabras de perdón de Jesús o la reacción de los escribas? ¿Por qué?\",\n                \"¿De qué maneras concretas podés ayudar a alguien a acercarse a Jesús? ¿Cómo cambia tu lectura del milagro saber que Marcos destaca la autoridad de Jesús para perdonar?\"\n              ]\n            },\n            {\n              \"id\": \"aplicacion\",\n              \"label\": \"Aplicación\",\n              \"paragraphs\": [\n                \"Identificá a una persona que esté atravesando una dificultad y pensá en una manera concreta, respetuosa y posible de acompañarla esta semana.\",\n                \"Al leer el pasaje, distinguí entre lo que Marcos afirma expresamente y las conclusiones personales que extraés para tu vida. Esa distinción ayuda a aplicar el texto sin atribuirle ideas que no dice.\"\n              ]\n            },\n            {\n              \"id\": \"desafio\",\n              \"label\": \"Desafío\",\n              \"paragraphs\": [\n                \"Durante esta semana, realizá una acción específica de apoyo hacia alguien que lo necesite: escucharlo, acompañarlo o ayudarlo con una tarea concreta.\",\n                \"Después, releé Marcos 2:1–12 y escribí en una oración qué aprendiste sobre la identidad y la autoridad de Jesús.\"\n              ]\n            },\n            {\n              \"id\": \"oracion\",\n              \"label\": \"Oración\",\n              \"paragraphs\": [\n                \"Señor Jesús, ayudame a reconocer tu autoridad y a acercarme a vos con confianza. Enseñame a acompañar con amor a quienes atraviesan dificultades, sin perder de vista lo que tu Palabra realmente enseña.\",\n                \"Dame humildad para escuchar, fe para actuar y un corazón dispuesto a recibir tu enseñanza. Amén.\"\n              ]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"divisionId\": \"mrk-2-2\",\n      \"afterVerse\": 15,\n      \"contexto\": [\n        {\n          \"id\": \"ctx-levi\",\n          \"title\": \"Contexto del llamado de Leví\",\n          \"type\": \"contexto\"\n        }\n      ],\n      \"central\": [\n        {\n          \"id\": \"exe-levi\",\n          \"title\": \"Exégesis del llamado\",\n          \"type\": \"exegesis\"\n        },\n        {\n          \"id\": \"rve-levi\",\n          \"title\": \"RVE del relato\",\n          \"type\": \"rve\"\n        }\n      ],\n      \"ensenanza\": [\n        {\n          \"id\": \"ens-levi\",\n          \"title\": \"Enseñanza del relato\",\n          \"type\": \"ensenanza\"\n        }\n      ]\n    }\n  ]\n}\n",
+    "src/lib/data/recursos/devocionales-marcos-2.json": "{\n  \"book\": \"MRK\",\n  \"chapter\": 2,\n  \"blocks\": [\n    {\n      \"divisionId\": \"mrk-2-2\",\n      \"devocional\": [\n        {\n          \"id\": \"dev-levi\",\n          \"title\": \"Devocional del llamado de Leví\",\n          \"type\": \"devocional\",\n          \"paragraphs\": [\n            \"Contenido piloto para probar el visor. Jesús llama a Leví en su lugar de trabajo, y Leví se levanta y lo sigue (Marcos 2:14).\",\n            \"El encuentro de Jesús con publicanos y pecadores nos invita a reflexionar sobre la gracia y sobre nuestra disposición a responder a su llamado.\"\n          ],\n          \"sections\": [\n            {\n              \"id\": \"devocional\",\n              \"label\": \"Devocional\",\n              \"paragraphs\": [\n                \"Jesús pasa junto al lugar donde Leví trabaja y le dice: «Sígueme». Marcos relata la respuesta con una sencillez sorprendente: Leví se levantó y lo siguió (Marcos 2:14). No conocemos todos los pensamientos que atravesaron su corazón, pero sí vemos que el llamado de Jesús transformó el rumbo de su vida.\",\n                \"Después, Jesús comparte la mesa con publicanos y pecadores. Ante la crítica de los escribas de los fariseos, responde que no vino a llamar a justos, sino a pecadores (Marcos 2:15–17). El relato nos invita a contemplar a un Salvador que se acerca a quienes otros miran con desprecio.\",\n                \"¿Hay personas a las que consideramos demasiado lejanas para recibir la gracia de Dios? La escena nos recuerda que Jesús no se limita a quienes parecen tenerlo todo resuelto: su llamado alcanza a personas necesitadas de misericordia.\"\n              ]\n            },\n            {\n              \"id\": \"aplicacion\",\n              \"label\": \"Aplicación\",\n              \"paragraphs\": [\n                \"Pensá en una persona a la que te cuesta acercarte por prejuicios, diferencias o experiencias pasadas. ¿Podrías dar un paso concreto para tratarla con respeto y compasión, sin justificar conductas dañinas?\",\n                \"Volvé a leer Marcos 2:13–17 y preguntate qué significa responder hoy al llamado de Jesús en tus decisiones cotidianas. Elegí una acción sencilla y realizable para esta semana.\"\n              ]\n            }\n          ]\n        }\n      ]\n    }\n  ]\n}\n"
+  }
+}

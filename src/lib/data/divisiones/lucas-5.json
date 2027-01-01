@@ -17,6 +17,30 @@
       "title": "Sanidad de un hombre con lepra en Galilea",
       "estudioId": "sanidad-leproso-galilea",
       "afterVerse": 14
+    },
+    {
+      "id": "luk-5-sanidad-paralitico-capernaum-17",
+      "startVerse": 17,
+      "endVerse": 26,
+      "title": "Sanidad y perdón de pecados al paralítico de Capernaúm",
+      "estudioId": "sanidad-paralitico-capernaum",
+      "afterVerse": 21
+    },
+    {
+      "id": "luk-5-llamado-levi-banquete-27",
+      "startVerse": 27,
+      "endVerse": 32,
+      "title": "Llamado de Leví y banquete en su casa",
+      "estudioId": "llamado-levi-banquete",
+      "afterVerse": 29
+    },
+    {
+      "id": "luk-5-ayuno-pano-nuevo-odres-33",
+      "startVerse": 33,
+      "endVerse": 39,
+      "title": "Pregunta sobre el ayuno, paño nuevo y odres nuevos",
+      "estudioId": "ayuno-pano-nuevo-odres",
+      "afterVerse": 36
     }
   ]
 }

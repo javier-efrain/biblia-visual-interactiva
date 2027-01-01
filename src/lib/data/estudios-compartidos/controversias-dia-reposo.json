@@ -1,0 +1,25 @@
+{
+  "id": "controversias-dia-reposo",
+  "title": "Controversias en día de reposo: sembrados y mano seca",
+  "contexto": [
+    {
+      "id": "controversias-dia-reposo-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "controversias-dia-reposo-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "controversias-dia-reposo-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "controversias-dia-reposo-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "6da0dbba0c8d98688e6e7bf0ab90b6c13f19c35212c0fc08cf81a374bda5b7d0"
+    },
+    {
+      "id": "controversias-dia-reposo-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "a037a0f4f5bc1e76bc3fed08d853371c0e48f791b485918d7c3dd99674b0b8ba"
+    },
+    {
+      "id": "controversias-dia-reposo-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "4c8964de00f33e29c174383a40dedfac2c755b9f64f613bac9d0aa9a88c7d86b"
+    }
+  ]
+}

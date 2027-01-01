@@ -1,0 +1,22 @@
+{
+  "book": "MRK",
+  "chapter": 3,
+  "sections": [
+    {
+      "id": "mrk-3-controversias-dia-reposo-1",
+      "startVerse": 1,
+      "endVerse": 6,
+      "title": "Controversias en día de reposo: sembrados y mano seca",
+      "estudioId": "controversias-dia-reposo",
+      "afterVerse": 3
+    },
+    {
+      "id": "mrk-3-retirada-mar-multitudes-siervo-7",
+      "startVerse": 7,
+      "endVerse": 12,
+      "title": "Retirada junto al mar, multitudes y cumplimiento del Siervo",
+      "estudioId": "retirada-mar-multitudes-siervo",
+      "afterVerse": 9
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "retirada-mar-multitudes-siervo-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "c5c0cc4b6b88567f90f54c86d0f61da604bd207821598b5e2081df1eff1d6f37"
+    },
+    {
+      "id": "retirada-mar-multitudes-siervo-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "83244ad5c351683e70089bb5e26ac19c8e6a3743dfef20d40d1ffc1e1272666e"
+    },
+    {
+      "id": "retirada-mar-multitudes-siervo-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "caa325d25a492770e8e0e25589516b977d84dd521e0ebe9643668a5b7fdbfa35"
+    }
+  ]
+}

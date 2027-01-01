@@ -1,0 +1,22 @@
+{
+  "book": "MAT",
+  "chapter": 12,
+  "sections": [
+    {
+      "id": "mat-12-controversias-dia-reposo-1",
+      "startVerse": 1,
+      "endVerse": 14,
+      "title": "Controversias en día de reposo: sembrados y mano seca",
+      "estudioId": "controversias-dia-reposo",
+      "afterVerse": 7
+    },
+    {
+      "id": "mat-12-retirada-mar-multitudes-siervo-15",
+      "startVerse": 15,
+      "endVerse": 21,
+      "title": "Retirada junto al mar, multitudes y cumplimiento del Siervo",
+      "estudioId": "retirada-mar-multitudes-siervo",
+      "afterVerse": 18
+    }
+  ]
+}

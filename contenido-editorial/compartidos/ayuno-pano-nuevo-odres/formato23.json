@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "ayuno-pano-nuevo-odres-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "cb458c886b4c83c1b5527afdb9572e04185d68404411a52ff0c106ee781ea297"
+    },
+    {
+      "id": "ayuno-pano-nuevo-odres-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "afd3b15ce876d3107b44bb04a06ee62d9d898969a95c1b19bc4a488921139f5d"
+    },
+    {
+      "id": "ayuno-pano-nuevo-odres-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "6a21cb8256033f0fb9b84e2cc36d837eafb35a6ebbce6112b44e27e9aceebc66"
+    }
+  ]
+}

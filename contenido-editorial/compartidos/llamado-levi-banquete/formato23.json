@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "llamado-levi-banquete-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "6e4aec8eae86fd38a1795361195624382bc6db3ce2c8d67cfac4e8e65ab7b354"
+    },
+    {
+      "id": "llamado-levi-banquete-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "4391b89458b505e7aadfb285679cc6cd95804220fb00c4e026ded9a36f572b03"
+    },
+    {
+      "id": "llamado-levi-banquete-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "882cfbcd49b106da6988eacb52e3e46cbdd5e6d9229e03d9ba50dfe9e8b15904"
+    }
+  ]
+}

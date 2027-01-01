@@ -1,0 +1,25 @@
+{
+  "id": "retirada-mar-multitudes-siervo",
+  "title": "Retirada junto al mar, multitudes y cumplimiento del Siervo",
+  "contexto": [
+    {
+      "id": "retirada-mar-multitudes-siervo-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "retirada-mar-multitudes-siervo-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "retirada-mar-multitudes-siervo-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

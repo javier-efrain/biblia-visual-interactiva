@@ -1,0 +1,30 @@
+{
+  "book": "MAT",
+  "chapter": 9,
+  "sections": [
+    {
+      "id": "mat-9-sanidad-paralitico-capernaum-1",
+      "startVerse": 1,
+      "endVerse": 8,
+      "title": "Sanidad y perdón de pecados al paralítico de Capernaúm",
+      "estudioId": "sanidad-paralitico-capernaum",
+      "afterVerse": 4
+    },
+    {
+      "id": "mat-9-llamado-levi-banquete-9",
+      "startVerse": 9,
+      "endVerse": 13,
+      "title": "Llamado de Leví y banquete en su casa",
+      "estudioId": "llamado-levi-banquete",
+      "afterVerse": 11
+    },
+    {
+      "id": "mat-9-ayuno-pano-nuevo-odres-14",
+      "startVerse": 14,
+      "endVerse": 17,
+      "title": "Pregunta sobre el ayuno, paño nuevo y odres nuevos",
+      "estudioId": "ayuno-pano-nuevo-odres",
+      "afterVerse": 15
+    }
+  ]
+}
