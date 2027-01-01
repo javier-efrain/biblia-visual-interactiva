@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "bienaventuranzas-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "fe1cb9cb5f283bb5f6f754d4ca54d9a5402d88bcbe2c3640df19f0a8cca437c7"
+    },
+    {
+      "id": "bienaventuranzas-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "89103e0636f432a3824ff4222a8525dc5651d5188ca0784aef7eac20e7ba5604"
+    },
+    {
+      "id": "bienaventuranzas-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "3f03e24796151316f48d0d4906e90c00d55fa3ff3a2c0314d379880f06c7fd81"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "jesus-ley-profetas-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "91c253c2d3fa63cb3cc365ab2eea207e7271a579e02121015082c66cdbd341a7"
+    },
+    {
+      "id": "jesus-ley-profetas-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "f6ae597cbc5aadd2c10aa8da2dea8b495c48bc71a280665ff0f2055741e7ef79"
+    },
+    {
+      "id": "jesus-ley-profetas-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "84c628f30339e2335b6cc69178539e5c8c3b65e9f2266d6167292c37a6aeeaa4"
+    }
+  ]
+}

@@ -11,12 +11,28 @@
       "afterVerse": 6
     },
     {
+      "id": "luk-6-eleccion-doce-apostoles-12",
+      "startVerse": 12,
+      "endVerse": 16,
+      "title": "Noche de oración en el monte y elección de los Doce",
+      "estudioId": "eleccion-doce-apostoles",
+      "afterVerse": 14
+    },
+    {
       "id": "luk-6-retirada-mar-multitudes-siervo-17",
       "startVerse": 17,
       "endVerse": 19,
       "title": "Retirada junto al mar, multitudes y cumplimiento del Siervo",
       "estudioId": "retirada-mar-multitudes-siervo",
       "afterVerse": 18
+    },
+    {
+      "id": "luk-6-bienaventuranzas-20",
+      "startVerse": 20,
+      "endVerse": 26,
+      "title": "Las bienaventuranzas",
+      "estudioId": "bienaventuranzas",
+      "afterVerse": 23
     }
   ]
 }

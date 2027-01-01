@@ -1,0 +1,41 @@
+{
+  "id": "sermon-monte-apertura",
+  "title": "El Sermón del Monte y del Llano",
+  "referencia": "Mateo 5–7 · Lucas 6:17–49",
+  "estado": "aprobado",
+  "anclas": [
+    {
+      "book": "MAT",
+      "chapter": 5,
+      "beforeVerse": 1,
+      "orden": 0
+    },
+    {
+      "book": "LUK",
+      "chapter": 6,
+      "beforeVerse": 20,
+      "orden": 0
+    }
+  ],
+  "contexto": [
+    {
+      "id": "sermon-monte-apertura-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "central": [
+    {
+      "id": "sermon-monte-apertura-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sermon-monte-apertura-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ]
+}

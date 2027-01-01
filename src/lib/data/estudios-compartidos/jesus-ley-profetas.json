@@ -1,0 +1,25 @@
+{
+  "id": "jesus-ley-profetas",
+  "title": "Jesús, la Ley y los Profetas",
+  "contexto": [
+    {
+      "id": "jesus-ley-profetas-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "jesus-ley-profetas-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "jesus-ley-profetas-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

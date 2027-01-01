@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "eleccion-doce-apostoles-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "aa9257bd667169e02c5dbbbe7dc36f63ef7832c70c6704d26fc1934981f6dbb3"
+    },
+    {
+      "id": "eleccion-doce-apostoles-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "5cf039261347df8a1b7944e6a931a6c6cabbf2affb23b6730e207af56cef296c"
+    },
+    {
+      "id": "eleccion-doce-apostoles-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "6cf8055e0e45da9dbf0a11b09bbda2d79cf51bd02be74b64869d8d816a49a10f"
+    }
+  ]
+}

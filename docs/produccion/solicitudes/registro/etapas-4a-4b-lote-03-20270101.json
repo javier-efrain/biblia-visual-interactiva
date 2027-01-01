@@ -1,0 +1,238 @@
+{
+  "fecha": "2027-01-01",
+  "destino": "develop",
+  "modo": "lote textual selectivo (5 estudios)",
+  "estudios": [
+    {
+      "id": "eleccion-doce-apostoles",
+      "pasajes": [
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "startVerse": 13,
+          "endVerse": 19
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "startVerse": 12,
+          "endVerse": 16
+        },
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "startVerse": 1,
+          "endVerse": 4
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/16z7mwsEjqNrxkW_9c3gIcMrFDtGWvO6yRcq2RxmZtdI",
+            "revision": "AIABs59iHUjuON6MQ4bDDkaNnicxn0eL4cbWJO4I6DK_uf3YaPOC8XLE7KwzvfOJ6TB3at_2HrUFRdCv1ekQDw",
+            "titulo": "02_contexto_eleccion_doce_apostoles_mc_3_13_19_lc_6_12_16_mt_10_1_4.md"
+          },
+          "sha256": "aa9257bd667169e02c5dbbbe7dc36f63ef7832c70c6704d26fc1934981f6dbb3"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1IbhC0qDuDIWKBat1FuSbw0KwZ1q-vggxsfg-IMucTBM",
+            "revision": "AIABs58_Ob9p9iTkklG5KZHabCiDyvCosiFEAA5yy9UcftbG-pJ8V3EXwK9voM_u_CcNS_TtJRhz5b4zmnBRRA",
+            "titulo": "03_exegesis_eleccion_doce_apostoles_mc_3_13_19_lc_6_12_16_mt_10_1_4.md"
+          },
+          "sha256": "5cf039261347df8a1b7944e6a931a6c6cabbf2affb23b6730e207af56cef296c"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1Wt0DJed3xkEvjCpHeISl0ZAIxhXpLXtbaao0jOU3N4Q",
+            "revision": "AIABs5-sOfvQ6ZVk3GshksPLEiZD8MOOd4dzDJmtVEkBbdaZHEISgoo7IEPd28TJnKGRz_PET7UvRXvME6O7Yw",
+            "titulo": "04_ensenanza_eleccion_doce_apostoles_mc_3_13_19_lc_6_12_16_mt_10_1_4_v1.2.md"
+          },
+          "sha256": "6cf8055e0e45da9dbf0a11b09bbda2d79cf51bd02be74b64869d8d816a49a10f"
+        }
+      ]
+    },
+    {
+      "id": "sermon-monte-apertura",
+      "anclas": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "beforeVerse": 1,
+          "orden": 0
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "beforeVerse": 20,
+          "orden": 0
+        }
+      ],
+      "referencia": "Mateo 5–7 · Lucas 6:17–49",
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1Th7GGXikM0wJSIC-PHzT1P1jY5OT_wlE7m_1VingRnc",
+            "revision": "AIABs5-3hTdByuEz_-8OEOI8KeJhvC7eumUyt-FFrvM0ZADEm62HKvxLQ_jsHo6Y8EhwDn7haLgb21ifu7xlyA",
+            "titulo": "02_contexto_macro_sermon_monte_llano_mt_5_7_lc_6_17_49.md"
+          },
+          "sha256": "8df10df32f1aa68676beaa36b5b79fa300531a5aa3fba2a7ac45ca200094a1ca"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1DM_BfWEP2veChdvfU1scZPEMp5OLUHOUCOnYH9kJk9M",
+            "revision": "AIABs5-YperYFzjfwqwONFC4axZMkyu22M99h2Th6bBZkmtkedodrgdEI2s2J3jNNeX7zfwxZgrvc2eGUVQQDg",
+            "titulo": "03_exegesis_macro_sermon_monte_llano_mt_5_7_lc_6_17_49.md"
+          },
+          "sha256": "68a4753a28a41cdd5f1f86978d8554bf8fd768a40a03837f1eb3ac3d8388638e"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/10fbuVMQlvAmwkcWPYQmJzrbdVcTI1oFrvA9x35KTqfI",
+            "revision": "AIABs59peIUQOlct9Y1AEnkSmFGBYEuMugkXyrjSA5pn8cefZXVSG9wszWp8tobtv9K-gZGThghLBN4IrZsl8Q",
+            "titulo": "04_ensenanza_macro_sermon_monte_llano_mt_5_7_lc_6_17_49.md"
+          },
+          "sha256": "ca46d84f34a22e9ffe021aa4822de356c2f64ed5b6bc5eacd258e3016514fb20"
+        }
+      ]
+    },
+    {
+      "id": "bienaventuranzas",
+      "pasajes": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "startVerse": 1,
+          "endVerse": 12
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "startVerse": 20,
+          "endVerse": 26
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1it43apdKfroswMF9B3v2YveYo2GM8ORes2Kj8f7q2hE",
+            "revision": "AIABs58M0zSVGC7hWlXFXJpwlWHxr_PJFafSE0SJ0byGl1w71bTYnrjc_3VkZGrL2ck_dOzekPCCRQe5LJQXEg",
+            "titulo": "02_contexto_bienaventuranzas_mt_5_1_12_lc_6_17_26.md"
+          },
+          "sha256": "fe1cb9cb5f283bb5f6f754d4ca54d9a5402d88bcbe2c3640df19f0a8cca437c7"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1YrhC6ijNSitMu02wUi6ri9X-vJje0Vn8nQZXSWxm_5Q",
+            "revision": "AIABs58H0sTMY11hCJRl-Xtppqri5qnUGMe9Jxw3xKRSvlV61oM_laWzAxn_zYYQRE5zm9FY9gAG7x7LNMrfzA",
+            "titulo": "03_exegesis_bienaventuranzas_mt_5_1_12_lc_6_17_26.md"
+          },
+          "sha256": "89103e0636f432a3824ff4222a8525dc5651d5188ca0784aef7eac20e7ba5604"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1_1LOjf3QG56O-932b10TVLPSUp6JOqCXtelLCzjsngg",
+            "revision": "AIABs5_DijHk-rYa-np8tuH-FQC2uvT48Ixwll-Mri_EO_cQ8BJF0D9hUrnOBxjG8GXAF5Dt9m4_Xv1BAU97GQ",
+            "titulo": "04_ensenanza_bienaventuranzas_mt_5_1_12_lc_6_17_26_v1.2.md"
+          },
+          "sha256": "3f03e24796151316f48d0d4906e90c00d55fa3ff3a2c0314d379880f06c7fd81"
+        }
+      ]
+    },
+    {
+      "id": "sal-tierra-luz-mundo",
+      "pasajes": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "startVerse": 13,
+          "endVerse": 16
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1ZFsNgO1p2uiIk7NMqQDebnuvb6aLhs5sUABK_mdKwLs",
+            "revision": "AIABs59lvopSekhSC2LBQCLeVc1SPILAFlzFRdCsN2rNtb2wg-sAegO183fJc65zdOJJAAC2YMJxAlrsHfs1bA",
+            "titulo": "02_contexto_sal_tierra_luz_mundo_mt_5_13_16.md"
+          },
+          "sha256": "02d7cedd5193ffbc333ed95cbd40f1c3cbe92d3ee56005695270fa40e3f83891"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1jER3Fnj1OqB5L2lc_vefdn-6AvShYEFHed1oLrbLFcU",
+            "revision": "AIABs58lm0r54i34vk5jJRJhiGHDI74KfTBMmjumscFhmAxNiWz86V2Gu-FAoG-_NelsQcQHC7XUaqumXv5Rsg",
+            "titulo": "03_exegesis_sal_tierra_luz_mundo_mt_5_13_16.md"
+          },
+          "sha256": "f4819135123a36f440cddf9bae84639a25902d3fcdf9ce8018ceb74f8036a471"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1j6OZ1y3hWfpiBUwtbGW9CApNj0GOXrHt4SYGRkyCE90",
+            "revision": "AIABs5-poa--0KiH6Nk5-BosoL3A3p_tZKtMxfjbOXIbP4nRrvzC3QOmFivNshGgGtTP2eS-qMRHnf7NVUrAMA",
+            "titulo": "04_ensenanza_sal_tierra_luz_mundo_mt_5_13_16_v1.2.md"
+          },
+          "sha256": "08dce3ef28e3d9be35789d5b095d88aab648dbf5aff8fd26474496738c8d8c61"
+        }
+      ]
+    },
+    {
+      "id": "jesus-ley-profetas",
+      "pasajes": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "startVerse": 17,
+          "endVerse": 20
+        }
+      ],
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1SenFUpJc9aDAxIg7NlonQ1UbicofdznJxdHHmGdZBK8",
+            "revision": "AIABs5_QUfobak5G_Wqk5iYIs6u8aDtotVXlOt--mHHtKj1dSLm6g8hXCNUxpJh1d5sDZiSGE3knFOM-OxaPOw",
+            "titulo": "02_contexto_jesus_ley_profetas_mt_5_17_20.md"
+          },
+          "sha256": "91c253c2d3fa63cb3cc365ab2eea207e7271a579e02121015082c66cdbd341a7"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1s86MsULNSl8S0gnb-voPKlvuqSmomNAVQvmwbA_4Po0",
+            "revision": "AIABs5-9sQlVzvZYyv0KNA2uiCZS_E-oTi7idumBJerk86Gvfvdz85AIQYkoZFgLAj_57upuWiQJcO-T0Wmlvdx3Td2m4gnsS2Ix0RpgJnA",
+            "titulo": "03_exegesis_jesus_ley_profetas_mt_5_17_20.md"
+          },
+          "sha256": "f6ae597cbc5aadd2c10aa8da2dea8b495c48bc71a280665ff0f2055741e7ef79"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1NnXi4-GpEB0kLz0osBCPcNSO7wCJXOO86X3CbJSSVvs",
+            "revision": "AIABs5_f4SiL5gOe7J4Dr_jXeoMejUVAchx1m9QA5yf8etWhEkdMuieUxCS4HBfBPZJVPrdGfvQZq86pGGORsYRLiR9TeF0hicvOb7888D4",
+            "titulo": "04_ensenanza_jesus_ley_profetas_mt_5_17_20.md"
+          },
+          "sha256": "84c628f30339e2335b6cc69178539e5c8c3b65e9f2266d6167292c37a6aeeaa4"
+        }
+      ]
+    }
+  ],
+  "incidencias": [
+    "Estudio #00 como bloque introductorio, anclado antes de Mateo 5:1 y Lucas 6:20, conforme a las anclas aprobadas en main. Sin nuevos elementos visuales ni cambios en main.",
+    "Bienaventuranzas: Mateo 5:1–12 y Lucas 6:20–26. Lucas 6:17–19 permanece asociado a retirada y multitudes, sin solapamientos.",
+    "Sal y luz y Ley y Profetas: se vinculan a Mateo; las referencias temáticas a otros pasajes quedan dentro de la exégesis, sin duplicar episodios narrativos.",
+    "Los 15 documentos se verificaron como distintos."
+  ]
+}

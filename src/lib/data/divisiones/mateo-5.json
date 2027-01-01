@@ -1,0 +1,30 @@
+{
+  "book": "MAT",
+  "chapter": 5,
+  "sections": [
+    {
+      "id": "mat-5-bienaventuranzas-1",
+      "startVerse": 1,
+      "endVerse": 12,
+      "title": "Las bienaventuranzas",
+      "estudioId": "bienaventuranzas",
+      "afterVerse": 6
+    },
+    {
+      "id": "mat-5-sal-tierra-luz-mundo-13",
+      "startVerse": 13,
+      "endVerse": 16,
+      "title": "La sal de la tierra y la luz del mundo",
+      "estudioId": "sal-tierra-luz-mundo",
+      "afterVerse": 14
+    },
+    {
+      "id": "mat-5-jesus-ley-profetas-17",
+      "startVerse": 17,
+      "endVerse": 20,
+      "title": "Jesús, la Ley y los Profetas",
+      "estudioId": "jesus-ley-profetas",
+      "afterVerse": 18
+    }
+  ]
+}

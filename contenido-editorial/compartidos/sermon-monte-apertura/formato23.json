@@ -1,0 +1,31 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "sermon-monte-apertura-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "8df10df32f1aa68676beaa36b5b79fa300531a5aa3fba2a7ac45ca200094a1ca"
+    },
+    {
+      "id": "sermon-monte-apertura-exegesis",
+      "archivo": "exegesis.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "68a4753a28a41cdd5f1f86978d8554bf8fd768a40a03837f1eb3ac3d8388638e"
+    },
+    {
+      "id": "sermon-monte-apertura-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "ca46d84f34a22e9ffe021aa4822de356c2f64ed5b6bc5eacd258e3016514fb20"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sal-tierra-luz-mundo",
+  "title": "La sal de la tierra y la luz del mundo",
+  "contexto": [
+    {
+      "id": "sal-tierra-luz-mundo-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "sal-tierra-luz-mundo-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "sal-tierra-luz-mundo-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

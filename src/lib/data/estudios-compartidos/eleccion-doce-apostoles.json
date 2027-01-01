@@ -1,0 +1,25 @@
+{
+  "id": "eleccion-doce-apostoles",
+  "title": "Noche de oración en el monte y elección de los Doce",
+  "contexto": [
+    {
+      "id": "eleccion-doce-apostoles-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "eleccion-doce-apostoles-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "eleccion-doce-apostoles-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

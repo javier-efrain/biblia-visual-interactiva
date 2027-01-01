@@ -1,0 +1,25 @@
+{
+  "id": "bienaventuranzas",
+  "title": "Las bienaventuranzas",
+  "contexto": [
+    {
+      "id": "bienaventuranzas-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "bienaventuranzas-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "bienaventuranzas-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

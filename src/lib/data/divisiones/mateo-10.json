@@ -1,0 +1,14 @@
+{
+  "book": "MAT",
+  "chapter": 10,
+  "sections": [
+    {
+      "id": "mat-10-eleccion-doce-apostoles-1",
+      "startVerse": 1,
+      "endVerse": 4,
+      "title": "Noche de oración en el monte y elección de los Doce",
+      "estudioId": "eleccion-doce-apostoles",
+      "afterVerse": 2
+    }
+  ]
+}
