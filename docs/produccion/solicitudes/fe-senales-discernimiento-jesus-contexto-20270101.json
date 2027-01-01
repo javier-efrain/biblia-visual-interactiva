@@ -1,0 +1,33 @@
+{
+  "versionPaquete": 1,
+  "id": "fe-senales-discernimiento-jesus",
+  "title": "Señales durante la fiesta de Pascua en Jerusalén y reserva de Jesús",
+  "aprobado": true,
+  "soloTexto": true,
+  "formatoImagen": "webp95",
+  "pasajes": [
+    {
+      "book": "JHN",
+      "chapter": 2,
+      "startVerse": 23,
+      "endVerse": 25
+    }
+  ],
+  "titulos": {
+    "contexto": "Contexto"
+  },
+  "textos": [
+    {
+      "role": "contexto",
+      "markdown": "## Bloque 1: La bisagra de Juan 2:23–25 entre la primera Pascua y Nicodemo\n\nEn la arquitectura del Cuarto Evangelio y en la cronología de la Etapa 2 de Biblia Visual Interactiva (BVI), este breve pasaje cierra la **Sub-etapa 2C** (primeros discípulos, Caná y la primera subida a Jerusalén) y abre el umbral inmediato hacia la Etapa 3 con el encuentro nocturno con Nicodemo. Tras la expulsión de los mercaderes y el enigma sobre el santuario de su cuerpo (Juan 2:13–22), el relato frena por un instante el ritmo de las escenas públicas para ofrecer un sumario de discernimiento: el éxito visible de las señales en la ciudad santa no equivale, por sí mismo, a una fe madura ni a una comunión consumada con el Hijo.\n\nA diferencia de los Evangelios sinópticos —que no conservan un paralelo narrativo directo de esta transición—, Juan construye una bisagra deliberada que mira simultáneamente hacia atrás y hacia adelante. Hacia atrás recoge el contraste entre la primera señal en Caná (2:11), donde los discípulos creyeron al ver su gloria, y la exigencia de una señal legitimadora planteada por las autoridades en el Templo (2:18); hacia adelante explica por qué un maestro de Israel como Nicodemo, que se acerca en la noche partiendo precisamente de las señales que ve hacer a Jesús (3:2), necesita ser confrontado con un nuevo nacimiento desde lo alto. Como consenso histórico-literario, el pasaje funciona como un filtro programático que prepara al lector para todo el *Libro de los signos* (capítulos 2–12), donde la adhesión entusiasta basada en prodigios volverá a mostrarse frágil o ambigua.\n\n## Bloque 2: La Pascua en Jerusalén y la multitud peregrina del Segundo Templo\n\nEl marco histórico y social del episodio es la primera Pascua registrada en el ministerio público de Jesús, celebrada en Jerusalén bajo administración romana indirecta y control sacerdotal local. Durante esa fiesta de peregrinación, la ciudad se desbordaba con visitantes procedentes de Judea, Galilea y la diáspora, que acudían al recinto del Templo reconstruido por Herodes para cumplir con los ritos de purificación y el sacrificio pascual. En ese escenario bullicioso, los atrios exteriores dejaban de ser un espacio silencioso para convertirse en una plaza repleta de familias, comerciantes, sacerdotes y peregrinos unidos por la memoria de la liberación de Egipto.\n\nEn el judaísmo del Segundo Templo, una multitud congregada en Pascua no era neutral desde el punto de vista religioso ni político. La conmemoración anual de la salida de Egipto reavivaba las expectativas mesiánicas y escatológicas de restauración nacional, haciendo que los peregrinos estuvieran especialmente atentos a cualquier figura carismática capaz de realizar prodigios públicos. Por eso el sumario de Juan no describe una ciudad indiferente ni todavía una persecución abierta como la de capítulos posteriores, sino un clima de fascinación multitudinaria en el que resultaba muy fácil confundir el prestigio de un hacedor de señales con la lealtad exigida por el Reino.\n\n## Bloque 3: Las «señales» y la ambigüedad de la fe popular en el siglo I\n\nEn el mundo mediterráneo y judío del siglo I, los portentos y curaciones formaban parte de los criterios con los que el pueblo y las élites solían evaluar si un profeta contaba con respaldo divino. Sin embargo, dentro del vocabulario y la cultura religiosa de la época existía una frontera sutil entre el asombro ante un poder extraordinario y la conversión real de la voluntad. El entusiasmo colectivo provocado por un milagro podía responder a necesidades inmediatas, curiosidad o expectativas de liberación política, sin que eso implicara comprender el propósito último de quien actuaba.\n\nEn la memoria veterotestamentaria que moldeaba el oído de Israel, Dios ya había advertido que los prodigios visibles —como las plagas en Egipto o el maná en el desierto— no bastaban por sí solos para garantizar la fidelidad del corazón. Por eso, en el trasfondo cultural de Juan, una «señal» (*sēmeîon*) no se concibe como un espectáculo autosuficiente ni como una prueba mágica para satisfacer a las masas, sino como un indicador que apunta más allá de sí mismo hacia la identidad del Enviado. Tener presente esa tensión prepara al lector para entender por qué la reacción entusiasta de los peregrinos en Jerusalén exigía un discernimiento tan cuidadoso.\n\n## Bloque 4: El escrutinio divino del corazón en la memoria bíblica de Israel\n\nEl último rasgo que da cuerpo al telón de fondo del pasaje proviene directamente de las Escrituras de Israel. En la tradición bíblica, conocer con exactitud lo que habita en el interior del ser humano no es una habilidad psicológica común ni una técnica de adivinación cortesana, sino una prerrogativa exclusiva de YHWH. Textos fundantes como 1 Samuel 16:7 («el hombre mira lo que está delante de sus ojos, pero el Señor mira el corazón»), Jeremías 17:10 («yo el Señor escudriño la mente y pruebo el corazón») y el Salmo 139 habían grabado en la conciencia judía la convicción de que ninguna apariencia religiosa ni confesión externa puede ocultar las motivaciones reales ante Dios.\n\nCuando el Cuarto Evangelio cierra el relato de la primera Pascua recordando que Jesús no necesitaba que nadie le diera testimonio acerca del ser humano porque conocía lo que había en su interior, está activando toda esa herencia teológica. Sin necesidad de narrar un milagro adicional ni adelantar todavía el diálogo con Nicodemo, el evangelista sitúa al lector ante el verdadero eje del capítulo: Jesús no se deja seducir por el aplauso de las multitudes porque su mirada atraviesa la superficie de la piedad festiva hasta llegar a la raíz misma del corazón humano.\n",
+      "sha256": "557e9806305df77815038f73fac253e204410027b84499f42322ebd662c469ae",
+      "origen": {
+        "documento": "https://docs.google.com/document/d/1TwlrFHxOtwswblULcOrfA0BJnKUnoOouzkCpk-GEQHU",
+        "revision": "AIABs58T2qrB4QiVu-Lh78R7Vml-tVt6zqxQ7b6AVu87NUqcysk4Calxwnt1ewGanZaXQZrM7vg4ngmPxQpHfg",
+        "titulo": "02_contexto_fe_senales_discernimiento_jesus"
+      }
+    }
+  ],
+  "imagenes": [],
+  "rve": []
+}
