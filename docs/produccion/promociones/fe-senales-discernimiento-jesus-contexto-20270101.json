@@ -1,0 +1,11 @@
+{
+  "id": "fe-senales-discernimiento-jesus",
+  "solicitud": "fe-senales-discernimiento-jesus-contexto-20270101",
+  "destino": "develop",
+  "aprobado": true,
+  "recepcion": 53147442921,
+  "artefacto": {
+    "id": 18404357720,
+    "digest": "sha256:011a2043fad5500fb0e3c08e57248a47052894a0c6db4f31f65e21843b45be4a"
+  }
+}
