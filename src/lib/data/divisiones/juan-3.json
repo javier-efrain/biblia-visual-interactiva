@@ -9,6 +9,14 @@
       "title": "Jesús y Nicodemo: el nuevo nacimiento",
       "estudioId": "jesus-nicodemo-nuevo-nacimiento",
       "afterVerse": 11
+    },
+    {
+      "id": "jhn-3-ultimo-testimonio-juan-bautista-22",
+      "startVerse": 22,
+      "endVerse": 36,
+      "title": "Último testimonio de Juan el Bautista en Judea",
+      "estudioId": "ultimo-testimonio-juan-bautista",
+      "afterVerse": 29
     }
   ]
 }

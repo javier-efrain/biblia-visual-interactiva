@@ -1,0 +1,188 @@
+{
+  "fecha": "2027-01-01",
+  "destino": "develop",
+  "modo": "lote textual selectivo",
+  "estudios": [
+    {
+      "id": "ultimo-testimonio-juan-bautista",
+      "pasajes": [
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "startVerse": 22,
+          "endVerse": 36
+        }
+      ],
+      "modo": "alta",
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1SNKlkC0cgFIhUncOgwG6f2vAfK6LsSnhsyIg90mXGMI",
+            "revision": "AIABs58wvLpodFaz6slIzIlNxuIpNs9kDKOScSyBFdcVZOclk9Oaluf5f5UBV2_rZX0Yss_qZsLXjSZjLLYJEw",
+            "titulo": "contexto"
+          },
+          "sha256": "d9ff94a818372794e172d4d43189cc8a8c3f0adc18cfafdbf1e2662b2dca4c93"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1S-d2J9O3hcIaabMtY90EcFV53wfPkqxfnaDO14PI3T8",
+            "revision": "AIABs5_fj6I8J9MgbvUFZ5YC_MZFUbwxWpXRFB1t3jnw7PEN97bBhW6lq4plkHUBTXXcNBoCPSoIg8gRquIvjQ",
+            "titulo": "exégesis "
+          },
+          "sha256": "e6348ef1fe44fdf0544984f92a696764c09c5fc4c316a19e04ababc6232eaaf4"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1hhmNt89kVX0qfhvl9YNqsBnwoykoHV1NMUj9yQZwNYI",
+            "revision": "AIABs58moqZLioK6Gwjtty36tIwNCYWh_O0Y77hVC2TzmNbtLUv-99EpOArtLwpbO3tkCO8yJjeg-fHYn-t-rQ",
+            "titulo": "04_ensenanza_ultimo_testimonio_juan_judea_juan_3_22_36"
+          },
+          "sha256": "297f84aa7a0be39a995a9f2de9aaaf674625bb16ba41f2b2f64444242fe7f206"
+        }
+      ]
+    },
+    {
+      "id": "jesus-mujer-samaritana",
+      "pasajes": [
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "startVerse": 1,
+          "endVerse": 42
+        }
+      ],
+      "modo": "alta",
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1azk2EQDLeZ8tMj6Y5wsSjB21mJ1gdORuhzMfvd2KpIA",
+            "revision": "AIABs5_WwyVQmQCNHBpKX513krempEo--VtiroDFmKn8HNTttQdn14tKI07m6SrR7g237iUWHArOQKX3rYqyAw",
+            "titulo": "contexto "
+          },
+          "sha256": "fa21863617283910e5b6d13b6df94fce1e91d3f149b825ea75c79ebcda3170ed"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1SjocjGDzTpr15KSszz_XkdlZF7oRk81L0UF6Bsbtxuk",
+            "revision": "AIABs5-2hlfJRfvRhDRR3XnFv69eR9boC8pWUbJf6DZ8ouY6ayqTyNM_nYF7frqHqKgfdw5hiSKUn5gf5m007Q",
+            "titulo": "exégesis "
+          },
+          "sha256": "dece2bcc7db895d60d7ec7e868f2cdf92b03157f23583a479d7f88d69215268e"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1dlyhQBa6HTOQ5pwUobivwwiPzI-9sLtVBgpycyAu5YY",
+            "revision": "AIABs59zy4dty8tXHybuZLZcZNbjFdeyRsw3lNMFX87UpxMnCbgmPLD5pDZrXH5k0PBTFt5mdTofjGfsaQS1gQ",
+            "titulo": "Enseñanza"
+          },
+          "sha256": "213932140a72c5d73df05a13a38be709321d4518a77d7396df364b670a0901bf"
+        }
+      ]
+    },
+    {
+      "id": "segunda-senal-cana",
+      "pasajes": [
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "startVerse": 46,
+          "endVerse": 54
+        }
+      ],
+      "modo": "alta",
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1sNaQXectDG257HaJHAvbYM-jfZIj8guEH6nbeVYGi-g",
+            "revision": "AIABs59MS_3xfGUf5J0jYcYmr-JLrZQtH1wBjyXVaxnV6lJCiLdG1XTavTiGk97ztGfv8wz3YPTaXx0mKDsbXg",
+            "titulo": "contexto "
+          },
+          "sha256": "55ff90100f8c498af92f1b6c3584f56027ba1b54367ccc9acc67e00d61379b6e"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/12KqfOZkKop27rwMCuebAYPdWTeHTtGIWqrFpMnBdsz8",
+            "revision": "AIABs58CCWHjthrwx2aSKtKYue9lLIK20XdAuyz_WFO0zj7AH8YkNxGfgM_BXjuhRlBfpIOUba1ROfoxjsNAgA",
+            "titulo": "Enseñanza "
+          },
+          "sha256": "909d3606b7573d311e41809c9bde90eb40f8745ac09e7fa02eae874f522cfbb0"
+        }
+      ]
+    },
+    {
+      "id": "comienzo-predicacion-jesus",
+      "pasajes": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "startVerse": 12,
+          "endVerse": 17
+        },
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "startVerse": 14,
+          "endVerse": 15
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "startVerse": 14,
+          "endVerse": 15
+        },
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "startVerse": 43,
+          "endVerse": 45
+        }
+      ],
+      "modo": "actualizacion",
+      "textos": [
+        {
+          "role": "contexto",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1m2cK_04tEtk9Oj9TLil0-mbyBybThs9kzcDp8t5nptI",
+            "revision": "AIABs58Gjw4qHW4fiSovOHMo1tJqUEajbCM_sf7wkDCzoGyAF9tPa4AU6NUaS29q9n-rsM7ZC_aVUMM9SxWIyg",
+            "titulo": "contexto "
+          },
+          "sha256Anterior": "ff3208956b6eb6abe1c22390ec58885e08b4a7f8ec1b528e69c818cb180181c5",
+          "sha256": "50093544b3fa50b7ff3bf0814c3c5fc3ce18f6a6c09044599cae26dab25191fe"
+        },
+        {
+          "role": "exegesis",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/1cKcz9bdKH7-HvfTmmyPEByAA6kHlNYIdKM5lm-iaOF0",
+            "revision": "AIABs5920nW4Jag1HEufY9tWTGeOjzq1BGW93iPeU5yMJUix1rnNVs0JYdANvIa6M4DbMoOOpdgA1OvPvqpaqg",
+            "titulo": "exégesis "
+          },
+          "sha256Anterior": "50433792531f947e53b7807f31e9d24d9087c4a132a1d6126171f700d4f5c5ec",
+          "sha256": "9448f11722d5d60d0b60dc69f24466f470548e47772a91833bb774034635e0cc"
+        },
+        {
+          "role": "ensenanza",
+          "origen": {
+            "documento": "https://docs.google.com/document/d/18SwGise-y-bDuKFesyXnBmr8ls1s1XLdoYnchCROTCM",
+            "revision": "AIABs58aLEcCgxVBOJRj00fHk2k5nNDvL7cTelETE-Dx9sGMUQWrDmgofuGHl0UWdeJRzKhLmmk2wPQXzNL8Sg",
+            "titulo": "Enseñanza "
+          },
+          "sha256Anterior": "3a537f74ab25527bcd4f493ab1a669f354ed53de709f33807132b7555057fb01",
+          "sha256": "35e488e6069fc48d7e1b8ef564bc6e941283c0436dc384545233eba5a9214751"
+        }
+      ]
+    }
+  ],
+  "incidencias": [
+    "Samaritana: Parte A cubre Juan 4:1–42; B/C no se integran por solapamiento (B exégesis duplica contexto).",
+    "Segunda señal de Caná: exégesis de Drive duplica íntegramente Contexto; pendiente entrega correcta.",
+    "Apertura Galilea: conserva descriptor, devocional y visuales; vincula Lucas 4:14–15 y Juan 4:43–45 al estudio compartido existente."
+  ]
+}

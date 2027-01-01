@@ -1,0 +1,18 @@
+{
+  "id": "segunda-senal-cana",
+  "title": "Segunda señal en Caná: sanidad del hijo de un funcionario",
+  "contexto": [
+    {
+      "id": "segunda-senal-cana-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "segunda-senal-cana-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ]
+}

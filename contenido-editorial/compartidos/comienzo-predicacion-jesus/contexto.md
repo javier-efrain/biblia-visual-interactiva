@@ -1,49 +1,25 @@
-# Cuando una voz fue silenciada y otra comenzó a anunciar esperanza
+Carpeta sugerida: 113C - Apertura en Galilea y predicación del Reino
 
-El encarcelamiento de un profeta podía parecer el final de una esperanza. Juan había convocado a multitudes a reconocer sus pecados y volver a Dios. Ahora se encontraba en manos de una autoridad política. En ese escenario, Jesús comenzó una nueva etapa de su ministerio en Galilea, anunciando que el reinado de Dios se había acercado.
+## Bloque 1: La bisagra de la Sub-etapa 3C y el desplazamiento hacia Galilea
 
-Para comprender el impacto de sus palabras necesitamos conocer el mundo de quienes las escucharon. No vivían en una sociedad donde la palabra reino fuera una expresión religiosa abstracta: conocían de cerca las consecuencias de estar sometidos al poder de otros.
+En la arquitectura de la Etapa 3, la unidad **113C** marca el giro de escala y jurisdicción que abre la fase galilea del ministerio público, articulando el eco de la bisagra **#10** (el arresto de Juan el Bautista en Mateo 4:12a y Marcos 1:14a) con la reubicación de Jesús y la síntesis inicial de su proclamación. A diferencia de los episodios concentrados en el sur judeo-samaritano o en la disputa teológica de Jerusalén, este umbral funciona como un corredor narrativo donde confluyen cuatro miradas evangélicas: el repliegue y asentamiento en Capernaúm con cita profética en Mateo 4:12–17, el anuncio temporal del *kairós* y el evangelio en Marcos 1:14–15, el retorno bajo el impulso del Espíritu y la enseñanza sinagogal en Lucas 4:14–15, y la vuelta tras la estadía en Sicar atravesada por la paradoja del profeta sin honra en Juan 4:43–45.
 
-## Una tierra bajo autoridad extranjera
+La articulación del arresto exige mantener un límite cronológico y editorial preciso. Como dato textual de la armonía canónica, Juan 3:24 ancla la etapa previa en la que el ministerio bautismal aún coexistía antes del encierro, mientras Lucas 3:19–20 anticipa el cierre de Juan en su propio orden compositivo y Mateo 14:3–5 / Marcos 6:17–20 reservan el drama palaciego de Herodes Antipas para su ciclo propio. En el consenso de lectura canónica, esta bisagra explica el cambio de ritmo sin convertir el tránsito en un relato de martirio.
 
-Tras la muerte de Herodes el Grande, sus territorios quedaron repartidos entre distintos gobernantes. Durante el ministerio de Jesús, Herodes Antipas administraba Galilea y Perea como tetrarca, bajo la autoridad superior de Roma. Judea, en cambio, tenía una administración romana directa.
+## Bloque 2: La Galilea de Herodes Antipas, Capernaúm y el horizonte de Zabulón y Neftalí
 
-Galilea reunía aldeas agrícolas, centros urbanos y comunidades pesqueras junto al lago. El trabajo de la tierra, la pesca y el intercambio comercial sostenían la vida cotidiana de muchas familias. Las obligaciones económicas y las relaciones con las autoridades formaban parte de su experiencia.
+El escenario se desplaza hacia la Galilea del siglo I, integrada en la tetrarquía de Herodes Antipas, un territorio distinto de la Judea sometida a administración prefectural directa tras la caída de Arquelao. Geográficamente, el norte combina colinas calcáreas, rutas comerciales transversales y la cuenca del lago de Galilea, donde Capernaúm operaba como enclave ribereño de circulación económica, aduanera y pesquera.
 
-La situación no era idéntica para todos sus habitantes. Algunos podían beneficiarse de las estructuras existentes, mientras otros experimentaban sus cargas. Pero el gobierno de Roma y de sus representantes constituía una realidad que nadie podía ignorar.
+En el horizonte escriturístico que Mateo convoca mediante Isaías 9:1–2 (8:23–9:1 LXX), la mención de Zabulón y Neftalí, el camino del mar y la «Galilea de los gentiles» activa una memoria de frontera histórica. En el consenso histórico-literario, esa geografía no era un rincón pagano aislado de la Torá, sino una zona de contacto permanente entre aldeas judías y rutas regionales; las hipótesis de reconstrucción viaria exacta o de límites tribales fósiles exceden lo que el texto exige para comprender el contraste entre periferia y centro.
 
-## El encarcelamiento del precursor
+## Bloque 3: Sinagogas, peregrinaciones y el tejido social de la acogida
 
-Marcos y Mateo relacionan el encarcelamiento de Juan con su denuncia de la relación de Antipas con Herodías, esposa de su hermano (Marcos 6:17–29; Mateo 14:3–12).
+La vida religiosa de la Galilea rural y lacustre se articulaba en torno a las sinagogas locales (Lucas 4:15), espacios de lectura pública de la Ley y los Profetas, deliberación comunitaria y cohesión identitaria. Allí la autoridad de un maestro se medía no solo por su elocuencia, sino por su credibilidad moral y su relación con las tradiciones compartidas de Israel.
 
-Flavio Josefo, historiador judío del siglo I, ofrece otra perspectiva. Describe a Juan como un predicador cuya influencia sobre la población despertó el temor de Antipas. Según Josefo, fue recluido y ejecutado en la fortaleza de Maqueronte, al este del mar Muerto.[1]
+A esa red local se sumaba la circulación festiva hacia Jerusalén, un factor que Juan 4:45 recoge al señalar que los galileos habían visto lo que Jesús hizo durante la fiesta. En una sociedad mediterránea regida por el honor, la reputación y la sospecha frente a figuras itinerantes, la acogida inicial podía ser entusiasta pero ambigua: la admiración por señales vistas afuera no garantiza por sí sola una recepción incondicional en la propia tierra (*patrís*).
 
-Los relatos evangélicos destacan la confrontación moral; Josefo pone el acento en la preocupación política del gobernante. Ambas perspectivas pueden complementarse, aunque no tenemos información suficiente para reconstruir todos los motivos de Antipas.
+## Bloque 4: Tiempo escatológico, reino y conversión en el mundo del Segundo Templo
 
-La prisión de Juan muestra que la proclamación profética podía entrar en conflicto con los intereses de quienes ejercían el poder. Jesús no comenzó esta nueva etapa en un escenario libre de oposición.
+El lenguaje de la proclamación inaugural —el cumplimiento del *kairós*, la cercanía del Reino (*basileia*) y el llamado a la conversión (*metánoia*)— se inscribía en un clima de expectativa escatológica muy vivo en el judaísmo del Segundo Templo. Para los oyentes antiguos, el «reino de Dios» no sonaba como una consigna intimista ni como un tratado filosófico, sino como la soberanía activa de Dios irrumpiendo para enderezar la historia, juzgar la injusticia y restaurar el pacto.
 
-## De Nazaret a Capernaúm
-
-Mateo añade un detalle importante: después de conocer el encarcelamiento de Juan, Jesús se retiró a Galilea y dejó Nazaret para establecerse en Capernaúm.
-
-Esta población junto al lago sería un escenario destacado de su actividad pública. Los relatos posteriores presentan allí encuentros con pescadores, enseñanzas en la sinagoga y numerosas sanidades.
-
-El evangelista no proporciona la ruta exacta del traslado ni explica todas las razones personales de Jesús. Su interés se concentra en el significado de la llegada de Jesús a una región asociada con antiguas promesas proféticas.[2]
-
-## La esperanza de Israel
-
-Las Escrituras de Israel proclamaban a Dios como Rey. También conservaban las promesas hechas a David y los anuncios proféticos de justicia, restauración y liberación. Daniel presentaba el gobierno establecido por Dios como superior a los poderes humanos.
-
-Estas esperanzas no tenían una interpretación uniforme en el judaísmo del primer siglo. Podían expresarse mediante expectativas de restauración nacional, renovación espiritual, justicia o intervención divina definitiva.
-
-Isaías había anunciado luz para una región marcada por la crisis asiria. Mateo recupera esa imagen para interpretar la actividad de Jesús en Galilea. La antigua promesa adquiere así una nueva dimensión en su relato.[2]
-
-El arresto de Juan recordaba la capacidad de los gobernantes humanos para silenciar una voz. Sin embargo, Jesús anunciaba que Dios estaba actuando. La esperanza cultivada durante generaciones comenzaba a adquirir un significado nuevo.
-
-## Fuentes
-
-[1] Flavio Josefo, Antigüedades judías, XVIII, 5.2, §§116–119.
-
-[2] Warren Carter, Commentary on Matthew 4:12–23, Working Preacher, 22 de enero de 2017; Takashi Iida, The Interpretation of the Fulfillment Quotation on Matthew 4:12–17 (2025), resumen, DOI 10.24758/jsnts.53.0_7.
-
-Referencias bíblicas: Mateo 4:12–17; Marcos 1:14; 6:17–29; Lucas 3:1; Daniel 2:44; Isaías 8:23–9:2.
+En el debate de los estudiosos sobre la relación entre el anuncio sumario y la predicación extendida, suele consensuarse que la cercanía del Reino reúne promesa y exigencia: exige un giro real de orientación (*metánoia*) y, en la formulación marcana, confianza activa en el evangelio (*euangélion*). Las hipótesis sobre el orden exacto de los sermones iniciales o la reconstrucción literal de una homilía tipo permanecen abiertas, mientras el umbral de **113C** deja planteado el marco previo a la llamada de los discípulos y a las primeras controversias galileas.

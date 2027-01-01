@@ -1,0 +1,23 @@
+{
+  "version": "2.3",
+  "versionEditorial": "3.0",
+  "versionVisual": "3.0",
+  "recursos": [
+    {
+      "id": "segunda-senal-cana-contexto",
+      "archivo": "contexto.md",
+      "navegacion": true,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "55ff90100f8c498af92f1b6c3584f56027ba1b54367ccc9acc67e00d61379b6e"
+    },
+    {
+      "id": "segunda-senal-cana-ensenanza",
+      "archivo": "ensenanza.md",
+      "navegacion": false,
+      "tablas": "tabla",
+      "estado": "aprobado",
+      "sha256": "909d3606b7573d311e41809c9bde90eb40f8745ac09e7fa02eae874f522cfbb0"
+    }
+  ]
+}

@@ -1,103 +1,19 @@
-# El anuncio que resume la misión de Jesús
+## Bloque 1: La bisagra del arresto y el repliegue hacia Galilea (Mateo 4:12a; Marcos 1:14a)
 
-> Después de que Juan fue entregado, Jesús llegó a Galilea proclamando las buenas noticias de Dios. Decía: El tiempo se ha cumplido y el reino de Dios se ha acercado. Arrepiéntanse y crean en las buenas noticias.
->
-> — Marcos 1:14–15, traducción propia BVI.
+El umbral de la apertura galilea se articula en Mateo 4:12a y Marcos 1:14a mediante la noticia de la detención de Juan el Bautista, un dato que opera como bisagra narrativa antes de que se despliegue el ciclo propio de Herodes Antipas (Mateo 14:3–5; Marcos 6:17–20). En Mateo, el verbo *anechōrēsen* sugiere un repliegue prudente y estratégico ante el giro de la coyuntura política, mientras que Marcos emplea *paradothēnai* («ser entregado»), un término de resonancia pasional que inscribe el destino del precursor dentro de una economía de entrega que más tarde alcanzará al propio Jesús. Como consenso histórico-literario, la diferencia de orden frente a Lucas 3:19–20 —donde Lucas anticipa el encierro de Juan antes del bautismo de Jesús— responde a decisiones compositivas de cada Evangelio y no a una contradicción insoluble, mientras que Juan 3:24 funciona como ancla previa en la Sub-etapa 3A al recordar que ambos ministerios coexistían antes de la detención. En el debate sobre la cronología exacta entre el ministerio bautismal judeo-samaritano y el arranque galileo, las reconstrucciones de meses o itinerarios precisos siguen siendo hipótesis de armonización y no afirmaciones explícitas del texto. **Para recordar:** El arresto de Juan actúa como bisagra literaria y prudencial hacia Galilea, sin convertir el tránsito en un estudio duplicado del martirio ni borrar el contraste editorial con Lucas 3:19–20.
 
-En dos versículos Marcos concentra el programa del ministerio de Jesús. Las primeras afirmaciones presentan lo que Dios está haciendo; las últimas indican la respuesta humana. Este orden importa: el arrepentimiento y la fe no son condiciones para provocar la llegada del reino, sino respuestas al anuncio de su cercanía.
+## Bloque 2: El asentamiento en Capernaúm y el horizonte de Zabulón y Neftalí (Mateo 4:12b–16)
 
-## Después de que Juan fue entregado
+Una vez registrado el retiro, Mateo desplaza el centro operativo de Jesús desde Nazaret hacia Capernaúm, junto al mar, en los confines de Zabulón y Neftalí, y ancla ese movimiento en una fórmula de cumplimiento que cita Isaías 9:1–2 (8:23–9:1 LXX). El dato textual subraya el contraste entre «los que se sentaban en tinieblas» y la aparición de una «gran luz» (*phōs méga*) en la llamada «Galilea de los gentiles». En el consenso exegético, la cita no reduce la Galilea del siglo I a un territorio pagano desprovisto de observancia judía, sino que lee la periferia septentrional como espacio de cruce cultural donde la iniciativa mesiánica rompe la geografía esperada del centro. Persiste el debate sobre el alcance exacto de la traducción griega frente al hebreo masorético en la topografía del pasaje, mientras que las correspondencias tipológicas detalladas entre cada aldea ribereña y las fronteras tribales antiguas son hipótesis secundarias. **Para recordar:** En Mateo, el traslado a Capernaúm reinterpreta la periferia galilea como el lugar donde irrumpe la luz anunciada por Isaías.
 
-Marcos emplea una forma del verbo griego paradídōmi, que significa entregar o poner en manos de otro. En este contexto alude al arresto de Juan. El mismo verbo aparece posteriormente en los anuncios del sufrimiento de Jesús (Marcos 9:31; 10:33).
+## Bloque 3: El retorno joánico y la paradoja del profeta sin honra (Juan 4:43–45)
 
-Esta coincidencia permite reconocer una resonancia literaria entre el precursor y aquel cuyo camino preparó. No implica que ambas muertes posean la misma función redentora. Señala, más bien, que el anuncio de la acción divina ocurre en un mundo capaz de rechazar a sus mensajeros.
+El Cuarto Evangelio integra el regreso a Galilea tras los dos días en Sicar (Juan 4:43–45) mediante una tensión deliberada que complica cualquier lectura triunfalista de la acogida. Como dato narrativo, Jesús mismo testifica que un profeta no tiene honra (*timḗn*) en su propia tierra (*patrís*), pero al llegar los galileos lo reciben por haber visto lo que hizo en Jerusalén durante la fiesta. En el consenso joánico, esa recepción basada en la memoria de las señales conserva la ambigüedad ya instalada en Juan 2:23–25: hay apertura visible, pero no necesariamente una adhesión madura y despojada de expectativas previas. Se debate si *patrís* alude aquí a Judea como ámbito de origen de su ministerio previo, a Nazaret en particular o a Galilea en su conjunto, sin que el texto cierre esa polisemia de forma unívoca. **Para recordar:** Juan 4:43–45 muestra que el regreso a Galilea nace bajo la sospecha de una acogida condicionada por las señales vistas afuera, anticipando los límites de una fe meramente admirativa.
 
-La transición tampoco exige entender que Jesús nunca había realizado actividad pública antes de aquel arresto. Juan 3:22–24 describe una etapa anterior en la que los ministerios de Juan y Jesús coincidieron.
+## Bloque 4: El regreso en el Espíritu y la red sinagogal (Lucas 4:14–15)
 
-## Las buenas noticias de Dios
+Lucas condensa la transición hacia el norte en dos versículos que subrayan la investidura carismática y el espacio institucional de la palabra: Jesús vuelve a Galilea «en el poder del Espíritu» (*en tē dynamei tou pneumatos*), su fama se extiende por toda la región y enseña en las sinagogas (*en tais synagōgaīs*), siendo glorificado por todos. A diferencia del acento mateano en la cita de cumplimiento o del giro irónico de Juan, el dato lucano sitúa el arranque público dentro de la pedagogía comunitaria de Israel antes de la escena programática en Nazaret. En el consenso de lectura lucana, este pórtico anticipa tanto el respaldo inicial de las multitudes como la fragilidad de esa unanimidad cuando se explicite el alcance de la misión. **Para recordar:** Lucas 4:14–15 ancla el inicio galileo en la fuerza del Espíritu y en la enseñanza sinagogal como antesala del conflicto que estallará en Nazaret.
 
-El término euangélion designa una buena noticia. La edición griega SBLGNT presenta en Marcos 1:14 la expresión evangelio de Dios; el Textus Receptus añade una referencia al reino. La diferencia textual no altera el tema central, explícito en el versículo siguiente.[1]
+## Bloque 5: La proclamación del Reino, el kairós y la conversión (Mateo 4:17; Marcos 1:14b–15)
 
-Jesús no comienza ofreciendo una colección de consejos para mejorar la conducta. Proclama una noticia sobre la iniciativa de Dios. Isaías 52:7 proporciona un trasfondo especialmente significativo: vincula el anuncio de salvación y paz con el reinado del Señor.
-
-Aunque también existían proclamaciones públicas de buenas noticias en el mundo antiguo, las Escrituras de Israel ofrecen un marco particularmente pertinente para entender a Jesús.
-
-Marcos había comenzado su relato hablando del evangelio de Jesucristo (1:1). Ahora presenta a Jesús proclamando el evangelio de Dios. A medida que avanza la narración, quien anuncia la buena noticia se revela también como aquel mediante quien esta adquiere su significado.
-
-## El tiempo se ha cumplido
-
-La palabra kairós puede indicar un tiempo o momento significativo. En este pasaje, la afirmación no proporciona una duración ni un calendario, sino que identifica una etapa decisiva dentro del propósito de Dios.
-
-El verbo peplḗrōtai, en perfecto pasivo, presenta el cumplimiento como una realidad alcanzada. No debemos deducir toda una teología de la forma verbal, pero la construcción ayuda a comprender la dimensión presente del anuncio.[1]
-
-Pensemos en una semilla que comienza a brotar. El crecimiento no ha concluido, pero algo que antes permanecía oculto empieza a manifestarse. La comparación es útil porque el propio Jesús empleará imágenes de semillas para explicar el reino (Marcos 4:26–32).
-
-Las promesas divinas tenían una larga historia. Jesús anuncia que esa historia está entrando en una etapa decisiva. No comunica simplemente que la espera debe prolongarse, sino que Dios está actuando.
-
-## El reino de Dios se ha acercado
-
-Basileía puede expresar el reinado, la autoridad real y el ámbito sobre el cual se ejerce esa autoridad. En Marcos resulta fundamental su dimensión dinámica: Dios ejerce su gobierno y realiza sus propósitos.[2]
-
-Esto evita tres reducciones frecuentes.
-
-Primero, el reino no se limita al lugar al que esperan ir los creyentes después de morir. Su llegada tiene consecuencias en la historia humana.
-
-Segundo, no equivale simplemente a un programa de independencia política. Aunque confronta el pecado y las formas injustas de ejercer poder, no puede identificarse sin más con un proyecto nacional.
-
-Tercero, tampoco es solamente una sensación de tranquilidad interior. El gobierno de Dios alcanza la existencia humana y sus relaciones.
-
-El verbo ēngiken expresa una cercanía alcanzada. Su forma de perfecto no determina por sí sola si la cercanía debe entenderse como presencia efectiva, inminencia o ambas. Para responder necesitamos observar el resto de la actividad de Jesús.
-
-En Mateo 12:28, Jesús relaciona explícitamente la expulsión de espíritus malignos con la llegada del reino. Las sanidades y la autoridad para perdonar pecados muestran también cómo la acción divina confronta aquello que daña la vida humana (Mateo 11:4–6; Marcos 2:5–12).
-
-Las obras de Jesús permiten comprender que el reino anunciado no constituye únicamente una expectativa distante.
-
-## Una realidad presente y una esperanza futura
-
-Si Dios está manifestando su gobierno, ¿por qué continúa existiendo el sufrimiento?
-
-Los Evangelios conservan juntas dos dimensiones. Por una parte, Jesús realiza acciones que manifiestan la llegada del reino. Por otra, contempla un futuro en el cual participará nuevamente de su plenitud (Marcos 14:25).
-
-Las parábolas del crecimiento en Marcos 4:26–32 ayudan a percibir esta tensión: un comienzo real no equivale a la conclusión de todo el proceso.
-
-La teología cristiana suele denominar esta relación el ya y el todavía no. Es una síntesis interpretativa, no una expresión literal del pasaje.
-
-La presencia del reino permite reconocer la acción de Dios sin negar que todavía esperamos la derrota definitiva del mal. De este modo, el sufrimiento presente no obliga a concluir que el anuncio de Jesús haya fracasado.
-
-## Arrepentirse y creer
-
-Jesús llama a reconocer esta nueva realidad mediante dos verbos: metanoeîte y pisteúete.
-
-Arrepentirse significa mucho más que sentir pesar. En este contexto implica reconsiderar la orientación de nuestra vida ante Dios y abandonar aquello que contradice su voluntad.
-
-Creer en las buenas noticias no se limita a aceptar una afirmación intelectual. Supone confiar en el anuncio de Jesús y responder a él.
-
-Ambos verbos aparecen como imperativos presentes.[1] Son compatibles con una respuesta sostenida, aunque su forma gramatical aislada no permite establecer cada aspecto de la experiencia cristiana.
-
-Marcos coloca inmediatamente después el llamado de los primeros discípulos. Su decisión de seguir a Jesús ofrece una expresión narrativa de lo que significa responder con confianza.
-
-El arrepentimiento y la fe no son caminos separados: describen el cambio de orientación y la confianza que caracterizan la respuesta al gobierno de Dios.
-
-## La luz que Mateo anuncia
-
-Mateo conserva la proclamación de la cercanía del reino y el llamado al arrepentimiento. Añade el traslado a Capernaúm y una referencia a Isaías.
-
-En su horizonte histórico, Isaías 8:23–9:2 evocaba territorios afectados por la expansión asiria y anunciaba una transformación de su situación. Mateo interpreta la presencia de Jesús en Galilea como cumplimiento de aquella esperanza.
-
-La formulación de Mateo no reproduce exactamente ni el texto hebreo ni la traducción griega de Isaías. La investigación de Iida destaca esta complejidad textual.[3] Conviene reconocer tanto el significado anterior de la profecía como su nueva aplicación dentro del Evangelio.
-
-Mateo emplea reino de los cielos; Marcos, reino de Dios. Mateo 19:23–24 utiliza ambas expresiones en afirmaciones consecutivas, lo que ofrece una base sólida para entenderlas como referencias al mismo reinado en este contexto.
-
-## Síntesis
-
-Jesús anuncia una iniciativa divina que reclama una respuesta humana. El gobierno de Dios comienza a manifestarse en su ministerio, sin que su consumación definitiva haya llegado todavía.
-
-Marcos concentra la atención en el momento decisivo, el arrepentimiento y la fe. Mateo subraya además la continuidad con la esperanza profética. Juntos permiten comprender la proclamación como el comienzo de una etapa nueva dentro de la historia de la salvación.
-
-## Fuentes
-
-[1] Michael W. Holmes, ed., The Greek New Testament: SBL Edition (2010), Marcos 1:14–15 y aparato comparativo.
-
-[2] C. Clifton Black, Commentary on Mark 1:9–15, Working Preacher, 18 de febrero de 2018.
-
-[3] Takashi Iida, The Interpretation of the Fulfillment Quotation on Matthew 4:12–17 (2025), resumen, DOI 10.24758/jsnts.53.0_7.
+La síntesis de la predicación inaugural reúne el núcleo teológico de la apertura sinóptica sin agotar el contenido de los discursos posteriores. En Marcos 1:15, el anuncio de que «el tiempo se ha cumplido» (*peplḗrōtai ho kairós*) distingue una coyuntura escatológica decisiva del mero transcurso cronológico, y declara que el reino de Dios se ha acercado (*ḗngiken hē basileia toû theoû*), exigiendo arrepentimiento (*metanoeîte*) y fe en el evangelio (*en tō euangeliō*). Mateo 4:17 conserva la misma urgencia con su circunlocución habitual de «reino de los cielos» (*basileia tōn ouranōn*) y el imperativo de conversión. En el consenso académico, la cercanía del Reino articula promesa y exigencia en presente-futuro; el debate se concentra en el matiz exacto de la inminencia escatológica y en la relación histórica entre este sumario y la predicación extendida de Jesús, mientras que las reconstrucciones literales de sus sermones iniciales permanecen como hipótesis. **Para recordar:** La proclamación inaugural vincula el cumplimiento del *kairós* y la cercanía del Reino con un llamado real a la conversión y a la confianza en el evangelio.

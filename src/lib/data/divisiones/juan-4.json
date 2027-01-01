@@ -1,0 +1,30 @@
+{
+  "book": "JHN",
+  "chapter": 4,
+  "sections": [
+    {
+      "id": "jhn-4-jesus-mujer-samaritana-1",
+      "startVerse": 1,
+      "endVerse": 42,
+      "title": "Jesús y la mujer samaritana",
+      "estudioId": "jesus-mujer-samaritana",
+      "afterVerse": 21
+    },
+    {
+      "id": "jhn-4-comienzo-predicacion-jesus-43",
+      "startVerse": 43,
+      "endVerse": 45,
+      "title": "Jesús regresa a Galilea",
+      "estudioId": "comienzo-predicacion-jesus",
+      "afterVerse": 44
+    },
+    {
+      "id": "jhn-4-segunda-senal-cana-46",
+      "startVerse": 46,
+      "endVerse": 54,
+      "title": "Segunda señal en Caná: sanidad del hijo de un funcionario",
+      "estudioId": "segunda-senal-cana",
+      "afterVerse": 50
+    }
+  ]
+}

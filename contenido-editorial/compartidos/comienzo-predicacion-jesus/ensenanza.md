@@ -1,53 +1,30 @@
-# ¿Quién gobierna realmente tu vida?
+## 1. Verdad teológica central
 
-Hay una diferencia entre pedirle a Dios que acompañe nuestras decisiones y permitir que su voluntad transforme la manera en que decidimos.
+El despliegue público de Jesús en Galilea inaugura el tiempo del Reino bajo una autoridad que no depende de la impunidad política ni de la admiración superficial, sino de una convocatoria real a la conversión y al seguimiento.
 
-Podemos tener una fe sincera, orar habitualmente y conocer las Escrituras, pero seguir organizando determinadas áreas de nuestra existencia como si nuestra propia voluntad fuera la autoridad definitiva. No siempre resulta fácil reconocerlo. A veces nuestra resistencia se esconde detrás de razones que parecen prudentes o convenientes.
+- **Bisagra sin martirio anticipado:** El arresto de Juan opera como quiebre de etapa hacia Galilea sin convertir este umbral en un estudio duplicado del ciclo herodiano.
+- **Periferia iluminada:** El desplazamiento hacia Galilea y Capernaúm relee la geografía de frontera como espacio donde irrumpe la iniciativa de Dios.
+- **Acogida bajo escrutinio:** La memoria de las señales vistas afuera no garantiza por sí sola una adhesión madura en la propia tierra.
+- **Urgencia del Reino:** El cumplimiento del *kairós* y la cercanía de la *basileia* reúnen promesa y exigencia de cambio real.
 
-El anuncio de Jesús nos invita a examinar esa tensión.
+## 2. Devocional
 
-## Una buena noticia que cambia nuestras prioridades
+Suele costarnos reconocer que los comienzos más decisivos rara vez se abren con un aplauso unánime o con el tablero despejado. En el umbral de Galilea, el anuncio del Reino convive con una noticia sombría —la detención del precursor—, con el peso de las fronteras heredadas y con multitudes que oscilan entre la curiosidad por lo visto afuera y la resistencia frente a lo que exige transformarse por dentro.
 
-Jesús no comenzó su predicación ofreciendo herramientas para alcanzar más fácilmente nuestros objetivos. Anunció la cercanía del reino de Dios.
+Cuando intentamos acomodar la fe a una cronología amable, tendemos a medir el avance por la ausencia de fricción o por el eco de los éxitos pasados. Sin embargo, el Evangelio nos coloca delante de una llamada sobria que no se negocia con mitades: el tiempo está maduro, el Reino se acerca y la respuesta no es un comentario admirativo sino un giro honesto de rumbo.
 
-Si lo consideramos solamente un maestro, podemos seleccionar las enseñanzas que nos resultan útiles. Si lo buscamos únicamente por su capacidad para resolver problemas, nuestra relación con él corre el riesgo de depender de nuestras necesidades inmediatas.
+## 3. Preguntas de confrontación
 
-Reconocerlo como Rey transforma esa relación. Ya no preguntamos solamente qué puede hacer por nosotros, sino qué clase de vida desea formar en nosotros.
+- ¿En qué áreas de mi vida sigo esperando señales o respaldos visibles de afuera en lugar de responder a la cercanía actual del Reino?
+- Cuando una noticia adversa o un cambio de escenario altera mis planes, ¿busco refugiarme en la queja o reviso dónde me toca dar un paso de fidelidad?
+- ¿Qué aspectos de mi rutina, mi orgullo o mi pertenencia cultural me resisto a someter a una *metánoia* concreta?
 
-Esto no significa renunciar a nuestros proyectos o renunciar a pensar responsablemente. Significa reconocer que también nuestros proyectos necesitan ser examinados a la luz del carácter y las enseñanzas de Jesús.
+## 4. Aplicación
 
-## Responsabilidad sin dominio absoluto
+- Distinguí en tu lectura cotidiana entre el entusiasmo pasajero por lo extraordinario y una obediencia verificable en el trato diario.
+- Anclá tu mirada en la promesa del Reino sin convertir la espera en pasividad ni en ansiedad por controlar el calendario.
+- Respetá el orden de cada etapa en tu estudio y en tu vida comunitaria, evitando atajos retóricos donde corresponde madurez.
 
-Planificar, trabajar y anticipar dificultades son expresiones legítimas de responsabilidad. El problema aparece cuando nuestra capacidad de controlar los resultados se convierte en el fundamento de nuestra seguridad.
+## 5. Desafío
 
-Podemos esforzarnos por resolver una dificultad sin permitir que ese esfuerzo domine todas nuestras relaciones. Podemos tomar decisiones prudentes sin creer que nos corresponde garantizar cada resultado.
-
-Vivir bajo el gobierno de Cristo significa reconocer los límites de nuestra autoridad y actuar con fidelidad dentro de ellos.
-
-Hay circunstancias que no podemos transformar inmediatamente. Pero todavía podemos decidir cómo responder, qué valores conservar y qué trato ofrecer a las personas que nos rodean.
-
-## Cuando la fe alcanza las decisiones ordinarias
-
-La autoridad de Jesús se vuelve concreta cuando sus enseñanzas cuestionan nuestras prioridades.
-
-Puede ocurrir cuando una ventaja económica exige actuar con deshonestidad, cuando conservar un resentimiento parece más fácil que iniciar un camino de perdón, o cuando nuestra ambición amenaza con desplazar responsabilidades familiares.
-
-No necesitamos esperar una experiencia extraordinaria para reconocer el gobierno de Cristo. Podemos expresarlo al hablar con alguien, administrar nuestros recursos, admitir un error o defender a quien está siendo tratado injustamente.
-
-La obediencia no equivale a tolerar el abuso ni abandonar límites legítimos. Jesús confronta también las formas de poder que dañan a otros. Su enseñanza sobre el servicio en Marcos 10:42–45 muestra que reconocer su autoridad modifica nuestra propia manera de ejercerla.
-
-## Una respuesta concreta
-
-Tal vez existe una decisión que venís postergando, no porque desconozcas lo correcto, sino porque sus consecuencias te resultan incómodas.
-
-Preguntate:
-
-- ¿En qué área espero que Dios apruebe algo que ya decidí sin considerar su voluntad?
-- ¿Qué interés personal está desplazando una enseñanza de Jesús?
-- ¿Qué acción concreta podría expresar esta semana mi confianza en su gobierno?
-
-Elegí una situación real. Identificá una enseñanza de Jesús pertinente y pensá una respuesta practicable. Si necesitás consejo, buscá la ayuda de personas maduras y confiables.
-
-No se trata de demostrar que merecés el amor de Dios, sino de responder a la buena noticia de su gobierno.
-
-**Frase para recordar:** seguir a Jesús no es incorporarlo a nuestro proyecto de vida, sino aprender a vivir bajo su gobierno.
+Durante los próximos siete días, releé en silencio Mateo 4:12–17, Marcos 1:14–15, Lucas 4:14–15 y Juan 4:43–45, anotá en una sola frase qué hábito o expectativa necesitás reorientar ante la cercanía del Reino, y llevá ese ajuste a una decisión concreta en tu hogar o trabajo.

@@ -1,0 +1,25 @@
+{
+  "id": "jesus-mujer-samaritana",
+  "title": "Jesús y la mujer samaritana",
+  "contexto": [
+    {
+      "id": "jesus-mujer-samaritana-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "jesus-mujer-samaritana-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "jesus-mujer-samaritana-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

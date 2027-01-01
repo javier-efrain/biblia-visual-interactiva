@@ -1,0 +1,25 @@
+{
+  "id": "ultimo-testimonio-juan-bautista",
+  "title": "Último testimonio de Juan el Bautista en Judea",
+  "contexto": [
+    {
+      "id": "ultimo-testimonio-juan-bautista-contexto",
+      "title": "Contexto",
+      "type": "contexto"
+    }
+  ],
+  "ensenanza": [
+    {
+      "id": "ultimo-testimonio-juan-bautista-ensenanza",
+      "title": "Enseñanza",
+      "type": "ensenanza"
+    }
+  ],
+  "central": [
+    {
+      "id": "ultimo-testimonio-juan-bautista-exegesis",
+      "title": "Exégesis",
+      "type": "exegesis"
+    }
+  ]
+}

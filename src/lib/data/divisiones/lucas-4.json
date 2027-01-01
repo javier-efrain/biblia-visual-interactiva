@@ -9,6 +9,14 @@
       "title": "La tentación de Jesús",
       "estudioId": "tentacion-de-jesus",
       "afterVerse": 2
+    },
+    {
+      "id": "luk-4-comienzo-predicacion-jesus-14",
+      "startVerse": 14,
+      "endVerse": 15,
+      "title": "Jesús regresa a Galilea",
+      "estudioId": "comienzo-predicacion-jesus",
+      "afterVerse": 14
     }
   ]
 }

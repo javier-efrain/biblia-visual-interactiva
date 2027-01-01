@@ -9,7 +9,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "ff3208956b6eb6abe1c22390ec58885e08b4a7f8ec1b528e69c818cb180181c5"
+      "sha256": "50093544b3fa50b7ff3bf0814c3c5fc3ce18f6a6c09044599cae26dab25191fe"
     },
     {
       "id": "comienzo-predicacion-jesus-exegesis",
@@ -17,7 +17,7 @@
       "navegacion": true,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "50433792531f947e53b7807f31e9d24d9087c4a132a1d6126171f700d4f5c5ec"
+      "sha256": "9448f11722d5d60d0b60dc69f24466f470548e47772a91833bb774034635e0cc"
     },
     {
       "id": "comienzo-predicacion-jesus-ensenanza",
@@ -25,7 +25,7 @@
       "navegacion": false,
       "tablas": "tabla",
       "estado": "aprobado",
-      "sha256": "3a537f74ab25527bcd4f493ab1a669f354ed53de709f33807132b7555057fb01"
+      "sha256": "35e488e6069fc48d7e1b8ef564bc6e941283c0436dc384545233eba5a9214751"
     },
     {
       "id": "comienzo-predicacion-jesus-devocional",
